@@ -1,0 +1,2001 @@
+lead_id,stage,value,rep,region,category,created_date,expected_close,probability
+LEAD-0001,Prospecting,148866.47,Grace Chen,South,Office Supplies,2024-07-20,2025-01-31,10
+LEAD-0002,Proposal,200467.65,Tina Adams,West,Clothing,2024-07-18,2025-02-16,50
+LEAD-0003,Prospecting,133093.91,Sam Green,West,Food & Beverage,2024-08-01,2025-03-10,10
+LEAD-0004,Negotiation,200119.96,James Anderson,East,Office Supplies,2024-08-25,2025-02-13,75
+LEAD-0005,Proposal,20324.39,Noah Clark,West,Technology,2024-08-12,2025-04-06,50
+LEAD-0006,Closed Won,164799.86,Karen Thompson,North,Clothing,2024-11-25,2025-02-14,100
+LEAD-0007,Qualification,125050.91,David Lee,Central,Food & Beverage,2024-07-14,2025-03-21,25
+LEAD-0008,Negotiation,121772.6,Frank Wilson,Central,Technology,2024-09-09,2025-03-19,75
+LEAD-0009,Proposal,78375.24,Tina Adams,East,Office Supplies,2024-12-09,2025-04-22,50
+LEAD-0010,Prospecting,82107.63,Alice Johnson,Central,Technology,2024-07-08,2025-01-20,10
+LEAD-0011,Proposal,152689.08,Henry Brown,South,Furniture,2024-07-09,2025-04-19,50
+LEAD-0012,Prospecting,157064.92,Mia Harris,South,Office Supplies,2024-07-20,2025-03-11,10
+LEAD-0013,Prospecting,45382.53,Liam Jackson,Central,Food & Beverage,2024-08-27,2025-04-11,10
+LEAD-0014,Proposal,184984.4,Sam Green,South,Furniture,2024-11-01,2025-01-17,50
+LEAD-0015,Prospecting,146638.23,Liam Jackson,North,Clothing,2024-12-17,2025-04-30,10
+LEAD-0016,Negotiation,174871.65,Sam Green,East,Clothing,2024-07-21,2025-02-19,75
+LEAD-0017,Prospecting,73234.16,Rachel Scott,West,Furniture,2024-08-22,2025-02-18,10
+LEAD-0018,Proposal,139080.92,Sam Green,Central,Furniture,2024-08-23,2025-01-03,50
+LEAD-0019,Qualification,50848.91,Henry Brown,Central,Food & Beverage,2024-10-25,2025-01-20,25
+LEAD-0020,Closed Lost,226943.82,Sam Green,South,Clothing,2024-11-21,2025-01-10,0
+LEAD-0021,Negotiation,240636.4,Quinn Robinson,South,Furniture,2024-09-02,2025-03-26,75
+LEAD-0022,Qualification,187269.45,Liam Jackson,South,Furniture,2024-12-06,2025-01-04,25
+LEAD-0023,Negotiation,89848.5,Noah Clark,North,Food & Beverage,2024-09-23,2025-02-23,75
+LEAD-0024,Qualification,72280.34,Emma Davis,North,Technology,2024-07-07,2025-03-23,25
+LEAD-0025,Negotiation,122248.37,Noah Clark,South,Technology,2024-07-25,2025-03-26,75
+LEAD-0026,Proposal,248338.52,Noah Clark,North,Food & Beverage,2024-11-25,2025-01-07,50
+LEAD-0027,Proposal,147627.42,Irene Taylor,East,Clothing,2024-12-06,2025-01-03,50
+LEAD-0028,Prospecting,182684.13,Liam Jackson,East,Furniture,2024-10-26,2025-01-06,10
+LEAD-0029,Closed Won,241792.94,Rachel Scott,South,Furniture,2024-10-02,2025-01-21,100
+LEAD-0030,Closed Won,238630.5,Emma Davis,West,Food & Beverage,2024-12-10,2025-02-05,100
+LEAD-0031,Negotiation,5967.52,Grace Chen,South,Furniture,2024-08-29,2025-02-11,75
+LEAD-0032,Closed Won,193580.0,Rachel Scott,Central,Furniture,2024-09-11,2025-04-05,100
+LEAD-0033,Proposal,206772.06,Quinn Robinson,South,Furniture,2024-07-20,2025-03-29,50
+LEAD-0034,Qualification,248806.08,Tina Adams,South,Food & Beverage,2024-09-29,2025-03-27,25
+LEAD-0035,Prospecting,62384.1,Frank Wilson,South,Technology,2024-12-25,2025-04-14,10
+LEAD-0036,Qualification,82189.03,James Anderson,West,Technology,2024-12-23,2025-04-15,25
+LEAD-0037,Proposal,33592.59,Quinn Robinson,Central,Office Supplies,2024-08-10,2025-01-07,50
+LEAD-0038,Qualification,191215.75,Grace Chen,East,Clothing,2024-12-21,2025-01-24,25
+LEAD-0039,Negotiation,42919.29,James Anderson,West,Food & Beverage,2024-07-15,2025-04-18,75
+LEAD-0040,Negotiation,223518.13,Frank Wilson,South,Food & Beverage,2024-11-16,2025-03-09,75
+LEAD-0041,Qualification,172715.35,Bob Martinez,South,Office Supplies,2024-11-07,2025-04-29,25
+LEAD-0042,Prospecting,180989.02,Grace Chen,South,Technology,2024-09-11,2025-01-13,10
+LEAD-0043,Negotiation,171780.89,Paul Walker,West,Furniture,2024-12-17,2025-02-09,75
+LEAD-0044,Negotiation,165008.66,Bob Martinez,East,Technology,2024-08-10,2025-02-06,75
+LEAD-0045,Closed Won,116102.73,Sam Green,East,Clothing,2024-07-13,2025-03-20,100
+LEAD-0046,Proposal,128335.96,Emma Davis,East,Clothing,2024-10-01,2025-03-24,50
+LEAD-0047,Prospecting,52685.01,Noah Clark,East,Food & Beverage,2024-09-24,2025-04-07,10
+LEAD-0048,Qualification,65247.95,Irene Taylor,South,Furniture,2024-07-10,2025-01-29,25
+LEAD-0049,Prospecting,114979.9,Noah Clark,South,Food & Beverage,2024-11-29,2025-01-23,10
+LEAD-0050,Qualification,81622.26,Paul Walker,North,Food & Beverage,2024-09-27,2025-04-07,25
+LEAD-0051,Proposal,172648.27,Tina Adams,North,Technology,2024-08-30,2025-03-01,50
+LEAD-0052,Negotiation,177083.44,Olivia Lewis,South,Furniture,2024-11-19,2025-01-01,75
+LEAD-0053,Prospecting,12398.71,Rachel Scott,Central,Clothing,2024-09-08,2025-02-13,10
+LEAD-0054,Proposal,238022.22,Henry Brown,South,Furniture,2024-12-05,2025-01-25,50
+LEAD-0055,Negotiation,128032.27,Carol White,South,Technology,2024-07-08,2025-01-28,75
+LEAD-0056,Qualification,73763.16,Tina Adams,East,Food & Beverage,2024-11-26,2025-03-22,25
+LEAD-0057,Qualification,31744.01,David Lee,South,Office Supplies,2024-10-22,2025-01-11,25
+LEAD-0058,Prospecting,224455.99,Mia Harris,Central,Furniture,2024-09-14,2025-03-28,10
+LEAD-0059,Closed Won,101279.51,Paul Walker,South,Furniture,2024-11-20,2025-01-07,100
+LEAD-0060,Closed Won,89317.97,Emma Davis,Central,Furniture,2024-07-31,2025-04-12,100
+LEAD-0061,Qualification,72573.84,Grace Chen,South,Food & Beverage,2024-07-24,2025-02-04,25
+LEAD-0062,Prospecting,92553.28,Alice Johnson,East,Food & Beverage,2024-09-24,2025-01-01,10
+LEAD-0063,Prospecting,224039.33,Grace Chen,West,Technology,2024-07-26,2025-01-19,10
+LEAD-0064,Closed Won,224430.33,Paul Walker,Central,Technology,2024-12-21,2025-01-20,100
+LEAD-0065,Qualification,197441.06,Quinn Robinson,Central,Office Supplies,2024-11-21,2025-01-25,25
+LEAD-0066,Negotiation,132095.07,Rachel Scott,South,Office Supplies,2024-07-05,2025-04-09,75
+LEAD-0067,Qualification,41311.4,Noah Clark,Central,Food & Beverage,2024-12-21,2025-03-07,25
+LEAD-0068,Closed Won,113424.83,Irene Taylor,South,Furniture,2024-07-30,2025-03-21,100
+LEAD-0069,Closed Lost,164099.67,Noah Clark,North,Office Supplies,2024-08-06,2025-03-19,0
+LEAD-0070,Prospecting,31511.26,Carol White,South,Furniture,2024-08-15,2025-03-12,10
+LEAD-0071,Negotiation,181732.98,Tina Adams,West,Technology,2024-11-29,2025-04-08,75
+LEAD-0072,Prospecting,241033.77,Carol White,East,Office Supplies,2024-12-22,2025-03-25,10
+LEAD-0073,Qualification,214846.75,Alice Johnson,North,Office Supplies,2024-12-16,2025-03-30,25
+LEAD-0074,Closed Won,213037.51,David Lee,East,Furniture,2024-11-15,2025-03-12,100
+LEAD-0075,Qualification,32566.37,James Anderson,South,Clothing,2024-07-25,2025-01-05,25
+LEAD-0076,Qualification,183694.61,Carol White,East,Food & Beverage,2024-07-09,2025-01-27,25
+LEAD-0077,Qualification,9475.55,James Anderson,North,Clothing,2024-07-11,2025-04-04,25
+LEAD-0078,Prospecting,247128.25,Carol White,West,Food & Beverage,2024-08-31,2025-03-13,10
+LEAD-0079,Negotiation,92140.33,Mia Harris,West,Technology,2024-07-08,2025-03-28,75
+LEAD-0080,Negotiation,83028.97,Noah Clark,West,Furniture,2024-12-09,2025-04-20,75
+LEAD-0081,Prospecting,70182.76,Frank Wilson,North,Office Supplies,2024-10-06,2025-04-16,10
+LEAD-0082,Proposal,191582.36,James Anderson,South,Clothing,2024-07-31,2025-03-04,50
+LEAD-0083,Negotiation,78923.52,Mia Harris,West,Office Supplies,2024-08-14,2025-01-10,75
+LEAD-0084,Qualification,58374.25,Carol White,East,Clothing,2024-08-14,2025-04-22,25
+LEAD-0085,Qualification,63247.7,James Anderson,East,Office Supplies,2024-07-24,2025-03-31,25
+LEAD-0086,Negotiation,204916.6,Rachel Scott,East,Furniture,2024-08-15,2025-02-15,75
+LEAD-0087,Prospecting,23644.45,Liam Jackson,South,Clothing,2024-11-01,2025-01-27,10
+LEAD-0088,Qualification,242647.78,James Anderson,East,Furniture,2024-08-12,2025-02-26,25
+LEAD-0089,Qualification,233324.87,Mia Harris,North,Office Supplies,2024-12-17,2025-01-11,25
+LEAD-0090,Proposal,70526.77,Liam Jackson,North,Office Supplies,2024-11-16,2025-01-29,50
+LEAD-0091,Qualification,10705.02,Alice Johnson,Central,Food & Beverage,2024-07-11,2025-03-01,25
+LEAD-0092,Prospecting,229045.41,Henry Brown,Central,Technology,2024-11-21,2025-03-15,10
+LEAD-0093,Negotiation,241590.38,Grace Chen,East,Furniture,2024-08-14,2025-03-13,75
+LEAD-0094,Prospecting,25252.93,Alice Johnson,West,Office Supplies,2024-12-20,2025-02-14,10
+LEAD-0095,Prospecting,52257.34,Grace Chen,West,Furniture,2024-10-12,2025-04-07,10
+LEAD-0096,Qualification,14628.5,Bob Martinez,East,Clothing,2024-12-11,2025-04-09,25
+LEAD-0097,Prospecting,12047.39,Mia Harris,East,Food & Beverage,2024-10-16,2025-04-09,10
+LEAD-0098,Qualification,171516.14,Mia Harris,North,Furniture,2024-09-05,2025-03-05,25
+LEAD-0099,Proposal,159233.04,Emma Davis,Central,Clothing,2024-08-24,2025-01-25,50
+LEAD-0100,Prospecting,107896.92,Irene Taylor,East,Technology,2024-07-27,2025-01-14,10
+LEAD-0101,Qualification,15435.49,Rachel Scott,Central,Furniture,2024-12-26,2025-01-07,25
+LEAD-0102,Qualification,237834.32,Emma Davis,East,Food & Beverage,2024-10-21,2025-04-27,25
+LEAD-0103,Negotiation,234992.13,James Anderson,South,Technology,2024-08-06,2025-04-15,75
+LEAD-0104,Negotiation,120761.74,Henry Brown,South,Technology,2024-08-20,2025-02-15,75
+LEAD-0105,Proposal,8364.34,Rachel Scott,Central,Office Supplies,2024-09-24,2025-01-29,50
+LEAD-0106,Negotiation,110974.79,Karen Thompson,East,Food & Beverage,2024-09-04,2025-03-09,75
+LEAD-0107,Closed Won,185082.55,Emma Davis,Central,Furniture,2024-09-29,2025-01-11,100
+LEAD-0108,Proposal,109692.14,Emma Davis,North,Office Supplies,2024-09-13,2025-03-02,50
+LEAD-0109,Prospecting,199804.57,David Lee,Central,Technology,2024-09-08,2025-04-26,10
+LEAD-0110,Closed Lost,40798.37,Carol White,South,Food & Beverage,2024-11-16,2025-03-15,0
+LEAD-0111,Negotiation,87078.79,Tina Adams,North,Clothing,2024-07-09,2025-04-27,75
+LEAD-0112,Proposal,207920.77,Bob Martinez,West,Office Supplies,2024-12-27,2025-04-21,50
+LEAD-0113,Prospecting,212349.07,Sam Green,East,Food & Beverage,2024-08-22,2025-02-25,10
+LEAD-0114,Prospecting,244107.3,James Anderson,East,Clothing,2024-12-25,2025-01-07,10
+LEAD-0115,Negotiation,43318.91,Sam Green,Central,Food & Beverage,2024-08-02,2025-02-24,75
+LEAD-0116,Proposal,95421.79,Frank Wilson,Central,Food & Beverage,2024-11-18,2025-01-09,50
+LEAD-0117,Qualification,46973.75,Grace Chen,East,Clothing,2024-11-17,2025-02-06,25
+LEAD-0118,Proposal,104454.27,Rachel Scott,West,Office Supplies,2024-09-24,2025-02-23,50
+LEAD-0119,Prospecting,39484.62,Liam Jackson,West,Furniture,2024-11-25,2025-02-27,10
+LEAD-0120,Prospecting,38899.94,Noah Clark,South,Food & Beverage,2024-07-24,2025-02-27,10
+LEAD-0121,Qualification,106685.13,Bob Martinez,North,Technology,2024-11-28,2025-01-10,25
+LEAD-0122,Prospecting,181533.82,Carol White,North,Furniture,2024-09-27,2025-04-10,10
+LEAD-0123,Negotiation,67128.44,Frank Wilson,South,Food & Beverage,2024-09-27,2025-03-19,75
+LEAD-0124,Qualification,54685.48,Noah Clark,East,Furniture,2024-11-07,2025-04-10,25
+LEAD-0125,Proposal,121961.72,Liam Jackson,Central,Office Supplies,2024-08-19,2025-04-07,50
+LEAD-0126,Prospecting,164205.83,Paul Walker,West,Furniture,2024-08-27,2025-03-04,10
+LEAD-0127,Negotiation,41906.61,Olivia Lewis,North,Technology,2024-09-21,2025-01-04,75
+LEAD-0128,Qualification,213258.27,Emma Davis,East,Office Supplies,2024-10-22,2025-01-18,25
+LEAD-0129,Qualification,115055.48,Henry Brown,East,Office Supplies,2024-12-05,2025-01-13,25
+LEAD-0130,Prospecting,170376.92,David Lee,East,Furniture,2024-11-28,2025-01-11,10
+LEAD-0131,Negotiation,61970.39,Emma Davis,South,Office Supplies,2024-10-10,2025-04-14,75
+LEAD-0132,Prospecting,175016.93,Frank Wilson,West,Office Supplies,2024-08-18,2025-01-13,10
+LEAD-0133,Qualification,147316.09,Irene Taylor,Central,Food & Beverage,2024-10-29,2025-04-17,25
+LEAD-0134,Prospecting,246198.82,David Lee,East,Food & Beverage,2024-12-23,2025-01-17,10
+LEAD-0135,Qualification,39959.25,Paul Walker,East,Office Supplies,2024-12-10,2025-01-23,25
+LEAD-0136,Closed Lost,101302.76,Carol White,Central,Food & Beverage,2024-08-09,2025-01-27,0
+LEAD-0137,Qualification,200209.36,Irene Taylor,East,Furniture,2024-10-27,2025-02-11,25
+LEAD-0138,Proposal,94278.1,Carol White,West,Clothing,2024-12-25,2025-01-09,50
+LEAD-0139,Proposal,232471.98,Alice Johnson,North,Office Supplies,2024-10-03,2025-02-28,50
+LEAD-0140,Prospecting,218953.16,Noah Clark,East,Clothing,2024-12-20,2025-01-04,10
+LEAD-0141,Prospecting,104721.33,Carol White,East,Furniture,2024-12-28,2025-04-21,10
+LEAD-0142,Closed Lost,197027.79,Grace Chen,South,Office Supplies,2024-11-12,2025-03-22,0
+LEAD-0143,Proposal,39420.02,Karen Thompson,East,Technology,2024-09-23,2025-04-07,50
+LEAD-0144,Proposal,143212.65,Olivia Lewis,South,Technology,2024-09-16,2025-03-20,50
+LEAD-0145,Prospecting,80328.09,Emma Davis,South,Furniture,2024-12-16,2025-02-16,10
+LEAD-0146,Closed Won,211717.4,Paul Walker,West,Furniture,2024-09-20,2025-04-09,100
+LEAD-0147,Qualification,81642.64,Olivia Lewis,East,Office Supplies,2024-09-07,2025-03-22,25
+LEAD-0148,Closed Won,137978.75,Grace Chen,West,Office Supplies,2024-12-30,2025-03-23,100
+LEAD-0149,Closed Lost,134183.98,Tina Adams,North,Office Supplies,2024-11-17,2025-04-27,0
+LEAD-0150,Prospecting,17342.43,Frank Wilson,Central,Furniture,2024-09-30,2025-03-22,10
+LEAD-0151,Qualification,174574.74,Paul Walker,East,Furniture,2024-11-22,2025-04-12,25
+LEAD-0152,Qualification,104938.99,Bob Martinez,Central,Food & Beverage,2024-08-17,2025-03-20,25
+LEAD-0153,Prospecting,171809.55,Frank Wilson,South,Technology,2024-12-06,2025-04-11,10
+LEAD-0154,Closed Won,94229.44,Tina Adams,South,Technology,2024-12-21,2025-02-20,100
+LEAD-0155,Prospecting,32568.99,Carol White,West,Food & Beverage,2024-09-15,2025-02-20,10
+LEAD-0156,Negotiation,192637.88,Bob Martinez,West,Technology,2024-09-06,2025-03-06,75
+LEAD-0157,Proposal,177840.49,David Lee,Central,Clothing,2024-12-12,2025-02-03,50
+LEAD-0158,Closed Lost,124215.87,David Lee,East,Food & Beverage,2024-09-27,2025-03-14,0
+LEAD-0159,Negotiation,141724.84,Tina Adams,North,Clothing,2024-10-24,2025-02-08,75
+LEAD-0160,Qualification,179061.46,Noah Clark,West,Food & Beverage,2024-09-03,2025-03-28,25
+LEAD-0161,Prospecting,143085.44,Karen Thompson,Central,Food & Beverage,2024-09-01,2025-03-19,10
+LEAD-0162,Prospecting,12337.84,James Anderson,West,Food & Beverage,2024-09-12,2025-02-23,10
+LEAD-0163,Proposal,136390.63,Quinn Robinson,South,Furniture,2024-09-02,2025-02-11,50
+LEAD-0164,Closed Won,41118.34,Paul Walker,South,Technology,2024-12-07,2025-04-08,100
+LEAD-0165,Negotiation,132487.84,Tina Adams,North,Clothing,2024-12-03,2025-04-11,75
+LEAD-0166,Qualification,215984.64,Carol White,West,Technology,2024-10-03,2025-04-07,25
+LEAD-0167,Prospecting,96940.4,Mia Harris,Central,Office Supplies,2024-07-25,2025-04-21,10
+LEAD-0168,Prospecting,60091.18,Sam Green,Central,Technology,2024-09-21,2025-02-21,10
+LEAD-0169,Negotiation,178976.39,Paul Walker,North,Clothing,2024-09-30,2025-03-27,75
+LEAD-0170,Negotiation,231390.88,David Lee,West,Furniture,2024-08-24,2025-01-31,75
+LEAD-0171,Qualification,37235.46,James Anderson,Central,Technology,2024-08-07,2025-04-12,25
+LEAD-0172,Negotiation,113373.82,Bob Martinez,South,Furniture,2024-11-21,2025-03-11,75
+LEAD-0173,Prospecting,171350.95,Henry Brown,East,Food & Beverage,2024-11-09,2025-02-01,10
+LEAD-0174,Negotiation,230490.75,Liam Jackson,East,Technology,2024-07-09,2025-01-10,75
+LEAD-0175,Prospecting,96120.38,Bob Martinez,East,Technology,2024-11-21,2025-03-08,10
+LEAD-0176,Prospecting,176973.36,Noah Clark,West,Technology,2024-12-28,2025-03-11,10
+LEAD-0177,Qualification,22804.74,David Lee,South,Furniture,2024-07-30,2025-01-23,25
+LEAD-0178,Proposal,30028.89,Mia Harris,East,Clothing,2024-11-17,2025-01-04,50
+LEAD-0179,Closed Won,177991.08,Alice Johnson,South,Technology,2024-12-26,2025-04-22,100
+LEAD-0180,Qualification,241697.99,Irene Taylor,North,Office Supplies,2024-08-03,2025-03-22,25
+LEAD-0181,Proposal,40558.19,Alice Johnson,East,Technology,2024-09-26,2025-03-05,50
+LEAD-0182,Qualification,218398.11,Alice Johnson,West,Technology,2024-09-06,2025-04-17,25
+LEAD-0183,Proposal,76788.43,Bob Martinez,North,Food & Beverage,2024-08-20,2025-01-16,50
+LEAD-0184,Closed Won,183333.0,James Anderson,South,Technology,2024-10-04,2025-04-12,100
+LEAD-0185,Negotiation,216495.7,Alice Johnson,South,Office Supplies,2024-08-14,2025-04-10,75
+LEAD-0186,Negotiation,93509.88,Karen Thompson,East,Office Supplies,2024-11-22,2025-03-22,75
+LEAD-0187,Prospecting,234464.33,Sam Green,West,Furniture,2024-09-09,2025-03-31,10
+LEAD-0188,Qualification,222502.43,Quinn Robinson,North,Furniture,2024-11-23,2025-04-14,25
+LEAD-0189,Prospecting,149115.47,Sam Green,North,Office Supplies,2024-07-31,2025-01-12,10
+LEAD-0190,Prospecting,111290.77,Bob Martinez,South,Office Supplies,2024-12-16,2025-04-11,10
+LEAD-0191,Proposal,249987.56,Bob Martinez,Central,Technology,2024-11-30,2025-04-10,50
+LEAD-0192,Closed Won,52335.5,Karen Thompson,West,Office Supplies,2024-12-16,2025-03-30,100
+LEAD-0193,Prospecting,109056.87,Henry Brown,Central,Office Supplies,2024-10-13,2025-04-19,10
+LEAD-0194,Negotiation,24327.01,Alice Johnson,North,Clothing,2024-08-28,2025-04-10,75
+LEAD-0195,Qualification,126197.46,Frank Wilson,Central,Technology,2024-11-28,2025-02-22,25
+LEAD-0196,Proposal,112329.45,Bob Martinez,West,Office Supplies,2024-09-23,2025-04-12,50
+LEAD-0197,Qualification,24701.32,Bob Martinez,East,Clothing,2024-08-28,2025-04-20,25
+LEAD-0198,Proposal,138992.12,Olivia Lewis,South,Clothing,2024-11-13,2025-04-23,50
+LEAD-0199,Qualification,59193.28,Irene Taylor,Central,Clothing,2024-12-04,2025-01-21,25
+LEAD-0200,Proposal,33326.89,Mia Harris,Central,Office Supplies,2024-10-26,2025-01-11,50
+LEAD-0201,Qualification,244908.84,Noah Clark,North,Office Supplies,2024-09-01,2025-01-10,25
+LEAD-0202,Proposal,155072.13,Alice Johnson,West,Clothing,2024-07-05,2025-04-04,50
+LEAD-0203,Qualification,63455.3,Mia Harris,Central,Technology,2024-09-13,2025-01-18,25
+LEAD-0204,Negotiation,136101.13,Paul Walker,East,Food & Beverage,2024-11-22,2025-02-23,75
+LEAD-0205,Prospecting,123806.43,Karen Thompson,North,Office Supplies,2024-08-10,2025-03-03,10
+LEAD-0206,Prospecting,41550.68,Grace Chen,North,Food & Beverage,2024-08-23,2025-01-11,10
+LEAD-0207,Negotiation,85424.62,James Anderson,West,Technology,2024-10-08,2025-04-26,75
+LEAD-0208,Qualification,111075.29,Grace Chen,Central,Furniture,2024-09-01,2025-02-09,25
+LEAD-0209,Prospecting,85688.42,Carol White,North,Furniture,2024-09-14,2025-04-29,10
+LEAD-0210,Qualification,52278.19,Noah Clark,South,Office Supplies,2024-11-20,2025-01-17,25
+LEAD-0211,Prospecting,63486.88,Emma Davis,West,Furniture,2024-12-10,2025-04-18,10
+LEAD-0212,Qualification,222020.48,Tina Adams,Central,Food & Beverage,2024-09-30,2025-01-14,25
+LEAD-0213,Qualification,156481.82,Quinn Robinson,Central,Furniture,2024-12-18,2025-04-16,25
+LEAD-0214,Closed Won,149291.23,Karen Thompson,North,Technology,2024-10-31,2025-04-17,100
+LEAD-0215,Prospecting,240409.56,Henry Brown,West,Office Supplies,2024-10-11,2025-04-14,10
+LEAD-0216,Proposal,73176.42,Rachel Scott,West,Technology,2024-12-07,2025-02-13,50
+LEAD-0217,Qualification,162926.96,Frank Wilson,East,Food & Beverage,2024-08-02,2025-01-08,25
+LEAD-0218,Prospecting,7474.41,Irene Taylor,East,Food & Beverage,2024-07-10,2025-01-27,10
+LEAD-0219,Proposal,118165.4,Rachel Scott,Central,Technology,2024-11-21,2025-01-24,50
+LEAD-0220,Prospecting,189077.21,Emma Davis,North,Clothing,2024-08-11,2025-01-28,10
+LEAD-0221,Prospecting,96084.92,Sam Green,North,Clothing,2024-12-31,2025-01-09,10
+LEAD-0222,Prospecting,61251.39,Irene Taylor,West,Office Supplies,2024-08-18,2025-04-28,10
+LEAD-0223,Proposal,198818.72,Mia Harris,Central,Technology,2024-11-29,2025-02-08,50
+LEAD-0224,Proposal,62059.78,Grace Chen,South,Technology,2024-12-15,2025-03-28,50
+LEAD-0225,Proposal,68205.91,Irene Taylor,South,Office Supplies,2024-10-24,2025-02-03,50
+LEAD-0226,Proposal,24600.13,Tina Adams,South,Furniture,2024-10-18,2025-02-22,50
+LEAD-0227,Qualification,123110.11,Karen Thompson,Central,Food & Beverage,2024-11-29,2025-02-20,25
+LEAD-0228,Closed Won,199487.59,James Anderson,Central,Food & Beverage,2024-09-21,2025-03-07,100
+LEAD-0229,Prospecting,186336.79,Grace Chen,Central,Technology,2024-10-02,2025-04-17,10
+LEAD-0230,Prospecting,189118.21,Liam Jackson,Central,Food & Beverage,2024-08-31,2025-01-12,10
+LEAD-0231,Prospecting,139447.19,Frank Wilson,South,Furniture,2024-11-08,2025-04-03,10
+LEAD-0232,Negotiation,45404.18,Noah Clark,South,Office Supplies,2024-10-31,2025-03-27,75
+LEAD-0233,Negotiation,162255.01,Frank Wilson,West,Office Supplies,2024-09-09,2025-01-15,75
+LEAD-0234,Prospecting,104539.76,Karen Thompson,Central,Clothing,2024-12-28,2025-01-25,10
+LEAD-0235,Qualification,189200.97,Paul Walker,East,Technology,2024-11-26,2025-02-04,25
+LEAD-0236,Negotiation,11245.01,David Lee,West,Office Supplies,2024-12-24,2025-04-03,75
+LEAD-0237,Prospecting,20992.84,Sam Green,West,Furniture,2024-12-15,2025-01-18,10
+LEAD-0238,Proposal,59142.91,Bob Martinez,West,Furniture,2024-09-20,2025-01-26,50
+LEAD-0239,Closed Won,206974.81,Mia Harris,West,Office Supplies,2024-12-30,2025-02-18,100
+LEAD-0240,Qualification,99855.54,Grace Chen,West,Food & Beverage,2024-10-31,2025-03-20,25
+LEAD-0241,Qualification,9008.81,Tina Adams,South,Office Supplies,2024-08-05,2025-04-03,25
+LEAD-0242,Proposal,153487.39,Olivia Lewis,West,Technology,2024-09-23,2025-01-24,50
+LEAD-0243,Proposal,72820.72,Mia Harris,Central,Furniture,2024-09-11,2025-02-05,50
+LEAD-0244,Negotiation,210691.24,Noah Clark,East,Clothing,2024-08-18,2025-03-11,75
+LEAD-0245,Closed Won,180210.58,Noah Clark,East,Office Supplies,2024-07-20,2025-01-02,100
+LEAD-0246,Proposal,228243.96,Bob Martinez,South,Technology,2024-09-20,2025-04-14,50
+LEAD-0247,Negotiation,242020.28,Grace Chen,North,Food & Beverage,2024-09-13,2025-03-31,75
+LEAD-0248,Negotiation,142569.69,David Lee,Central,Technology,2024-12-16,2025-03-17,75
+LEAD-0249,Qualification,243495.69,Carol White,South,Food & Beverage,2024-08-30,2025-02-21,25
+LEAD-0250,Proposal,141974.28,Karen Thompson,South,Clothing,2024-12-06,2025-02-21,50
+LEAD-0251,Prospecting,197765.1,Carol White,West,Clothing,2024-10-20,2025-01-18,10
+LEAD-0252,Prospecting,77238.38,Grace Chen,Central,Technology,2024-10-05,2025-03-14,10
+LEAD-0253,Qualification,245032.52,David Lee,North,Office Supplies,2024-08-25,2025-03-24,25
+LEAD-0254,Proposal,91623.89,Quinn Robinson,East,Clothing,2024-11-19,2025-04-30,50
+LEAD-0255,Qualification,96807.55,Liam Jackson,Central,Office Supplies,2024-12-19,2025-03-04,25
+LEAD-0256,Proposal,10801.45,Rachel Scott,West,Furniture,2024-08-16,2025-02-06,50
+LEAD-0257,Qualification,205663.5,Quinn Robinson,Central,Clothing,2024-12-28,2025-01-27,25
+LEAD-0258,Qualification,142049.42,Rachel Scott,Central,Furniture,2024-08-26,2025-04-11,25
+LEAD-0259,Proposal,39868.28,James Anderson,Central,Technology,2024-12-03,2025-01-03,50
+LEAD-0260,Prospecting,11353.1,James Anderson,East,Technology,2024-10-11,2025-04-18,10
+LEAD-0261,Closed Lost,174070.48,David Lee,West,Furniture,2024-12-06,2025-03-12,0
+LEAD-0262,Qualification,110042.62,Rachel Scott,North,Clothing,2024-10-12,2025-01-20,25
+LEAD-0263,Prospecting,135867.29,Tina Adams,North,Technology,2024-12-03,2025-01-25,10
+LEAD-0264,Qualification,248002.29,Sam Green,South,Office Supplies,2024-12-28,2025-04-01,25
+LEAD-0265,Closed Lost,5869.58,James Anderson,South,Technology,2024-10-13,2025-02-11,0
+LEAD-0266,Negotiation,119100.28,Emma Davis,East,Furniture,2024-11-22,2025-03-10,75
+LEAD-0267,Qualification,158422.07,Emma Davis,North,Food & Beverage,2024-11-14,2025-01-12,25
+LEAD-0268,Proposal,49771.79,Emma Davis,South,Furniture,2024-09-24,2025-04-28,50
+LEAD-0269,Proposal,81044.15,Paul Walker,South,Office Supplies,2024-11-23,2025-04-17,50
+LEAD-0270,Closed Won,86648.0,Carol White,East,Office Supplies,2024-12-11,2025-01-05,100
+LEAD-0271,Proposal,206457.2,Karen Thompson,East,Clothing,2024-11-06,2025-03-28,50
+LEAD-0272,Negotiation,230314.88,Irene Taylor,North,Furniture,2024-09-24,2025-01-03,75
+LEAD-0273,Qualification,137872.86,Sam Green,South,Technology,2024-11-01,2025-01-21,25
+LEAD-0274,Negotiation,208311.08,Mia Harris,East,Office Supplies,2024-08-07,2025-02-12,75
+LEAD-0275,Prospecting,124319.96,Henry Brown,South,Furniture,2024-07-08,2025-04-01,10
+LEAD-0276,Closed Lost,120718.27,Karen Thompson,North,Food & Beverage,2024-12-28,2025-03-31,0
+LEAD-0277,Prospecting,235260.77,Frank Wilson,North,Furniture,2024-10-02,2025-04-28,10
+LEAD-0278,Prospecting,181321.48,David Lee,East,Technology,2024-11-18,2025-03-19,10
+LEAD-0279,Proposal,179021.6,Henry Brown,West,Technology,2024-11-19,2025-01-09,50
+LEAD-0280,Prospecting,122100.7,Henry Brown,Central,Technology,2024-09-17,2025-01-18,10
+LEAD-0281,Prospecting,234287.53,Alice Johnson,East,Clothing,2024-10-14,2025-03-30,10
+LEAD-0282,Negotiation,249022.48,David Lee,East,Food & Beverage,2024-08-07,2025-03-09,75
+LEAD-0283,Prospecting,236037.73,Olivia Lewis,South,Office Supplies,2024-10-17,2025-02-27,10
+LEAD-0284,Prospecting,156760.32,Rachel Scott,North,Furniture,2024-11-17,2025-01-13,10
+LEAD-0285,Prospecting,216227.07,Liam Jackson,East,Technology,2024-12-25,2025-03-27,10
+LEAD-0286,Proposal,196942.37,Alice Johnson,East,Office Supplies,2024-11-05,2025-03-27,50
+LEAD-0287,Qualification,218835.01,Alice Johnson,East,Furniture,2024-10-02,2025-03-24,25
+LEAD-0288,Qualification,239858.81,Sam Green,East,Food & Beverage,2024-10-01,2025-03-29,25
+LEAD-0289,Qualification,139547.0,Alice Johnson,South,Furniture,2024-07-28,2025-01-14,25
+LEAD-0290,Proposal,51573.62,Alice Johnson,East,Technology,2024-08-16,2025-01-28,50
+LEAD-0291,Negotiation,246490.58,David Lee,South,Furniture,2024-11-03,2025-01-29,75
+LEAD-0292,Prospecting,107729.71,Olivia Lewis,South,Furniture,2024-12-17,2025-03-02,10
+LEAD-0293,Prospecting,79095.17,Frank Wilson,East,Office Supplies,2024-08-07,2025-01-03,10
+LEAD-0294,Prospecting,48595.83,Emma Davis,Central,Technology,2024-08-14,2025-04-30,10
+LEAD-0295,Proposal,212111.07,Emma Davis,Central,Office Supplies,2024-10-28,2025-03-09,50
+LEAD-0296,Qualification,56005.88,Frank Wilson,Central,Furniture,2024-08-09,2025-02-28,25
+LEAD-0297,Negotiation,31801.5,Tina Adams,Central,Technology,2024-11-23,2025-03-24,75
+LEAD-0298,Negotiation,186619.29,Bob Martinez,North,Office Supplies,2024-08-23,2025-01-21,75
+LEAD-0299,Negotiation,209204.94,Grace Chen,North,Clothing,2024-10-19,2025-03-22,75
+LEAD-0300,Qualification,218052.15,Quinn Robinson,East,Food & Beverage,2024-08-07,2025-02-26,25
+LEAD-0301,Prospecting,158017.98,Sam Green,West,Technology,2024-08-07,2025-01-20,10
+LEAD-0302,Qualification,50966.76,Liam Jackson,East,Furniture,2024-07-09,2025-01-25,25
+LEAD-0303,Negotiation,127755.78,Karen Thompson,Central,Food & Beverage,2024-07-16,2025-04-15,75
+LEAD-0304,Proposal,67132.96,Rachel Scott,West,Furniture,2024-11-12,2025-02-26,50
+LEAD-0305,Proposal,207052.35,Karen Thompson,North,Furniture,2024-12-20,2025-02-13,50
+LEAD-0306,Qualification,225792.32,Liam Jackson,North,Clothing,2024-08-02,2025-02-10,25
+LEAD-0307,Prospecting,105530.75,James Anderson,South,Clothing,2024-12-06,2025-04-27,10
+LEAD-0308,Qualification,87711.32,Noah Clark,Central,Office Supplies,2024-11-08,2025-02-06,25
+LEAD-0309,Proposal,77827.18,Karen Thompson,West,Furniture,2024-10-12,2025-01-02,50
+LEAD-0310,Prospecting,8273.3,Rachel Scott,West,Technology,2024-10-05,2025-03-13,10
+LEAD-0311,Prospecting,169346.69,Tina Adams,North,Office Supplies,2024-08-15,2025-04-20,10
+LEAD-0312,Closed Lost,92454.95,Henry Brown,East,Technology,2024-11-04,2025-03-22,0
+LEAD-0313,Closed Lost,177143.0,Sam Green,East,Clothing,2024-11-26,2025-03-17,0
+LEAD-0314,Closed Won,178667.28,Emma Davis,North,Food & Beverage,2024-11-15,2025-04-20,100
+LEAD-0315,Proposal,68420.53,Alice Johnson,South,Technology,2024-07-14,2025-04-14,50
+LEAD-0316,Negotiation,102965.79,Olivia Lewis,Central,Furniture,2024-07-10,2025-03-02,75
+LEAD-0317,Proposal,155628.44,David Lee,East,Technology,2024-12-03,2025-04-07,50
+LEAD-0318,Closed Lost,208904.2,Quinn Robinson,West,Clothing,2024-08-09,2025-04-13,0
+LEAD-0319,Closed Won,155315.17,Paul Walker,North,Furniture,2024-11-08,2025-03-08,100
+LEAD-0320,Negotiation,125840.06,Tina Adams,North,Furniture,2024-10-21,2025-04-18,75
+LEAD-0321,Negotiation,33781.78,Carol White,South,Furniture,2024-09-05,2025-04-01,75
+LEAD-0322,Closed Won,94408.19,Liam Jackson,Central,Clothing,2024-07-22,2025-02-17,100
+LEAD-0323,Prospecting,141198.59,Quinn Robinson,North,Clothing,2024-09-24,2025-01-08,10
+LEAD-0324,Qualification,76282.15,Sam Green,South,Clothing,2024-11-10,2025-03-01,25
+LEAD-0325,Prospecting,159766.89,Olivia Lewis,Central,Technology,2024-07-14,2025-02-13,10
+LEAD-0326,Prospecting,68103.69,Mia Harris,Central,Office Supplies,2024-09-14,2025-02-14,10
+LEAD-0327,Proposal,34318.29,James Anderson,North,Furniture,2024-12-12,2025-04-11,50
+LEAD-0328,Proposal,137378.43,Mia Harris,West,Technology,2024-07-06,2025-02-14,50
+LEAD-0329,Proposal,49880.77,Bob Martinez,Central,Food & Beverage,2024-09-22,2025-03-27,50
+LEAD-0330,Prospecting,115084.54,David Lee,North,Furniture,2024-10-22,2025-03-03,10
+LEAD-0331,Prospecting,17933.98,Henry Brown,Central,Food & Beverage,2024-10-25,2025-03-17,10
+LEAD-0332,Qualification,198246.53,Olivia Lewis,East,Office Supplies,2024-10-14,2025-02-09,25
+LEAD-0333,Closed Won,15094.38,Olivia Lewis,East,Technology,2024-07-04,2025-02-06,100
+LEAD-0334,Prospecting,191063.33,Tina Adams,West,Furniture,2024-08-21,2025-03-27,10
+LEAD-0335,Closed Won,82884.82,Tina Adams,West,Office Supplies,2024-10-20,2025-04-07,100
+LEAD-0336,Proposal,118780.29,Frank Wilson,West,Furniture,2024-12-18,2025-03-02,50
+LEAD-0337,Negotiation,175116.11,Rachel Scott,Central,Office Supplies,2024-08-30,2025-02-22,75
+LEAD-0338,Closed Won,148678.46,James Anderson,East,Food & Beverage,2024-10-17,2025-03-29,100
+LEAD-0339,Qualification,213748.55,Grace Chen,West,Technology,2024-10-14,2025-01-26,25
+LEAD-0340,Prospecting,79263.84,Noah Clark,West,Food & Beverage,2024-07-28,2025-03-02,10
+LEAD-0341,Qualification,112086.55,Sam Green,South,Furniture,2024-11-16,2025-04-27,25
+LEAD-0342,Negotiation,205323.44,James Anderson,East,Technology,2024-08-31,2025-02-15,75
+LEAD-0343,Proposal,160735.91,Bob Martinez,West,Furniture,2024-08-03,2025-02-15,50
+LEAD-0344,Qualification,77846.76,Karen Thompson,East,Food & Beverage,2024-07-26,2025-02-25,25
+LEAD-0345,Prospecting,172860.01,Quinn Robinson,East,Office Supplies,2024-09-22,2025-04-06,10
+LEAD-0346,Prospecting,63728.7,Alice Johnson,Central,Food & Beverage,2024-08-29,2025-02-06,10
+LEAD-0347,Proposal,225998.3,Rachel Scott,East,Clothing,2024-09-14,2025-01-05,50
+LEAD-0348,Proposal,210220.59,Grace Chen,West,Furniture,2024-12-23,2025-03-13,50
+LEAD-0349,Qualification,198049.58,Alice Johnson,East,Office Supplies,2024-07-13,2025-02-03,25
+LEAD-0350,Qualification,20374.64,Tina Adams,East,Food & Beverage,2024-08-22,2025-04-28,25
+LEAD-0351,Negotiation,126809.11,Karen Thompson,Central,Food & Beverage,2024-12-11,2025-04-17,75
+LEAD-0352,Closed Won,84913.43,Tina Adams,North,Clothing,2024-08-09,2025-04-06,100
+LEAD-0353,Proposal,185560.21,Henry Brown,South,Technology,2024-11-30,2025-04-06,50
+LEAD-0354,Qualification,76611.71,Quinn Robinson,Central,Clothing,2024-12-18,2025-04-28,25
+LEAD-0355,Qualification,127121.08,Liam Jackson,Central,Food & Beverage,2024-12-05,2025-01-04,25
+LEAD-0356,Proposal,55799.69,Alice Johnson,East,Technology,2024-10-29,2025-01-28,50
+LEAD-0357,Negotiation,62555.9,James Anderson,Central,Office Supplies,2024-10-30,2025-03-25,75
+LEAD-0358,Prospecting,121265.12,Emma Davis,Central,Food & Beverage,2024-08-07,2025-04-12,10
+LEAD-0359,Qualification,223823.87,Alice Johnson,South,Food & Beverage,2024-12-14,2025-02-11,25
+LEAD-0360,Qualification,90601.73,Sam Green,North,Furniture,2024-08-06,2025-01-07,25
+LEAD-0361,Qualification,200727.95,James Anderson,North,Clothing,2024-11-09,2025-04-08,25
+LEAD-0362,Negotiation,103495.72,Irene Taylor,West,Clothing,2024-12-27,2025-04-22,75
+LEAD-0363,Qualification,52965.41,Tina Adams,Central,Technology,2024-11-09,2025-04-14,25
+LEAD-0364,Closed Won,244051.58,Bob Martinez,Central,Clothing,2024-09-15,2025-01-24,100
+LEAD-0365,Closed Won,135712.55,Mia Harris,Central,Technology,2024-09-09,2025-03-18,100
+LEAD-0366,Prospecting,129928.18,Bob Martinez,East,Office Supplies,2024-10-15,2025-03-08,10
+LEAD-0367,Closed Lost,29523.03,Noah Clark,South,Technology,2024-10-21,2025-03-11,0
+LEAD-0368,Proposal,116154.4,Rachel Scott,North,Food & Beverage,2024-07-25,2025-04-30,50
+LEAD-0369,Prospecting,26905.94,Rachel Scott,East,Furniture,2024-11-21,2025-04-12,10
+LEAD-0370,Proposal,138246.83,Noah Clark,Central,Technology,2024-08-25,2025-01-10,50
+LEAD-0371,Qualification,248198.54,Henry Brown,West,Technology,2024-10-20,2025-04-15,25
+LEAD-0372,Negotiation,239072.7,Olivia Lewis,North,Office Supplies,2024-08-03,2025-02-13,75
+LEAD-0373,Closed Lost,185918.45,Bob Martinez,Central,Food & Beverage,2024-09-17,2025-01-06,0
+LEAD-0374,Prospecting,96388.55,Mia Harris,Central,Technology,2024-09-22,2025-04-18,10
+LEAD-0375,Qualification,86697.48,Rachel Scott,South,Food & Beverage,2024-09-19,2025-01-25,25
+LEAD-0376,Prospecting,147871.61,Noah Clark,North,Furniture,2024-12-01,2025-04-08,10
+LEAD-0377,Negotiation,36163.42,Liam Jackson,East,Office Supplies,2024-08-04,2025-03-28,75
+LEAD-0378,Proposal,12939.46,Liam Jackson,East,Clothing,2024-12-18,2025-04-06,50
+LEAD-0379,Prospecting,223428.78,Paul Walker,South,Technology,2024-09-09,2025-01-04,10
+LEAD-0380,Negotiation,40902.51,Karen Thompson,East,Office Supplies,2024-12-02,2025-02-16,75
+LEAD-0381,Negotiation,91221.12,Carol White,Central,Food & Beverage,2024-08-04,2025-03-17,75
+LEAD-0382,Prospecting,130283.36,Alice Johnson,North,Furniture,2024-08-20,2025-02-05,10
+LEAD-0383,Qualification,245786.61,David Lee,West,Food & Beverage,2024-07-09,2025-03-21,25
+LEAD-0384,Closed Won,45536.68,Olivia Lewis,East,Technology,2024-12-11,2025-03-29,100
+LEAD-0385,Closed Lost,89986.38,Carol White,South,Food & Beverage,2024-12-30,2025-03-23,0
+LEAD-0386,Negotiation,240720.06,Frank Wilson,East,Technology,2024-12-29,2025-03-29,75
+LEAD-0387,Qualification,32896.02,Bob Martinez,East,Furniture,2024-07-17,2025-03-06,25
+LEAD-0388,Negotiation,198237.75,Emma Davis,North,Furniture,2024-12-29,2025-03-24,75
+LEAD-0389,Prospecting,133617.15,Irene Taylor,South,Furniture,2024-11-30,2025-02-10,10
+LEAD-0390,Prospecting,125331.12,Mia Harris,North,Office Supplies,2024-11-23,2025-02-09,10
+LEAD-0391,Closed Won,78967.06,Emma Davis,North,Office Supplies,2024-11-12,2025-04-12,100
+LEAD-0392,Proposal,205175.9,Emma Davis,South,Technology,2024-08-23,2025-01-08,50
+LEAD-0393,Closed Lost,63393.72,Mia Harris,South,Technology,2024-11-19,2025-02-14,0
+LEAD-0394,Proposal,13961.9,Henry Brown,North,Technology,2024-08-09,2025-03-20,50
+LEAD-0395,Qualification,176180.32,Paul Walker,South,Furniture,2024-10-09,2025-04-28,25
+LEAD-0396,Proposal,113430.7,Noah Clark,South,Office Supplies,2024-10-29,2025-04-16,50
+LEAD-0397,Closed Won,105355.52,Emma Davis,North,Furniture,2024-12-28,2025-04-23,100
+LEAD-0398,Prospecting,7288.99,Noah Clark,East,Food & Beverage,2024-10-29,2025-01-29,10
+LEAD-0399,Qualification,155051.3,Frank Wilson,North,Food & Beverage,2024-09-30,2025-01-08,25
+LEAD-0400,Qualification,229483.17,Paul Walker,North,Office Supplies,2024-10-17,2025-04-17,25
+LEAD-0401,Qualification,61339.38,Noah Clark,North,Clothing,2024-09-15,2025-02-25,25
+LEAD-0402,Proposal,154818.08,Frank Wilson,Central,Office Supplies,2024-07-31,2025-02-19,50
+LEAD-0403,Prospecting,137296.68,Karen Thompson,South,Furniture,2024-08-02,2025-02-23,10
+LEAD-0404,Closed Won,96335.06,Paul Walker,East,Technology,2024-07-12,2025-02-08,100
+LEAD-0405,Closed Won,248219.13,Olivia Lewis,Central,Furniture,2024-12-29,2025-04-18,100
+LEAD-0406,Negotiation,6476.56,David Lee,Central,Food & Beverage,2024-08-19,2025-02-18,75
+LEAD-0407,Qualification,191243.87,Grace Chen,South,Food & Beverage,2024-07-29,2025-04-01,25
+LEAD-0408,Prospecting,109031.74,Karen Thompson,South,Office Supplies,2024-11-06,2025-03-20,10
+LEAD-0409,Closed Won,40432.62,Grace Chen,Central,Technology,2024-11-03,2025-04-12,100
+LEAD-0410,Qualification,241383.31,Frank Wilson,West,Food & Beverage,2024-08-16,2025-01-27,25
+LEAD-0411,Qualification,12278.18,Karen Thompson,East,Technology,2024-09-08,2025-01-10,25
+LEAD-0412,Prospecting,232177.89,Alice Johnson,South,Clothing,2024-10-22,2025-01-08,10
+LEAD-0413,Prospecting,100224.8,James Anderson,East,Technology,2024-12-07,2025-03-07,10
+LEAD-0414,Qualification,51882.57,Paul Walker,North,Food & Beverage,2024-08-20,2025-04-11,25
+LEAD-0415,Closed Won,15307.84,David Lee,South,Furniture,2024-11-02,2025-01-07,100
+LEAD-0416,Prospecting,93494.41,Grace Chen,East,Food & Beverage,2024-11-10,2025-03-14,10
+LEAD-0417,Proposal,113044.85,Grace Chen,Central,Office Supplies,2024-10-20,2025-04-09,50
+LEAD-0418,Qualification,139697.57,Sam Green,East,Office Supplies,2024-12-23,2025-04-18,25
+LEAD-0419,Negotiation,160763.95,Noah Clark,South,Office Supplies,2024-10-16,2025-01-12,75
+LEAD-0420,Proposal,134919.15,Liam Jackson,West,Clothing,2024-11-29,2025-02-09,50
+LEAD-0421,Negotiation,247450.32,David Lee,South,Office Supplies,2024-12-03,2025-03-04,75
+LEAD-0422,Proposal,116506.39,Olivia Lewis,West,Furniture,2024-10-31,2025-03-29,50
+LEAD-0423,Negotiation,89406.89,Tina Adams,West,Office Supplies,2024-11-30,2025-03-16,75
+LEAD-0424,Proposal,109281.46,Olivia Lewis,West,Furniture,2024-10-03,2025-02-09,50
+LEAD-0425,Prospecting,57408.65,Frank Wilson,East,Technology,2024-12-22,2025-01-24,10
+LEAD-0426,Prospecting,175490.06,Grace Chen,West,Technology,2024-07-27,2025-04-22,10
+LEAD-0427,Negotiation,112941.12,Grace Chen,North,Office Supplies,2024-11-27,2025-04-04,75
+LEAD-0428,Qualification,67334.94,Frank Wilson,West,Food & Beverage,2024-11-22,2025-03-22,25
+LEAD-0429,Qualification,154573.66,Noah Clark,North,Furniture,2024-09-16,2025-04-06,25
+LEAD-0430,Proposal,56329.88,Paul Walker,Central,Technology,2024-08-11,2025-02-03,50
+LEAD-0431,Closed Won,219654.27,Alice Johnson,South,Office Supplies,2024-07-04,2025-03-10,100
+LEAD-0432,Qualification,189142.45,David Lee,South,Food & Beverage,2024-08-15,2025-03-20,25
+LEAD-0433,Closed Lost,182034.5,Emma Davis,North,Office Supplies,2024-10-02,2025-02-25,0
+LEAD-0434,Qualification,236995.65,Mia Harris,South,Technology,2024-11-04,2025-04-27,25
+LEAD-0435,Closed Won,236130.21,Irene Taylor,North,Furniture,2024-09-28,2025-04-29,100
+LEAD-0436,Prospecting,155842.43,Grace Chen,North,Office Supplies,2024-08-24,2025-04-23,10
+LEAD-0437,Proposal,176535.43,Olivia Lewis,East,Office Supplies,2024-08-25,2025-03-24,50
+LEAD-0438,Prospecting,212156.79,Carol White,South,Furniture,2024-12-23,2025-04-21,10
+LEAD-0439,Negotiation,229712.49,Liam Jackson,West,Technology,2024-10-17,2025-03-12,75
+LEAD-0440,Negotiation,189368.3,Tina Adams,North,Food & Beverage,2024-09-08,2025-04-22,75
+LEAD-0441,Prospecting,217456.13,James Anderson,Central,Food & Beverage,2024-09-20,2025-03-05,10
+LEAD-0442,Proposal,140897.85,Tina Adams,North,Technology,2024-11-25,2025-03-23,50
+LEAD-0443,Negotiation,60664.42,James Anderson,South,Food & Beverage,2024-12-25,2025-02-21,75
+LEAD-0444,Prospecting,140495.14,Rachel Scott,Central,Technology,2024-07-14,2025-02-12,10
+LEAD-0445,Prospecting,211447.32,Tina Adams,North,Food & Beverage,2024-11-04,2025-03-17,10
+LEAD-0446,Proposal,161928.73,Quinn Robinson,West,Technology,2024-11-15,2025-01-04,50
+LEAD-0447,Proposal,157739.08,Noah Clark,West,Clothing,2024-08-07,2025-03-09,50
+LEAD-0448,Prospecting,79607.55,Mia Harris,Central,Furniture,2024-07-10,2025-02-16,10
+LEAD-0449,Negotiation,39804.03,Olivia Lewis,West,Furniture,2024-12-01,2025-02-27,75
+LEAD-0450,Closed Lost,182845.73,Liam Jackson,Central,Clothing,2024-09-17,2025-04-27,0
+LEAD-0451,Qualification,227507.25,Quinn Robinson,West,Office Supplies,2024-12-28,2025-01-02,25
+LEAD-0452,Closed Won,5064.94,Henry Brown,South,Food & Beverage,2024-10-21,2025-01-31,100
+LEAD-0453,Closed Lost,166279.44,Tina Adams,South,Technology,2024-08-14,2025-03-23,0
+LEAD-0454,Negotiation,110384.83,Henry Brown,West,Furniture,2024-12-14,2025-03-19,75
+LEAD-0455,Proposal,173988.19,Quinn Robinson,Central,Technology,2024-07-14,2025-04-02,50
+LEAD-0456,Proposal,154610.0,Irene Taylor,South,Clothing,2024-08-14,2025-04-02,50
+LEAD-0457,Prospecting,178276.4,Bob Martinez,Central,Technology,2024-10-11,2025-04-19,10
+LEAD-0458,Prospecting,148671.02,David Lee,Central,Food & Beverage,2024-09-06,2025-02-23,10
+LEAD-0459,Proposal,140459.69,Olivia Lewis,East,Furniture,2024-08-13,2025-01-08,50
+LEAD-0460,Negotiation,29843.26,Quinn Robinson,Central,Technology,2024-12-10,2025-02-04,75
+LEAD-0461,Prospecting,24217.34,Noah Clark,South,Office Supplies,2024-10-08,2025-04-28,10
+LEAD-0462,Qualification,201020.17,Karen Thompson,West,Technology,2024-09-18,2025-01-29,25
+LEAD-0463,Prospecting,156585.84,Emma Davis,East,Furniture,2024-11-13,2025-03-11,10
+LEAD-0464,Qualification,216543.06,Grace Chen,West,Furniture,2024-10-23,2025-02-18,25
+LEAD-0465,Proposal,138457.77,Bob Martinez,South,Food & Beverage,2024-11-08,2025-03-19,50
+LEAD-0466,Prospecting,117400.0,Irene Taylor,South,Food & Beverage,2024-11-16,2025-04-04,10
+LEAD-0467,Qualification,181630.71,Irene Taylor,Central,Technology,2024-07-14,2025-03-02,25
+LEAD-0468,Closed Won,10527.51,Karen Thompson,East,Technology,2024-11-27,2025-03-29,100
+LEAD-0469,Prospecting,88556.33,Karen Thompson,South,Technology,2024-09-04,2025-04-11,10
+LEAD-0470,Qualification,133614.33,Noah Clark,North,Furniture,2024-08-07,2025-03-27,25
+LEAD-0471,Proposal,97391.55,Sam Green,North,Food & Beverage,2024-11-05,2025-03-14,50
+LEAD-0472,Proposal,150722.08,David Lee,Central,Office Supplies,2024-11-12,2025-04-05,50
+LEAD-0473,Negotiation,181586.25,David Lee,West,Technology,2024-07-13,2025-01-24,75
+LEAD-0474,Proposal,88656.07,James Anderson,North,Furniture,2024-11-23,2025-03-28,50
+LEAD-0475,Prospecting,214975.53,Noah Clark,Central,Furniture,2024-09-18,2025-01-20,10
+LEAD-0476,Prospecting,227067.7,Emma Davis,West,Clothing,2024-09-21,2025-03-06,10
+LEAD-0477,Proposal,194837.59,Frank Wilson,North,Food & Beverage,2024-11-28,2025-04-25,50
+LEAD-0478,Prospecting,205022.34,Bob Martinez,West,Furniture,2024-08-03,2025-04-23,10
+LEAD-0479,Qualification,235219.39,Sam Green,South,Clothing,2024-07-28,2025-02-14,25
+LEAD-0480,Proposal,32788.18,Irene Taylor,East,Food & Beverage,2024-10-26,2025-02-04,50
+LEAD-0481,Qualification,91636.96,David Lee,South,Clothing,2024-12-14,2025-01-30,25
+LEAD-0482,Proposal,222006.6,Henry Brown,West,Furniture,2024-07-05,2025-02-11,50
+LEAD-0483,Proposal,88463.04,Henry Brown,West,Clothing,2024-11-11,2025-04-14,50
+LEAD-0484,Negotiation,33276.55,Rachel Scott,North,Furniture,2024-07-21,2025-01-22,75
+LEAD-0485,Proposal,100150.32,Mia Harris,East,Technology,2024-12-31,2025-02-05,50
+LEAD-0486,Qualification,55770.94,James Anderson,South,Technology,2024-09-02,2025-03-18,25
+LEAD-0487,Qualification,216699.94,Henry Brown,East,Food & Beverage,2024-10-07,2025-03-12,25
+LEAD-0488,Closed Won,112287.64,Noah Clark,South,Technology,2024-10-10,2025-01-28,100
+LEAD-0489,Qualification,81023.3,Olivia Lewis,West,Office Supplies,2024-10-07,2025-04-06,25
+LEAD-0490,Proposal,169238.66,Liam Jackson,East,Clothing,2024-08-11,2025-02-22,50
+LEAD-0491,Prospecting,245670.12,Frank Wilson,West,Office Supplies,2024-09-29,2025-03-08,10
+LEAD-0492,Proposal,178143.77,Carol White,East,Food & Beverage,2024-11-27,2025-02-01,50
+LEAD-0493,Prospecting,169070.21,Noah Clark,East,Food & Beverage,2024-12-09,2025-01-15,10
+LEAD-0494,Qualification,193326.13,Tina Adams,West,Furniture,2024-10-12,2025-02-02,25
+LEAD-0495,Closed Won,33782.67,Bob Martinez,West,Office Supplies,2024-09-22,2025-04-09,100
+LEAD-0496,Negotiation,25235.6,Emma Davis,North,Furniture,2024-07-09,2025-03-30,75
+LEAD-0497,Proposal,208673.87,Alice Johnson,Central,Clothing,2024-09-16,2025-04-04,50
+LEAD-0498,Prospecting,244901.45,Quinn Robinson,West,Technology,2024-08-10,2025-01-28,10
+LEAD-0499,Prospecting,148796.21,James Anderson,West,Clothing,2024-08-04,2025-01-30,10
+LEAD-0500,Prospecting,22162.04,Olivia Lewis,West,Technology,2024-10-25,2025-04-13,10
+LEAD-0501,Prospecting,122735.37,Alice Johnson,West,Furniture,2024-08-01,2025-03-27,10
+LEAD-0502,Qualification,63293.75,Henry Brown,North,Food & Beverage,2024-09-16,2025-03-01,25
+LEAD-0503,Qualification,222775.81,Alice Johnson,South,Food & Beverage,2024-11-25,2025-04-18,25
+LEAD-0504,Negotiation,97959.54,Olivia Lewis,East,Technology,2024-12-22,2025-01-12,75
+LEAD-0505,Proposal,159854.45,Mia Harris,West,Technology,2024-09-20,2025-01-04,50
+LEAD-0506,Qualification,213335.88,Karen Thompson,South,Furniture,2024-12-04,2025-01-17,25
+LEAD-0507,Prospecting,222733.54,Mia Harris,West,Food & Beverage,2024-10-15,2025-02-05,10
+LEAD-0508,Prospecting,153549.47,Tina Adams,South,Technology,2024-11-25,2025-01-30,10
+LEAD-0509,Closed Won,31043.52,Sam Green,South,Clothing,2024-08-17,2025-01-28,100
+LEAD-0510,Qualification,140508.15,Frank Wilson,North,Clothing,2024-10-02,2025-04-10,25
+LEAD-0511,Negotiation,196143.64,Liam Jackson,East,Clothing,2024-09-24,2025-03-28,75
+LEAD-0512,Qualification,238253.71,James Anderson,South,Clothing,2024-11-20,2025-01-07,25
+LEAD-0513,Qualification,141586.91,Henry Brown,North,Food & Beverage,2024-12-14,2025-01-27,25
+LEAD-0514,Negotiation,59702.5,Alice Johnson,East,Clothing,2024-11-24,2025-04-28,75
+LEAD-0515,Negotiation,35908.64,Noah Clark,South,Technology,2024-07-27,2025-02-19,75
+LEAD-0516,Prospecting,80430.41,Henry Brown,North,Food & Beverage,2024-08-28,2025-04-08,10
+LEAD-0517,Qualification,210126.69,Bob Martinez,South,Office Supplies,2024-08-25,2025-03-14,25
+LEAD-0518,Prospecting,77942.87,Olivia Lewis,East,Food & Beverage,2024-07-27,2025-03-29,10
+LEAD-0519,Proposal,47390.36,Sam Green,East,Furniture,2024-07-06,2025-03-28,50
+LEAD-0520,Proposal,36646.32,David Lee,West,Food & Beverage,2024-07-15,2025-04-24,50
+LEAD-0521,Prospecting,5997.82,James Anderson,South,Clothing,2024-07-09,2025-01-08,10
+LEAD-0522,Negotiation,60666.16,Irene Taylor,West,Clothing,2024-11-10,2025-02-07,75
+LEAD-0523,Proposal,96864.34,Tina Adams,West,Food & Beverage,2024-09-04,2025-03-12,50
+LEAD-0524,Prospecting,67091.98,Carol White,South,Technology,2024-10-06,2025-04-01,10
+LEAD-0525,Proposal,23955.68,Olivia Lewis,Central,Office Supplies,2024-08-29,2025-01-21,50
+LEAD-0526,Qualification,89062.49,Liam Jackson,East,Clothing,2024-12-20,2025-01-04,25
+LEAD-0527,Prospecting,199842.05,Henry Brown,South,Furniture,2024-12-13,2025-03-18,10
+LEAD-0528,Negotiation,164203.25,James Anderson,North,Furniture,2024-12-14,2025-02-10,75
+LEAD-0529,Prospecting,207487.82,Mia Harris,South,Clothing,2024-09-23,2025-01-08,10
+LEAD-0530,Prospecting,218862.3,Sam Green,South,Office Supplies,2024-10-23,2025-04-29,10
+LEAD-0531,Prospecting,201326.15,Henry Brown,East,Clothing,2024-12-02,2025-03-30,10
+LEAD-0532,Proposal,111809.22,Rachel Scott,South,Office Supplies,2024-12-01,2025-04-25,50
+LEAD-0533,Proposal,218624.66,Bob Martinez,North,Food & Beverage,2024-08-04,2025-02-28,50
+LEAD-0534,Negotiation,42619.45,Noah Clark,West,Food & Beverage,2024-10-18,2025-01-10,75
+LEAD-0535,Negotiation,112686.95,Quinn Robinson,East,Food & Beverage,2024-09-10,2025-01-10,75
+LEAD-0536,Qualification,31492.81,Noah Clark,Central,Office Supplies,2024-12-14,2025-02-18,25
+LEAD-0537,Qualification,7011.87,Rachel Scott,West,Office Supplies,2024-08-14,2025-01-01,25
+LEAD-0538,Negotiation,110608.09,David Lee,Central,Food & Beverage,2024-11-19,2025-03-07,75
+LEAD-0539,Prospecting,23066.0,Olivia Lewis,East,Furniture,2024-09-23,2025-01-03,10
+LEAD-0540,Prospecting,96474.93,Tina Adams,East,Furniture,2024-12-16,2025-02-08,10
+LEAD-0541,Proposal,163706.18,Tina Adams,South,Clothing,2024-11-07,2025-02-28,50
+LEAD-0542,Prospecting,13288.2,Paul Walker,East,Clothing,2024-12-21,2025-03-15,10
+LEAD-0543,Closed Won,99112.93,David Lee,South,Clothing,2024-10-03,2025-02-28,100
+LEAD-0544,Prospecting,179215.07,Olivia Lewis,North,Office Supplies,2024-12-23,2025-01-12,10
+LEAD-0545,Prospecting,237950.64,Frank Wilson,South,Furniture,2024-07-06,2025-01-12,10
+LEAD-0546,Negotiation,37848.8,Carol White,Central,Technology,2024-08-13,2025-04-08,75
+LEAD-0547,Prospecting,43266.46,Bob Martinez,East,Furniture,2024-12-09,2025-03-18,10
+LEAD-0548,Qualification,8807.51,Irene Taylor,West,Office Supplies,2024-08-29,2025-01-20,25
+LEAD-0549,Prospecting,197424.37,Noah Clark,West,Technology,2024-10-31,2025-03-02,10
+LEAD-0550,Negotiation,81136.53,Sam Green,East,Clothing,2024-12-14,2025-02-14,75
+LEAD-0551,Proposal,69435.68,Noah Clark,North,Food & Beverage,2024-07-11,2025-03-25,50
+LEAD-0552,Prospecting,226080.03,Frank Wilson,South,Office Supplies,2024-07-05,2025-03-10,10
+LEAD-0553,Qualification,217319.46,Henry Brown,West,Food & Beverage,2024-10-14,2025-04-07,25
+LEAD-0554,Proposal,149682.44,David Lee,North,Food & Beverage,2024-08-31,2025-01-13,50
+LEAD-0555,Proposal,200041.09,Quinn Robinson,Central,Technology,2024-09-30,2025-04-30,50
+LEAD-0556,Prospecting,188742.78,Emma Davis,South,Technology,2024-10-24,2025-01-27,10
+LEAD-0557,Prospecting,134705.21,Alice Johnson,North,Office Supplies,2024-12-31,2025-03-05,10
+LEAD-0558,Proposal,9378.75,Alice Johnson,West,Technology,2024-09-20,2025-04-13,50
+LEAD-0559,Negotiation,23888.8,Alice Johnson,West,Technology,2024-07-23,2025-03-20,75
+LEAD-0560,Proposal,203816.55,Bob Martinez,North,Clothing,2024-09-04,2025-01-13,50
+LEAD-0561,Qualification,134515.28,Karen Thompson,East,Technology,2024-08-17,2025-01-20,25
+LEAD-0562,Prospecting,230061.9,Paul Walker,North,Clothing,2024-08-05,2025-04-11,10
+LEAD-0563,Negotiation,214798.61,Rachel Scott,North,Technology,2024-12-24,2025-01-12,75
+LEAD-0564,Prospecting,143541.74,Karen Thompson,West,Office Supplies,2024-07-26,2025-01-17,10
+LEAD-0565,Closed Won,86032.19,Carol White,North,Clothing,2024-10-01,2025-02-23,100
+LEAD-0566,Proposal,12394.81,Rachel Scott,West,Office Supplies,2024-07-20,2025-01-05,50
+LEAD-0567,Closed Lost,47453.53,Tina Adams,West,Food & Beverage,2024-12-26,2025-02-08,0
+LEAD-0568,Prospecting,80859.98,Liam Jackson,South,Office Supplies,2024-10-18,2025-04-17,10
+LEAD-0569,Prospecting,233821.44,Quinn Robinson,West,Office Supplies,2024-12-16,2025-03-17,10
+LEAD-0570,Qualification,97436.79,Grace Chen,East,Furniture,2024-10-24,2025-02-21,25
+LEAD-0571,Proposal,63921.39,Henry Brown,East,Food & Beverage,2024-11-04,2025-02-21,50
+LEAD-0572,Qualification,101615.51,Alice Johnson,South,Food & Beverage,2024-11-12,2025-01-01,25
+LEAD-0573,Proposal,201660.83,Noah Clark,West,Technology,2024-11-19,2025-02-22,50
+LEAD-0574,Negotiation,200650.4,Olivia Lewis,North,Food & Beverage,2024-08-19,2025-03-11,75
+LEAD-0575,Proposal,134189.24,Grace Chen,South,Food & Beverage,2024-08-25,2025-03-12,50
+LEAD-0576,Qualification,168339.25,Grace Chen,South,Food & Beverage,2024-10-24,2025-01-02,25
+LEAD-0577,Negotiation,58788.37,Frank Wilson,East,Furniture,2024-12-26,2025-03-14,75
+LEAD-0578,Proposal,37020.45,Bob Martinez,East,Food & Beverage,2024-08-22,2025-03-22,50
+LEAD-0579,Closed Won,219755.49,Sam Green,East,Technology,2024-11-01,2025-03-21,100
+LEAD-0580,Negotiation,18278.37,James Anderson,South,Technology,2024-11-09,2025-02-15,75
+LEAD-0581,Proposal,204782.72,Frank Wilson,North,Office Supplies,2024-08-02,2025-04-02,50
+LEAD-0582,Prospecting,238016.32,James Anderson,Central,Food & Beverage,2024-11-15,2025-03-04,10
+LEAD-0583,Qualification,134840.17,Henry Brown,Central,Furniture,2024-10-19,2025-02-15,25
+LEAD-0584,Qualification,187778.7,Henry Brown,South,Technology,2024-09-02,2025-01-31,25
+LEAD-0585,Qualification,248466.36,David Lee,West,Technology,2024-11-16,2025-03-09,25
+LEAD-0586,Negotiation,173902.0,Tina Adams,East,Clothing,2024-07-06,2025-04-25,75
+LEAD-0587,Negotiation,156015.22,David Lee,West,Food & Beverage,2024-08-26,2025-02-22,75
+LEAD-0588,Negotiation,81798.23,Noah Clark,Central,Furniture,2024-11-27,2025-03-24,75
+LEAD-0589,Qualification,122037.19,Paul Walker,South,Food & Beverage,2024-12-06,2025-01-27,25
+LEAD-0590,Prospecting,53059.01,Grace Chen,North,Office Supplies,2024-08-07,2025-03-16,10
+LEAD-0591,Closed Won,204125.78,Frank Wilson,Central,Furniture,2024-08-11,2025-02-01,100
+LEAD-0592,Proposal,167298.24,Olivia Lewis,North,Food & Beverage,2024-12-20,2025-04-23,50
+LEAD-0593,Qualification,141764.21,Tina Adams,North,Furniture,2024-11-13,2025-02-15,25
+LEAD-0594,Qualification,222827.17,Alice Johnson,Central,Technology,2024-08-12,2025-04-14,25
+LEAD-0595,Prospecting,154963.63,Olivia Lewis,North,Furniture,2024-07-14,2025-03-25,10
+LEAD-0596,Qualification,46841.95,Liam Jackson,East,Furniture,2024-12-13,2025-03-23,25
+LEAD-0597,Qualification,220884.48,Carol White,West,Office Supplies,2024-09-20,2025-03-07,25
+LEAD-0598,Proposal,12587.76,Irene Taylor,South,Furniture,2024-11-05,2025-02-09,50
+LEAD-0599,Qualification,10836.42,Bob Martinez,Central,Technology,2024-11-10,2025-02-20,25
+LEAD-0600,Qualification,71609.7,Alice Johnson,West,Office Supplies,2024-10-19,2025-01-05,25
+LEAD-0601,Prospecting,74117.36,James Anderson,South,Clothing,2024-11-25,2025-03-23,10
+LEAD-0602,Qualification,22604.53,Alice Johnson,East,Furniture,2024-08-31,2025-01-29,25
+LEAD-0603,Negotiation,124098.99,Rachel Scott,West,Technology,2024-08-07,2025-01-26,75
+LEAD-0604,Closed Lost,53917.82,Rachel Scott,South,Technology,2024-12-09,2025-01-04,0
+LEAD-0605,Qualification,177266.87,Emma Davis,Central,Furniture,2024-08-10,2025-01-12,25
+LEAD-0606,Qualification,190001.09,Mia Harris,Central,Technology,2024-10-11,2025-02-15,25
+LEAD-0607,Qualification,239436.88,Karen Thompson,East,Office Supplies,2024-11-09,2025-03-13,25
+LEAD-0608,Prospecting,240531.2,Quinn Robinson,East,Technology,2024-08-04,2025-03-31,10
+LEAD-0609,Prospecting,244687.34,Mia Harris,North,Office Supplies,2024-12-04,2025-04-10,10
+LEAD-0610,Prospecting,195373.96,Grace Chen,East,Food & Beverage,2024-08-13,2025-02-23,10
+LEAD-0611,Negotiation,39799.76,Bob Martinez,West,Food & Beverage,2024-08-19,2025-04-23,75
+LEAD-0612,Qualification,36390.33,Quinn Robinson,West,Clothing,2024-12-06,2025-03-24,25
+LEAD-0613,Negotiation,133663.19,Sam Green,North,Furniture,2024-07-26,2025-04-06,75
+LEAD-0614,Qualification,177565.81,Emma Davis,East,Technology,2024-08-30,2025-01-30,25
+LEAD-0615,Qualification,81554.36,Bob Martinez,South,Furniture,2024-10-21,2025-01-23,25
+LEAD-0616,Closed Won,67362.38,Grace Chen,West,Office Supplies,2024-07-31,2025-01-28,100
+LEAD-0617,Prospecting,185021.57,Mia Harris,Central,Office Supplies,2024-11-26,2025-03-16,10
+LEAD-0618,Prospecting,51317.72,Karen Thompson,West,Office Supplies,2024-07-24,2025-02-24,10
+LEAD-0619,Prospecting,35796.64,Tina Adams,North,Office Supplies,2024-10-14,2025-04-04,10
+LEAD-0620,Proposal,108139.54,Emma Davis,West,Furniture,2024-12-06,2025-01-17,50
+LEAD-0621,Qualification,241436.13,Tina Adams,West,Technology,2024-10-13,2025-01-17,25
+LEAD-0622,Prospecting,40814.79,James Anderson,East,Clothing,2024-11-21,2025-04-25,10
+LEAD-0623,Proposal,151365.54,Liam Jackson,West,Food & Beverage,2024-12-16,2025-04-19,50
+LEAD-0624,Prospecting,94975.47,Frank Wilson,North,Food & Beverage,2024-11-15,2025-01-29,10
+LEAD-0625,Prospecting,87815.05,Irene Taylor,North,Furniture,2024-10-13,2025-01-26,10
+LEAD-0626,Negotiation,108722.39,James Anderson,East,Furniture,2024-08-06,2025-03-06,75
+LEAD-0627,Proposal,47156.05,Irene Taylor,South,Furniture,2024-08-13,2025-04-06,50
+LEAD-0628,Qualification,146568.84,Olivia Lewis,West,Furniture,2024-07-13,2025-01-15,25
+LEAD-0629,Qualification,78286.15,Frank Wilson,East,Office Supplies,2024-12-16,2025-02-05,25
+LEAD-0630,Prospecting,165797.52,Liam Jackson,South,Clothing,2024-12-28,2025-01-17,10
+LEAD-0631,Proposal,163669.44,James Anderson,West,Office Supplies,2024-07-22,2025-04-15,50
+LEAD-0632,Proposal,150734.33,Emma Davis,Central,Technology,2024-07-21,2025-02-25,50
+LEAD-0633,Proposal,166447.48,Emma Davis,South,Furniture,2024-10-16,2025-01-14,50
+LEAD-0634,Proposal,154386.81,Frank Wilson,North,Clothing,2024-10-13,2025-02-14,50
+LEAD-0635,Negotiation,15015.12,Grace Chen,North,Technology,2024-10-13,2025-04-11,75
+LEAD-0636,Qualification,134130.89,Karen Thompson,East,Technology,2024-09-20,2025-01-28,25
+LEAD-0637,Closed Lost,63398.65,Tina Adams,Central,Food & Beverage,2024-07-30,2025-03-07,0
+LEAD-0638,Closed Lost,53816.03,Liam Jackson,Central,Furniture,2024-09-26,2025-01-31,0
+LEAD-0639,Qualification,234043.66,Tina Adams,West,Office Supplies,2024-09-28,2025-03-08,25
+LEAD-0640,Prospecting,222300.54,Mia Harris,West,Furniture,2024-09-30,2025-04-15,10
+LEAD-0641,Qualification,11354.83,Mia Harris,West,Office Supplies,2024-11-15,2025-02-04,25
+LEAD-0642,Prospecting,173500.19,Bob Martinez,Central,Clothing,2024-08-24,2025-01-31,10
+LEAD-0643,Proposal,72264.04,Grace Chen,North,Furniture,2024-12-27,2025-02-12,50
+LEAD-0644,Proposal,102469.39,Emma Davis,East,Furniture,2024-08-25,2025-01-10,50
+LEAD-0645,Qualification,82465.01,Rachel Scott,West,Furniture,2024-08-02,2025-03-08,25
+LEAD-0646,Prospecting,11582.88,Carol White,West,Furniture,2024-12-05,2025-03-27,10
+LEAD-0647,Prospecting,191393.28,Liam Jackson,East,Food & Beverage,2024-12-01,2025-01-05,10
+LEAD-0648,Negotiation,163396.42,Noah Clark,East,Furniture,2024-11-22,2025-01-31,75
+LEAD-0649,Qualification,84875.31,Rachel Scott,South,Furniture,2024-11-12,2025-04-13,25
+LEAD-0650,Proposal,94407.62,Olivia Lewis,Central,Office Supplies,2024-12-08,2025-03-10,50
+LEAD-0651,Qualification,46099.25,Paul Walker,West,Food & Beverage,2024-11-28,2025-02-01,25
+LEAD-0652,Closed Lost,173668.48,Henry Brown,South,Food & Beverage,2024-08-18,2025-04-28,0
+LEAD-0653,Prospecting,129151.1,Bob Martinez,East,Office Supplies,2024-11-18,2025-03-26,10
+LEAD-0654,Prospecting,129163.46,Rachel Scott,Central,Food & Beverage,2024-11-25,2025-04-27,10
+LEAD-0655,Prospecting,155377.23,Alice Johnson,East,Clothing,2024-08-18,2025-03-30,10
+LEAD-0656,Prospecting,13336.92,Quinn Robinson,Central,Office Supplies,2024-09-02,2025-04-30,10
+LEAD-0657,Qualification,165424.36,Sam Green,North,Clothing,2024-09-05,2025-02-04,25
+LEAD-0658,Prospecting,182392.08,Mia Harris,North,Clothing,2024-07-30,2025-01-31,10
+LEAD-0659,Qualification,156176.19,Mia Harris,East,Office Supplies,2024-08-16,2025-04-15,25
+LEAD-0660,Closed Won,79716.56,Bob Martinez,Central,Technology,2024-10-22,2025-03-20,100
+LEAD-0661,Qualification,37637.5,Liam Jackson,South,Technology,2024-12-07,2025-03-15,25
+LEAD-0662,Negotiation,16795.38,Sam Green,South,Office Supplies,2024-09-03,2025-01-08,75
+LEAD-0663,Negotiation,143635.73,Liam Jackson,East,Furniture,2024-09-15,2025-02-27,75
+LEAD-0664,Prospecting,149510.88,Tina Adams,Central,Technology,2024-10-15,2025-01-19,10
+LEAD-0665,Qualification,197785.32,Mia Harris,West,Office Supplies,2024-09-16,2025-01-07,25
+LEAD-0666,Negotiation,94310.01,Paul Walker,West,Furniture,2024-08-04,2025-03-22,75
+LEAD-0667,Prospecting,94896.66,Bob Martinez,Central,Clothing,2024-09-21,2025-03-19,10
+LEAD-0668,Prospecting,146374.52,Olivia Lewis,North,Furniture,2024-12-06,2025-01-16,10
+LEAD-0669,Proposal,234873.02,Frank Wilson,South,Food & Beverage,2024-10-18,2025-01-03,50
+LEAD-0670,Qualification,219872.17,Liam Jackson,West,Furniture,2024-08-08,2025-01-13,25
+LEAD-0671,Qualification,130529.82,James Anderson,East,Food & Beverage,2024-11-07,2025-02-12,25
+LEAD-0672,Prospecting,10823.81,Grace Chen,East,Office Supplies,2024-11-21,2025-04-30,10
+LEAD-0673,Qualification,167945.05,Tina Adams,Central,Furniture,2024-12-15,2025-02-24,25
+LEAD-0674,Qualification,13853.34,Liam Jackson,South,Furniture,2024-11-08,2025-03-04,25
+LEAD-0675,Negotiation,129230.84,Karen Thompson,Central,Technology,2024-08-10,2025-01-24,75
+LEAD-0676,Prospecting,205950.88,Rachel Scott,South,Clothing,2024-12-31,2025-01-18,10
+LEAD-0677,Qualification,213958.28,Noah Clark,West,Furniture,2024-12-01,2025-02-12,25
+LEAD-0678,Qualification,102080.98,Tina Adams,East,Office Supplies,2024-12-10,2025-01-29,25
+LEAD-0679,Qualification,114255.06,Olivia Lewis,Central,Furniture,2024-10-21,2025-04-22,25
+LEAD-0680,Negotiation,53043.72,Alice Johnson,North,Office Supplies,2024-12-05,2025-01-20,75
+LEAD-0681,Qualification,189306.27,Henry Brown,North,Furniture,2024-11-15,2025-04-26,25
+LEAD-0682,Prospecting,26118.72,Olivia Lewis,West,Furniture,2024-07-16,2025-01-12,10
+LEAD-0683,Prospecting,44580.6,Quinn Robinson,Central,Furniture,2024-07-31,2025-02-01,10
+LEAD-0684,Negotiation,89449.95,Noah Clark,North,Furniture,2024-08-07,2025-03-07,75
+LEAD-0685,Qualification,245151.83,Paul Walker,West,Food & Beverage,2024-12-21,2025-03-14,25
+LEAD-0686,Prospecting,186028.52,Tina Adams,North,Food & Beverage,2024-09-26,2025-03-23,10
+LEAD-0687,Qualification,169271.94,Frank Wilson,North,Food & Beverage,2024-12-03,2025-02-24,25
+LEAD-0688,Qualification,9391.29,Alice Johnson,Central,Clothing,2024-12-25,2025-02-12,25
+LEAD-0689,Proposal,196281.62,James Anderson,North,Technology,2024-11-20,2025-03-04,50
+LEAD-0690,Proposal,91472.34,Grace Chen,South,Clothing,2024-11-20,2025-03-14,50
+LEAD-0691,Prospecting,102724.57,Paul Walker,South,Furniture,2024-11-16,2025-02-22,10
+LEAD-0692,Qualification,125790.43,Mia Harris,South,Furniture,2024-07-04,2025-01-14,25
+LEAD-0693,Prospecting,151969.44,Carol White,Central,Food & Beverage,2024-07-28,2025-01-03,10
+LEAD-0694,Closed Won,179751.95,Rachel Scott,Central,Clothing,2024-09-20,2025-04-10,100
+LEAD-0695,Prospecting,242104.32,Irene Taylor,North,Furniture,2024-07-09,2025-02-13,10
+LEAD-0696,Proposal,108985.89,Quinn Robinson,North,Furniture,2024-11-22,2025-04-27,50
+LEAD-0697,Closed Won,72389.98,David Lee,South,Technology,2024-07-24,2025-04-13,100
+LEAD-0698,Prospecting,115190.99,Bob Martinez,West,Furniture,2024-11-14,2025-01-06,10
+LEAD-0699,Negotiation,76283.82,David Lee,North,Office Supplies,2024-11-28,2025-02-05,75
+LEAD-0700,Qualification,52195.82,Bob Martinez,Central,Clothing,2024-10-16,2025-04-24,25
+LEAD-0701,Qualification,228278.97,Liam Jackson,East,Clothing,2024-12-30,2025-03-26,25
+LEAD-0702,Proposal,142993.85,Sam Green,West,Office Supplies,2024-11-06,2025-02-03,50
+LEAD-0703,Closed Won,202232.79,David Lee,South,Office Supplies,2024-10-17,2025-04-16,100
+LEAD-0704,Qualification,48976.22,David Lee,South,Clothing,2024-09-03,2025-03-18,25
+LEAD-0705,Negotiation,76989.34,Noah Clark,East,Clothing,2024-08-16,2025-04-20,75
+LEAD-0706,Qualification,162282.13,Alice Johnson,West,Clothing,2024-07-07,2025-04-08,25
+LEAD-0707,Qualification,245575.55,Mia Harris,East,Clothing,2024-10-13,2025-04-27,25
+LEAD-0708,Negotiation,215666.31,Liam Jackson,East,Furniture,2024-08-11,2025-02-11,75
+LEAD-0709,Proposal,177804.19,James Anderson,Central,Furniture,2024-09-17,2025-03-19,50
+LEAD-0710,Qualification,181291.4,Olivia Lewis,South,Clothing,2024-09-14,2025-02-24,25
+LEAD-0711,Closed Lost,221435.23,Carol White,Central,Clothing,2024-12-28,2025-01-28,0
+LEAD-0712,Prospecting,104797.26,Emma Davis,West,Clothing,2024-10-29,2025-01-03,10
+LEAD-0713,Qualification,160851.36,David Lee,West,Food & Beverage,2024-07-19,2025-04-04,25
+LEAD-0714,Prospecting,134543.74,Grace Chen,West,Technology,2024-08-22,2025-03-13,10
+LEAD-0715,Qualification,24650.8,Henry Brown,Central,Furniture,2024-10-06,2025-03-28,25
+LEAD-0716,Closed Won,176862.21,Liam Jackson,Central,Furniture,2024-09-30,2025-01-13,100
+LEAD-0717,Prospecting,84775.03,Grace Chen,Central,Clothing,2024-07-27,2025-04-01,10
+LEAD-0718,Proposal,211606.09,Frank Wilson,West,Food & Beverage,2024-10-02,2025-01-10,50
+LEAD-0719,Negotiation,238731.51,Rachel Scott,North,Furniture,2024-12-23,2025-04-30,75
+LEAD-0720,Qualification,104093.55,Liam Jackson,Central,Technology,2024-08-02,2025-01-28,25
+LEAD-0721,Prospecting,198437.72,Carol White,Central,Office Supplies,2024-10-19,2025-02-01,10
+LEAD-0722,Proposal,183647.3,Alice Johnson,Central,Food & Beverage,2024-08-26,2025-01-26,50
+LEAD-0723,Closed Won,155863.02,Henry Brown,East,Food & Beverage,2024-11-24,2025-02-21,100
+LEAD-0724,Qualification,13518.06,Olivia Lewis,Central,Clothing,2024-11-05,2025-02-22,25
+LEAD-0725,Proposal,228153.42,Sam Green,East,Technology,2024-12-15,2025-03-17,50
+LEAD-0726,Prospecting,127510.91,Irene Taylor,East,Clothing,2024-08-29,2025-04-24,10
+LEAD-0727,Prospecting,186739.0,Sam Green,South,Clothing,2024-07-08,2025-04-18,10
+LEAD-0728,Proposal,43355.93,Noah Clark,North,Food & Beverage,2024-10-20,2025-04-19,50
+LEAD-0729,Proposal,108996.38,Grace Chen,East,Furniture,2024-11-03,2025-03-18,50
+LEAD-0730,Qualification,13126.56,Sam Green,East,Furniture,2024-07-08,2025-02-01,25
+LEAD-0731,Proposal,176447.52,Henry Brown,South,Office Supplies,2024-10-29,2025-01-15,50
+LEAD-0732,Prospecting,60462.32,Karen Thompson,West,Technology,2024-07-10,2025-03-23,10
+LEAD-0733,Negotiation,6350.71,Alice Johnson,West,Food & Beverage,2024-11-13,2025-01-24,75
+LEAD-0734,Qualification,206515.4,Liam Jackson,West,Clothing,2024-11-22,2025-04-21,25
+LEAD-0735,Negotiation,85194.62,Quinn Robinson,North,Food & Beverage,2024-10-09,2025-01-26,75
+LEAD-0736,Prospecting,171430.21,Carol White,Central,Furniture,2024-07-16,2025-01-18,10
+LEAD-0737,Qualification,186609.21,Liam Jackson,East,Furniture,2024-07-24,2025-03-16,25
+LEAD-0738,Prospecting,232938.28,David Lee,South,Technology,2024-12-14,2025-04-29,10
+LEAD-0739,Proposal,96890.59,Karen Thompson,Central,Clothing,2024-07-20,2025-04-19,50
+LEAD-0740,Prospecting,119501.74,Sam Green,North,Technology,2024-08-10,2025-02-03,10
+LEAD-0741,Proposal,20653.91,Emma Davis,Central,Food & Beverage,2024-12-15,2025-02-22,50
+LEAD-0742,Proposal,60596.99,Liam Jackson,Central,Food & Beverage,2024-11-06,2025-03-16,50
+LEAD-0743,Prospecting,156168.99,Quinn Robinson,West,Furniture,2024-12-08,2025-04-24,10
+LEAD-0744,Negotiation,219851.09,Quinn Robinson,East,Food & Beverage,2024-12-03,2025-03-17,75
+LEAD-0745,Prospecting,209626.85,Grace Chen,North,Furniture,2024-08-02,2025-03-20,10
+LEAD-0746,Negotiation,49170.95,Karen Thompson,West,Food & Beverage,2024-10-01,2025-03-19,75
+LEAD-0747,Prospecting,106411.16,Olivia Lewis,Central,Technology,2024-09-04,2025-01-19,10
+LEAD-0748,Proposal,88295.19,Liam Jackson,Central,Furniture,2024-09-23,2025-04-03,50
+LEAD-0749,Prospecting,84799.52,Henry Brown,South,Clothing,2024-11-08,2025-01-30,10
+LEAD-0750,Qualification,161974.94,Tina Adams,North,Office Supplies,2024-10-22,2025-03-25,25
+LEAD-0751,Proposal,207636.31,Noah Clark,South,Technology,2024-11-05,2025-04-14,50
+LEAD-0752,Negotiation,14870.58,Mia Harris,East,Clothing,2024-11-15,2025-03-26,75
+LEAD-0753,Proposal,87388.17,Paul Walker,West,Furniture,2024-07-25,2025-01-06,50
+LEAD-0754,Qualification,144502.48,Olivia Lewis,East,Food & Beverage,2024-10-05,2025-02-22,25
+LEAD-0755,Closed Lost,20848.82,David Lee,Central,Clothing,2024-07-10,2025-02-16,0
+LEAD-0756,Prospecting,188643.46,Tina Adams,South,Food & Beverage,2024-10-16,2025-02-14,10
+LEAD-0757,Qualification,104191.62,Liam Jackson,West,Food & Beverage,2024-10-28,2025-03-19,25
+LEAD-0758,Qualification,155358.11,Bob Martinez,East,Office Supplies,2024-11-20,2025-04-04,25
+LEAD-0759,Proposal,118784.55,Tina Adams,North,Technology,2024-07-27,2025-01-06,50
+LEAD-0760,Negotiation,187479.99,Henry Brown,South,Food & Beverage,2024-09-03,2025-04-04,75
+LEAD-0761,Proposal,125989.93,Sam Green,East,Technology,2024-09-08,2025-02-12,50
+LEAD-0762,Negotiation,195508.29,Tina Adams,West,Furniture,2024-11-24,2025-01-20,75
+LEAD-0763,Closed Won,24694.64,Quinn Robinson,South,Food & Beverage,2024-10-11,2025-04-12,100
+LEAD-0764,Proposal,38899.8,David Lee,East,Furniture,2024-08-07,2025-01-01,50
+LEAD-0765,Qualification,105811.3,Sam Green,North,Food & Beverage,2024-11-10,2025-01-09,25
+LEAD-0766,Prospecting,92562.04,Tina Adams,South,Clothing,2024-11-03,2025-01-14,10
+LEAD-0767,Prospecting,100703.85,Rachel Scott,North,Office Supplies,2024-08-08,2025-02-15,10
+LEAD-0768,Negotiation,53284.31,Bob Martinez,West,Clothing,2024-07-20,2025-01-22,75
+LEAD-0769,Proposal,171851.58,Sam Green,North,Food & Beverage,2024-10-17,2025-02-08,50
+LEAD-0770,Qualification,85629.47,Sam Green,Central,Technology,2024-10-09,2025-01-19,25
+LEAD-0771,Proposal,121896.85,Mia Harris,East,Office Supplies,2024-11-17,2025-02-09,50
+LEAD-0772,Prospecting,241266.87,Tina Adams,South,Clothing,2024-07-10,2025-03-08,10
+LEAD-0773,Qualification,105406.16,Grace Chen,North,Office Supplies,2024-09-14,2025-02-28,25
+LEAD-0774,Proposal,235826.6,Alice Johnson,West,Technology,2024-12-27,2025-01-20,50
+LEAD-0775,Closed Won,204704.41,Paul Walker,West,Clothing,2024-09-16,2025-04-06,100
+LEAD-0776,Prospecting,147459.06,James Anderson,Central,Office Supplies,2024-07-18,2025-04-06,10
+LEAD-0777,Qualification,207920.81,David Lee,West,Furniture,2024-07-12,2025-04-05,25
+LEAD-0778,Negotiation,77095.5,Irene Taylor,West,Food & Beverage,2024-11-25,2025-02-23,75
+LEAD-0779,Negotiation,83524.78,Olivia Lewis,West,Clothing,2024-08-22,2025-02-19,75
+LEAD-0780,Qualification,246866.67,Quinn Robinson,Central,Furniture,2024-11-05,2025-02-18,25
+LEAD-0781,Prospecting,146772.76,Emma Davis,South,Food & Beverage,2024-12-20,2025-01-04,10
+LEAD-0782,Qualification,12719.48,Grace Chen,South,Clothing,2024-08-31,2025-03-14,25
+LEAD-0783,Qualification,23469.26,Tina Adams,South,Office Supplies,2024-09-17,2025-02-07,25
+LEAD-0784,Qualification,34343.35,Noah Clark,West,Food & Beverage,2024-10-07,2025-03-04,25
+LEAD-0785,Qualification,15621.48,Rachel Scott,West,Technology,2024-08-06,2025-03-30,25
+LEAD-0786,Prospecting,191765.75,James Anderson,North,Technology,2024-07-30,2025-01-28,10
+LEAD-0787,Prospecting,33223.71,David Lee,East,Food & Beverage,2024-09-11,2025-02-13,10
+LEAD-0788,Proposal,94014.4,Alice Johnson,North,Technology,2024-08-09,2025-03-22,50
+LEAD-0789,Prospecting,110480.27,Liam Jackson,East,Furniture,2024-11-11,2025-01-08,10
+LEAD-0790,Prospecting,161183.63,Noah Clark,South,Office Supplies,2024-12-24,2025-03-07,10
+LEAD-0791,Proposal,46061.32,Grace Chen,East,Clothing,2024-12-09,2025-03-23,50
+LEAD-0792,Proposal,182005.47,Olivia Lewis,East,Technology,2024-08-28,2025-04-07,50
+LEAD-0793,Qualification,54854.95,Emma Davis,East,Technology,2024-12-24,2025-03-21,25
+LEAD-0794,Qualification,98634.47,Alice Johnson,Central,Furniture,2024-09-04,2025-01-31,25
+LEAD-0795,Proposal,46358.56,Noah Clark,North,Food & Beverage,2024-07-05,2025-03-25,50
+LEAD-0796,Qualification,164923.88,Olivia Lewis,Central,Clothing,2024-09-02,2025-02-05,25
+LEAD-0797,Qualification,28072.48,James Anderson,South,Office Supplies,2024-11-19,2025-02-21,25
+LEAD-0798,Qualification,231297.98,James Anderson,East,Office Supplies,2024-07-18,2025-03-30,25
+LEAD-0799,Prospecting,149803.62,Grace Chen,Central,Food & Beverage,2024-10-05,2025-03-29,10
+LEAD-0800,Prospecting,24296.53,Paul Walker,West,Food & Beverage,2024-11-04,2025-01-12,10
+LEAD-0801,Prospecting,43026.22,Noah Clark,North,Office Supplies,2024-10-14,2025-02-11,10
+LEAD-0802,Proposal,21886.52,Bob Martinez,South,Technology,2024-12-20,2025-02-28,50
+LEAD-0803,Prospecting,31622.25,Rachel Scott,Central,Office Supplies,2024-10-08,2025-01-28,10
+LEAD-0804,Proposal,230438.45,Emma Davis,South,Food & Beverage,2024-08-17,2025-03-17,50
+LEAD-0805,Negotiation,52125.87,Frank Wilson,North,Office Supplies,2024-10-23,2025-04-01,75
+LEAD-0806,Prospecting,69760.75,Sam Green,North,Technology,2024-12-19,2025-04-13,10
+LEAD-0807,Prospecting,76191.25,Carol White,Central,Food & Beverage,2024-10-11,2025-02-21,10
+LEAD-0808,Negotiation,133211.81,Rachel Scott,North,Office Supplies,2024-10-24,2025-01-23,75
+LEAD-0809,Prospecting,15393.21,Frank Wilson,Central,Food & Beverage,2024-09-01,2025-01-03,10
+LEAD-0810,Qualification,66238.0,Mia Harris,East,Office Supplies,2024-09-08,2025-02-11,25
+LEAD-0811,Proposal,37767.95,Tina Adams,North,Furniture,2024-10-13,2025-01-14,50
+LEAD-0812,Prospecting,64965.88,Bob Martinez,North,Furniture,2024-12-05,2025-03-22,10
+LEAD-0813,Prospecting,115968.84,Mia Harris,West,Office Supplies,2024-10-30,2025-01-20,10
+LEAD-0814,Proposal,57454.21,Emma Davis,East,Technology,2024-11-10,2025-04-27,50
+LEAD-0815,Proposal,235534.65,Bob Martinez,South,Technology,2024-10-13,2025-02-20,50
+LEAD-0816,Negotiation,58601.72,Frank Wilson,Central,Food & Beverage,2024-12-31,2025-02-13,75
+LEAD-0817,Prospecting,24169.28,David Lee,West,Furniture,2024-08-02,2025-04-30,10
+LEAD-0818,Proposal,140077.98,Olivia Lewis,South,Furniture,2024-12-03,2025-03-01,50
+LEAD-0819,Prospecting,214884.21,Carol White,South,Technology,2024-09-27,2025-03-30,10
+LEAD-0820,Prospecting,181599.12,James Anderson,South,Technology,2024-12-21,2025-02-10,10
+LEAD-0821,Prospecting,244946.66,Carol White,Central,Furniture,2024-12-06,2025-04-11,10
+LEAD-0822,Negotiation,127472.95,Karen Thompson,Central,Food & Beverage,2024-08-30,2025-01-01,75
+LEAD-0823,Proposal,126456.1,Paul Walker,Central,Office Supplies,2024-09-16,2025-01-01,50
+LEAD-0824,Prospecting,175565.55,Alice Johnson,Central,Clothing,2024-08-13,2025-02-20,10
+LEAD-0825,Prospecting,14093.15,Bob Martinez,West,Technology,2024-07-08,2025-02-17,10
+LEAD-0826,Qualification,187567.69,Olivia Lewis,East,Food & Beverage,2024-08-03,2025-04-10,25
+LEAD-0827,Proposal,29996.43,Sam Green,South,Technology,2024-09-09,2025-04-21,50
+LEAD-0828,Prospecting,193053.82,Carol White,Central,Office Supplies,2024-11-21,2025-01-05,10
+LEAD-0829,Negotiation,69830.19,Irene Taylor,East,Food & Beverage,2024-08-28,2025-01-01,75
+LEAD-0830,Proposal,14164.68,Emma Davis,West,Food & Beverage,2024-12-23,2025-03-24,50
+LEAD-0831,Qualification,159129.84,Alice Johnson,North,Food & Beverage,2024-12-01,2025-01-29,25
+LEAD-0832,Prospecting,57797.91,Quinn Robinson,Central,Furniture,2024-10-27,2025-04-09,10
+LEAD-0833,Prospecting,41433.21,Paul Walker,West,Technology,2024-11-16,2025-03-10,10
+LEAD-0834,Prospecting,246334.12,Bob Martinez,Central,Furniture,2024-08-18,2025-03-21,10
+LEAD-0835,Qualification,74226.65,Carol White,Central,Technology,2024-08-22,2025-01-07,25
+LEAD-0836,Closed Lost,149804.72,Carol White,West,Clothing,2024-11-24,2025-02-23,0
+LEAD-0837,Qualification,95431.48,Alice Johnson,South,Office Supplies,2024-08-08,2025-02-22,25
+LEAD-0838,Proposal,166434.37,Tina Adams,South,Office Supplies,2024-07-17,2025-02-09,50
+LEAD-0839,Qualification,173623.81,Noah Clark,East,Food & Beverage,2024-10-18,2025-04-25,25
+LEAD-0840,Prospecting,162349.75,Mia Harris,South,Clothing,2024-07-26,2025-03-07,10
+LEAD-0841,Negotiation,169505.17,Paul Walker,South,Office Supplies,2024-11-01,2025-03-01,75
+LEAD-0842,Prospecting,99401.05,Paul Walker,Central,Furniture,2024-12-20,2025-02-06,10
+LEAD-0843,Proposal,16285.17,Irene Taylor,South,Clothing,2024-12-21,2025-04-13,50
+LEAD-0844,Prospecting,42492.11,Karen Thompson,North,Office Supplies,2024-09-03,2025-03-06,10
+LEAD-0845,Qualification,62928.7,Irene Taylor,Central,Clothing,2024-07-17,2025-02-26,25
+LEAD-0846,Prospecting,133840.52,Karen Thompson,Central,Technology,2024-11-22,2025-03-21,10
+LEAD-0847,Closed Won,197941.7,Grace Chen,Central,Technology,2024-10-23,2025-02-21,100
+LEAD-0848,Proposal,57719.67,James Anderson,North,Office Supplies,2024-08-25,2025-03-31,50
+LEAD-0849,Negotiation,234939.66,Quinn Robinson,North,Clothing,2024-11-16,2025-04-13,75
+LEAD-0850,Closed Lost,170243.72,Mia Harris,South,Clothing,2024-07-17,2025-04-20,0
+LEAD-0851,Prospecting,175605.77,Olivia Lewis,North,Technology,2024-07-09,2025-03-12,10
+LEAD-0852,Closed Won,49266.2,Karen Thompson,West,Food & Beverage,2024-08-16,2025-04-04,100
+LEAD-0853,Negotiation,89469.01,Rachel Scott,East,Furniture,2024-09-07,2025-03-29,75
+LEAD-0854,Prospecting,53571.89,Olivia Lewis,Central,Office Supplies,2024-09-17,2025-02-03,10
+LEAD-0855,Prospecting,10596.27,Grace Chen,West,Clothing,2024-11-23,2025-03-06,10
+LEAD-0856,Qualification,94470.14,Rachel Scott,Central,Clothing,2024-11-01,2025-04-14,25
+LEAD-0857,Prospecting,156861.71,Emma Davis,Central,Clothing,2024-09-28,2025-02-23,10
+LEAD-0858,Closed Won,31931.89,Olivia Lewis,East,Food & Beverage,2024-10-21,2025-02-13,100
+LEAD-0859,Proposal,83342.75,James Anderson,Central,Food & Beverage,2024-10-08,2025-02-24,50
+LEAD-0860,Qualification,151337.56,Liam Jackson,East,Furniture,2024-08-17,2025-01-11,25
+LEAD-0861,Prospecting,149296.05,Bob Martinez,West,Clothing,2024-11-25,2025-01-07,10
+LEAD-0862,Negotiation,215783.31,Grace Chen,Central,Office Supplies,2024-11-21,2025-02-19,75
+LEAD-0863,Negotiation,136708.13,Mia Harris,East,Technology,2024-07-19,2025-04-24,75
+LEAD-0864,Proposal,70027.1,James Anderson,South,Furniture,2024-08-17,2025-02-04,50
+LEAD-0865,Proposal,128024.11,Mia Harris,East,Clothing,2024-12-07,2025-02-26,50
+LEAD-0866,Negotiation,227513.14,James Anderson,South,Food & Beverage,2024-09-20,2025-04-13,75
+LEAD-0867,Prospecting,62105.94,Carol White,East,Technology,2024-10-30,2025-03-27,10
+LEAD-0868,Proposal,62329.25,James Anderson,East,Furniture,2024-10-05,2025-02-14,50
+LEAD-0869,Proposal,160270.32,Bob Martinez,South,Clothing,2024-10-11,2025-01-28,50
+LEAD-0870,Qualification,85259.0,Paul Walker,East,Office Supplies,2024-11-06,2025-01-28,25
+LEAD-0871,Prospecting,218504.36,James Anderson,South,Furniture,2024-07-19,2025-02-15,10
+LEAD-0872,Negotiation,155442.3,James Anderson,North,Food & Beverage,2024-09-19,2025-01-29,75
+LEAD-0873,Proposal,216029.01,Sam Green,East,Office Supplies,2024-07-09,2025-01-11,50
+LEAD-0874,Qualification,52051.91,Paul Walker,East,Office Supplies,2024-12-30,2025-01-21,25
+LEAD-0875,Qualification,79540.84,Irene Taylor,West,Technology,2024-11-13,2025-03-13,25
+LEAD-0876,Negotiation,110606.75,Sam Green,West,Office Supplies,2024-07-26,2025-02-08,75
+LEAD-0877,Qualification,75355.05,Sam Green,North,Food & Beverage,2024-07-20,2025-03-07,25
+LEAD-0878,Prospecting,116696.21,Emma Davis,Central,Clothing,2024-10-21,2025-01-08,10
+LEAD-0879,Closed Won,176510.96,Bob Martinez,North,Technology,2024-09-22,2025-02-19,100
+LEAD-0880,Qualification,51030.75,Olivia Lewis,West,Food & Beverage,2024-12-05,2025-01-14,25
+LEAD-0881,Prospecting,131887.56,Noah Clark,North,Furniture,2024-11-20,2025-03-19,10
+LEAD-0882,Proposal,81204.8,Henry Brown,Central,Office Supplies,2024-09-05,2025-04-02,50
+LEAD-0883,Qualification,96628.42,Quinn Robinson,North,Food & Beverage,2024-07-25,2025-04-18,25
+LEAD-0884,Proposal,69148.27,Sam Green,Central,Clothing,2024-09-28,2025-02-11,50
+LEAD-0885,Qualification,122147.59,Grace Chen,West,Office Supplies,2024-07-24,2025-03-05,25
+LEAD-0886,Proposal,67499.71,Mia Harris,North,Furniture,2024-09-13,2025-01-31,50
+LEAD-0887,Qualification,45481.82,Karen Thompson,South,Technology,2024-09-26,2025-04-21,25
+LEAD-0888,Prospecting,200286.2,Grace Chen,North,Technology,2024-08-26,2025-02-05,10
+LEAD-0889,Negotiation,231576.54,Karen Thompson,North,Office Supplies,2024-10-17,2025-02-19,75
+LEAD-0890,Proposal,68862.38,Carol White,Central,Technology,2024-10-19,2025-04-27,50
+LEAD-0891,Qualification,27864.2,Henry Brown,East,Technology,2024-10-01,2025-04-05,25
+LEAD-0892,Prospecting,41156.55,Sam Green,North,Food & Beverage,2024-07-29,2025-01-08,10
+LEAD-0893,Closed Won,87917.9,Tina Adams,Central,Furniture,2024-09-29,2025-03-09,100
+LEAD-0894,Negotiation,145915.09,Irene Taylor,East,Furniture,2024-08-25,2025-03-07,75
+LEAD-0895,Qualification,32891.72,Mia Harris,East,Office Supplies,2024-08-28,2025-01-26,25
+LEAD-0896,Prospecting,237462.02,Frank Wilson,Central,Furniture,2024-12-14,2025-01-30,10
+LEAD-0897,Closed Won,8636.87,Alice Johnson,West,Food & Beverage,2024-09-01,2025-01-29,100
+LEAD-0898,Prospecting,136396.51,Liam Jackson,West,Furniture,2024-09-11,2025-02-07,10
+LEAD-0899,Qualification,200309.74,Paul Walker,West,Clothing,2024-11-06,2025-04-15,25
+LEAD-0900,Prospecting,88635.93,Irene Taylor,West,Furniture,2024-08-02,2025-04-15,10
+LEAD-0901,Prospecting,15355.22,David Lee,East,Office Supplies,2024-09-20,2025-01-30,10
+LEAD-0902,Closed Won,103824.8,Mia Harris,North,Technology,2024-11-30,2025-01-15,100
+LEAD-0903,Prospecting,99455.76,Paul Walker,Central,Technology,2024-09-26,2025-01-13,10
+LEAD-0904,Prospecting,179604.29,Alice Johnson,South,Clothing,2024-07-09,2025-01-28,10
+LEAD-0905,Qualification,221642.76,Noah Clark,West,Office Supplies,2024-12-16,2025-04-04,25
+LEAD-0906,Negotiation,222372.71,Mia Harris,North,Furniture,2024-11-17,2025-03-24,75
+LEAD-0907,Closed Lost,249320.91,Noah Clark,North,Technology,2024-10-07,2025-01-06,0
+LEAD-0908,Closed Won,241290.83,Frank Wilson,East,Furniture,2024-11-02,2025-04-08,100
+LEAD-0909,Prospecting,213185.44,Grace Chen,East,Furniture,2024-10-22,2025-01-06,10
+LEAD-0910,Proposal,190474.43,Alice Johnson,Central,Clothing,2024-10-22,2025-02-02,50
+LEAD-0911,Negotiation,59466.43,Liam Jackson,East,Office Supplies,2024-07-10,2025-03-18,75
+LEAD-0912,Qualification,218876.21,Frank Wilson,East,Office Supplies,2024-08-29,2025-04-18,25
+LEAD-0913,Negotiation,69990.29,Olivia Lewis,North,Office Supplies,2024-07-08,2025-04-15,75
+LEAD-0914,Proposal,45028.73,Alice Johnson,Central,Clothing,2024-07-17,2025-04-17,50
+LEAD-0915,Proposal,225128.82,Rachel Scott,East,Clothing,2024-12-14,2025-02-13,50
+LEAD-0916,Prospecting,214452.29,Mia Harris,South,Technology,2024-08-19,2025-04-20,10
+LEAD-0917,Qualification,17335.15,Sam Green,Central,Food & Beverage,2024-12-25,2025-01-08,25
+LEAD-0918,Closed Won,164442.86,Bob Martinez,North,Office Supplies,2024-09-09,2025-03-24,100
+LEAD-0919,Prospecting,116165.74,James Anderson,West,Clothing,2024-08-24,2025-02-17,10
+LEAD-0920,Qualification,153468.63,James Anderson,East,Technology,2024-08-17,2025-01-05,25
+LEAD-0921,Proposal,212423.79,David Lee,West,Clothing,2024-07-29,2025-02-18,50
+LEAD-0922,Proposal,125234.47,Grace Chen,West,Technology,2024-12-07,2025-04-05,50
+LEAD-0923,Negotiation,38503.55,Noah Clark,West,Food & Beverage,2024-08-11,2025-02-22,75
+LEAD-0924,Proposal,239701.53,Mia Harris,West,Office Supplies,2024-09-09,2025-02-17,50
+LEAD-0925,Negotiation,191106.19,Grace Chen,West,Food & Beverage,2024-08-07,2025-03-27,75
+LEAD-0926,Qualification,17328.17,Emma Davis,East,Food & Beverage,2024-12-13,2025-03-04,25
+LEAD-0927,Prospecting,245409.12,Quinn Robinson,North,Office Supplies,2024-12-05,2025-01-05,10
+LEAD-0928,Prospecting,70148.1,Grace Chen,South,Technology,2024-08-20,2025-02-28,10
+LEAD-0929,Negotiation,200832.97,Rachel Scott,West,Clothing,2024-12-31,2025-02-09,75
+LEAD-0930,Prospecting,188747.2,Henry Brown,South,Office Supplies,2024-11-28,2025-03-26,10
+LEAD-0931,Prospecting,117162.26,Henry Brown,East,Clothing,2024-11-06,2025-04-11,10
+LEAD-0932,Proposal,129445.74,Paul Walker,South,Technology,2024-07-09,2025-04-06,50
+LEAD-0933,Proposal,74203.51,Bob Martinez,West,Furniture,2024-11-08,2025-03-31,50
+LEAD-0934,Prospecting,186826.69,Mia Harris,East,Clothing,2024-08-30,2025-03-17,10
+LEAD-0935,Negotiation,8481.58,Bob Martinez,North,Technology,2024-10-10,2025-04-17,75
+LEAD-0936,Prospecting,117508.45,Henry Brown,West,Furniture,2024-09-07,2025-03-27,10
+LEAD-0937,Qualification,32988.53,Karen Thompson,North,Technology,2024-09-25,2025-01-05,25
+LEAD-0938,Qualification,110312.15,Rachel Scott,Central,Technology,2024-12-22,2025-02-26,25
+LEAD-0939,Proposal,91057.83,Emma Davis,North,Furniture,2024-07-14,2025-04-13,50
+LEAD-0940,Proposal,228031.28,Alice Johnson,West,Furniture,2024-11-29,2025-02-19,50
+LEAD-0941,Closed Won,222687.53,Bob Martinez,North,Clothing,2024-12-20,2025-02-15,100
+LEAD-0942,Proposal,72093.24,Grace Chen,South,Technology,2024-09-30,2025-02-20,50
+LEAD-0943,Closed Lost,154641.52,Frank Wilson,North,Office Supplies,2024-12-04,2025-04-24,0
+LEAD-0944,Prospecting,160509.88,Quinn Robinson,East,Furniture,2024-10-12,2025-02-11,10
+LEAD-0945,Qualification,48140.17,Sam Green,East,Office Supplies,2024-07-06,2025-02-19,25
+LEAD-0946,Closed Lost,92829.16,Tina Adams,East,Furniture,2024-11-25,2025-02-20,0
+LEAD-0947,Negotiation,207279.21,David Lee,South,Food & Beverage,2024-08-16,2025-02-24,75
+LEAD-0948,Qualification,37790.3,Tina Adams,South,Clothing,2024-08-07,2025-01-01,25
+LEAD-0949,Proposal,110511.41,Noah Clark,South,Food & Beverage,2024-10-25,2025-01-15,50
+LEAD-0950,Prospecting,143391.13,Quinn Robinson,South,Furniture,2024-12-12,2025-01-01,10
+LEAD-0951,Prospecting,22379.45,David Lee,East,Food & Beverage,2024-07-07,2025-04-30,10
+LEAD-0952,Prospecting,28766.64,Henry Brown,East,Office Supplies,2024-12-03,2025-01-06,10
+LEAD-0953,Qualification,217376.65,Liam Jackson,East,Clothing,2024-10-31,2025-04-15,25
+LEAD-0954,Qualification,174168.91,Irene Taylor,South,Office Supplies,2024-09-07,2025-03-13,25
+LEAD-0955,Prospecting,150479.4,Noah Clark,South,Technology,2024-10-15,2025-04-07,10
+LEAD-0956,Proposal,42744.51,Irene Taylor,North,Office Supplies,2024-10-20,2025-03-12,50
+LEAD-0957,Proposal,134079.2,James Anderson,West,Food & Beverage,2024-07-05,2025-02-08,50
+LEAD-0958,Prospecting,127578.4,Liam Jackson,West,Furniture,2024-10-03,2025-01-20,10
+LEAD-0959,Closed Lost,172306.26,Olivia Lewis,East,Furniture,2024-12-31,2025-02-19,0
+LEAD-0960,Qualification,72174.6,Karen Thompson,North,Technology,2024-12-20,2025-02-05,25
+LEAD-0961,Proposal,245219.07,Henry Brown,Central,Clothing,2024-10-28,2025-04-10,50
+LEAD-0962,Qualification,191420.12,Rachel Scott,Central,Clothing,2024-12-01,2025-04-21,25
+LEAD-0963,Negotiation,194087.22,Carol White,East,Technology,2024-11-19,2025-01-09,75
+LEAD-0964,Prospecting,214952.41,Carol White,Central,Furniture,2024-12-23,2025-02-14,10
+LEAD-0965,Proposal,116235.06,James Anderson,West,Technology,2024-08-18,2025-03-04,50
+LEAD-0966,Prospecting,57035.94,Irene Taylor,West,Furniture,2024-10-24,2025-02-09,10
+LEAD-0967,Qualification,138381.59,Tina Adams,West,Technology,2024-08-26,2025-04-20,25
+LEAD-0968,Prospecting,197530.48,Tina Adams,Central,Clothing,2024-07-25,2025-04-03,10
+LEAD-0969,Qualification,62453.81,Olivia Lewis,East,Food & Beverage,2024-08-25,2025-04-14,25
+LEAD-0970,Prospecting,165583.46,Rachel Scott,North,Office Supplies,2024-08-29,2025-01-31,10
+LEAD-0971,Qualification,232466.97,Mia Harris,West,Clothing,2024-10-20,2025-01-09,25
+LEAD-0972,Qualification,218461.87,Henry Brown,North,Food & Beverage,2024-12-18,2025-02-04,25
+LEAD-0973,Qualification,11529.73,Rachel Scott,North,Clothing,2024-12-28,2025-02-17,25
+LEAD-0974,Prospecting,76271.7,Bob Martinez,East,Technology,2024-10-24,2025-01-31,10
+LEAD-0975,Negotiation,207171.79,Karen Thompson,North,Furniture,2024-09-24,2025-01-08,75
+LEAD-0976,Prospecting,45234.93,Grace Chen,East,Office Supplies,2024-09-01,2025-01-25,10
+LEAD-0977,Negotiation,222587.54,Tina Adams,East,Clothing,2024-09-19,2025-03-01,75
+LEAD-0978,Prospecting,129838.28,Irene Taylor,East,Office Supplies,2024-12-08,2025-02-25,10
+LEAD-0979,Prospecting,8066.95,David Lee,Central,Technology,2024-08-21,2025-02-25,10
+LEAD-0980,Qualification,149610.25,Tina Adams,Central,Technology,2024-10-21,2025-02-27,25
+LEAD-0981,Proposal,120015.61,Noah Clark,South,Clothing,2024-09-09,2025-04-04,50
+LEAD-0982,Qualification,54958.09,James Anderson,North,Furniture,2024-08-07,2025-02-08,25
+LEAD-0983,Prospecting,13144.87,Grace Chen,East,Technology,2024-09-11,2025-03-19,10
+LEAD-0984,Prospecting,193137.17,Irene Taylor,North,Food & Beverage,2024-10-02,2025-04-22,10
+LEAD-0985,Prospecting,121860.41,Mia Harris,North,Technology,2024-12-12,2025-01-02,10
+LEAD-0986,Negotiation,68299.38,James Anderson,North,Food & Beverage,2024-10-12,2025-04-21,75
+LEAD-0987,Closed Lost,236919.92,Bob Martinez,East,Food & Beverage,2024-12-13,2025-02-11,0
+LEAD-0988,Proposal,142501.36,Bob Martinez,North,Office Supplies,2024-07-25,2025-01-09,50
+LEAD-0989,Prospecting,242847.02,Olivia Lewis,East,Food & Beverage,2024-11-09,2025-02-11,10
+LEAD-0990,Negotiation,245812.84,Carol White,West,Furniture,2024-07-19,2025-04-27,75
+LEAD-0991,Qualification,104591.23,Paul Walker,East,Technology,2024-08-29,2025-01-04,25
+LEAD-0992,Negotiation,33450.15,Quinn Robinson,Central,Furniture,2024-09-24,2025-02-01,75
+LEAD-0993,Prospecting,231222.73,Quinn Robinson,Central,Furniture,2024-11-12,2025-02-03,10
+LEAD-0994,Prospecting,57027.71,Olivia Lewis,South,Food & Beverage,2024-08-16,2025-03-15,10
+LEAD-0995,Proposal,100530.21,Bob Martinez,East,Office Supplies,2024-08-18,2025-01-26,50
+LEAD-0996,Negotiation,166224.43,Emma Davis,North,Food & Beverage,2024-07-07,2025-02-08,75
+LEAD-0997,Negotiation,210550.86,Henry Brown,West,Technology,2024-11-21,2025-04-15,75
+LEAD-0998,Qualification,165011.47,Tina Adams,East,Technology,2024-07-12,2025-03-28,25
+LEAD-0999,Qualification,244422.86,Quinn Robinson,North,Food & Beverage,2024-11-22,2025-02-27,25
+LEAD-1000,Prospecting,230333.8,Irene Taylor,Central,Furniture,2024-12-21,2025-04-26,10
+LEAD-1001,Qualification,13939.14,Alice Johnson,North,Furniture,2024-07-26,2025-03-09,25
+LEAD-1002,Qualification,116191.52,Frank Wilson,South,Food & Beverage,2024-07-20,2025-03-28,25
+LEAD-1003,Prospecting,174674.25,Irene Taylor,South,Technology,2024-12-29,2025-04-18,10
+LEAD-1004,Qualification,48396.59,Carol White,East,Furniture,2024-09-04,2025-04-23,25
+LEAD-1005,Prospecting,85422.74,David Lee,East,Furniture,2024-07-31,2025-03-27,10
+LEAD-1006,Closed Won,169721.85,Noah Clark,North,Clothing,2024-08-05,2025-03-04,100
+LEAD-1007,Proposal,81675.26,James Anderson,West,Technology,2024-11-24,2025-02-03,50
+LEAD-1008,Prospecting,245586.11,Henry Brown,East,Clothing,2024-11-18,2025-03-07,10
+LEAD-1009,Prospecting,148635.45,Tina Adams,North,Furniture,2024-12-17,2025-03-01,10
+LEAD-1010,Prospecting,185031.59,Frank Wilson,Central,Office Supplies,2024-07-31,2025-02-01,10
+LEAD-1011,Qualification,217940.93,Olivia Lewis,West,Furniture,2024-08-19,2025-01-25,25
+LEAD-1012,Negotiation,65165.56,Mia Harris,Central,Furniture,2024-08-04,2025-04-12,75
+LEAD-1013,Proposal,42875.25,Carol White,Central,Technology,2024-09-15,2025-01-07,50
+LEAD-1014,Closed Won,67211.87,Quinn Robinson,South,Office Supplies,2024-07-30,2025-02-15,100
+LEAD-1015,Proposal,67717.75,Bob Martinez,East,Furniture,2024-10-28,2025-02-02,50
+LEAD-1016,Proposal,130199.14,Quinn Robinson,East,Technology,2024-12-06,2025-02-26,50
+LEAD-1017,Negotiation,206266.76,James Anderson,North,Clothing,2024-07-21,2025-01-29,75
+LEAD-1018,Prospecting,119215.49,David Lee,North,Technology,2024-12-16,2025-02-09,10
+LEAD-1019,Prospecting,65847.59,David Lee,East,Clothing,2024-11-22,2025-02-06,10
+LEAD-1020,Prospecting,39289.54,Tina Adams,East,Technology,2024-08-28,2025-01-03,10
+LEAD-1021,Negotiation,97013.92,Mia Harris,Central,Office Supplies,2024-12-11,2025-02-12,75
+LEAD-1022,Closed Won,118215.74,Karen Thompson,Central,Clothing,2024-11-30,2025-01-04,100
+LEAD-1023,Prospecting,215080.62,James Anderson,North,Technology,2024-09-24,2025-02-17,10
+LEAD-1024,Qualification,59181.56,Noah Clark,West,Clothing,2024-09-06,2025-01-01,25
+LEAD-1025,Prospecting,30049.71,Alice Johnson,Central,Furniture,2024-08-10,2025-01-31,10
+LEAD-1026,Proposal,152387.49,Liam Jackson,North,Office Supplies,2024-12-24,2025-03-31,50
+LEAD-1027,Prospecting,235762.04,Karen Thompson,North,Food & Beverage,2024-08-12,2025-03-21,10
+LEAD-1028,Qualification,50786.23,Rachel Scott,Central,Office Supplies,2024-07-14,2025-02-23,25
+LEAD-1029,Prospecting,110577.06,Olivia Lewis,East,Furniture,2024-10-04,2025-04-05,10
+LEAD-1030,Proposal,137442.9,Grace Chen,Central,Technology,2024-07-13,2025-02-04,50
+LEAD-1031,Closed Won,234956.85,Noah Clark,South,Office Supplies,2024-10-19,2025-03-02,100
+LEAD-1032,Closed Won,69434.14,Irene Taylor,South,Food & Beverage,2024-11-26,2025-04-03,100
+LEAD-1033,Qualification,18325.54,Paul Walker,North,Clothing,2024-09-07,2025-03-08,25
+LEAD-1034,Prospecting,233093.72,James Anderson,Central,Clothing,2024-10-14,2025-01-07,10
+LEAD-1035,Prospecting,73801.17,Mia Harris,East,Technology,2024-07-21,2025-02-14,10
+LEAD-1036,Prospecting,202796.83,Noah Clark,North,Clothing,2024-10-29,2025-03-06,10
+LEAD-1037,Closed Lost,154861.07,Rachel Scott,East,Technology,2024-11-23,2025-04-29,0
+LEAD-1038,Negotiation,222119.2,Irene Taylor,Central,Furniture,2024-12-25,2025-03-25,75
+LEAD-1039,Closed Won,228590.45,Sam Green,West,Food & Beverage,2024-09-10,2025-02-11,100
+LEAD-1040,Prospecting,165607.58,Alice Johnson,West,Technology,2024-12-15,2025-02-25,10
+LEAD-1041,Prospecting,92553.61,James Anderson,North,Furniture,2024-10-17,2025-04-16,10
+LEAD-1042,Negotiation,228914.6,Mia Harris,Central,Technology,2024-08-15,2025-01-22,75
+LEAD-1043,Negotiation,198877.36,Bob Martinez,East,Clothing,2024-11-05,2025-02-05,75
+LEAD-1044,Prospecting,158144.39,Grace Chen,East,Furniture,2024-07-25,2025-01-31,10
+LEAD-1045,Prospecting,14561.7,Rachel Scott,North,Office Supplies,2024-10-09,2025-01-20,10
+LEAD-1046,Qualification,112052.96,Emma Davis,Central,Office Supplies,2024-11-27,2025-04-09,25
+LEAD-1047,Qualification,148656.66,Irene Taylor,Central,Technology,2024-08-19,2025-03-10,25
+LEAD-1048,Proposal,123024.32,Rachel Scott,West,Furniture,2024-08-07,2025-04-08,50
+LEAD-1049,Proposal,21876.51,Irene Taylor,Central,Office Supplies,2024-10-03,2025-02-01,50
+LEAD-1050,Qualification,47909.18,Irene Taylor,West,Technology,2024-07-10,2025-04-10,25
+LEAD-1051,Prospecting,26294.72,Tina Adams,North,Office Supplies,2024-12-15,2025-02-26,10
+LEAD-1052,Qualification,78799.96,Olivia Lewis,West,Food & Beverage,2024-08-16,2025-03-07,25
+LEAD-1053,Proposal,151121.84,Sam Green,East,Office Supplies,2024-08-09,2025-03-07,50
+LEAD-1054,Prospecting,187769.12,Irene Taylor,East,Office Supplies,2024-11-16,2025-04-27,10
+LEAD-1055,Prospecting,121956.93,Sam Green,East,Furniture,2024-12-12,2025-02-23,10
+LEAD-1056,Qualification,31905.3,Paul Walker,Central,Technology,2024-07-08,2025-02-16,25
+LEAD-1057,Prospecting,231493.82,David Lee,North,Office Supplies,2024-09-16,2025-01-18,10
+LEAD-1058,Closed Won,216278.89,Sam Green,South,Office Supplies,2024-07-14,2025-03-07,100
+LEAD-1059,Closed Won,218013.11,Rachel Scott,Central,Technology,2024-08-08,2025-04-08,100
+LEAD-1060,Negotiation,102980.74,Grace Chen,Central,Furniture,2024-07-23,2025-01-14,75
+LEAD-1061,Negotiation,9026.4,Emma Davis,West,Food & Beverage,2024-10-07,2025-03-22,75
+LEAD-1062,Qualification,100844.64,Olivia Lewis,North,Clothing,2024-10-18,2025-01-14,25
+LEAD-1063,Qualification,116576.78,Liam Jackson,West,Food & Beverage,2024-07-21,2025-02-23,25
+LEAD-1064,Closed Lost,106643.13,Sam Green,East,Clothing,2024-08-09,2025-03-04,0
+LEAD-1065,Prospecting,205920.14,Paul Walker,North,Technology,2024-10-16,2025-01-28,10
+LEAD-1066,Proposal,135284.67,Liam Jackson,Central,Technology,2024-07-05,2025-02-11,50
+LEAD-1067,Qualification,178341.94,Rachel Scott,South,Food & Beverage,2024-09-17,2025-04-24,25
+LEAD-1068,Closed Lost,62231.74,Bob Martinez,West,Office Supplies,2024-08-26,2025-01-16,0
+LEAD-1069,Prospecting,184646.46,Rachel Scott,South,Furniture,2024-11-18,2025-04-20,10
+LEAD-1070,Negotiation,22201.23,Karen Thompson,East,Food & Beverage,2024-09-06,2025-04-24,75
+LEAD-1071,Qualification,151532.85,Olivia Lewis,South,Food & Beverage,2024-08-28,2025-04-28,25
+LEAD-1072,Prospecting,216715.0,Emma Davis,West,Technology,2024-08-05,2025-01-21,10
+LEAD-1073,Qualification,240289.23,David Lee,North,Office Supplies,2024-07-31,2025-04-25,25
+LEAD-1074,Qualification,14580.01,Carol White,Central,Technology,2024-09-18,2025-01-14,25
+LEAD-1075,Closed Won,149017.93,Bob Martinez,East,Technology,2024-10-28,2025-01-30,100
+LEAD-1076,Qualification,56369.83,Paul Walker,South,Food & Beverage,2024-07-17,2025-02-25,25
+LEAD-1077,Qualification,26533.27,Quinn Robinson,West,Technology,2024-09-06,2025-03-27,25
+LEAD-1078,Proposal,141805.88,Olivia Lewis,Central,Furniture,2024-12-24,2025-04-02,50
+LEAD-1079,Prospecting,224489.74,David Lee,East,Office Supplies,2024-10-19,2025-04-24,10
+LEAD-1080,Negotiation,84071.12,Noah Clark,South,Technology,2024-07-22,2025-03-29,75
+LEAD-1081,Negotiation,147760.27,Emma Davis,West,Office Supplies,2024-12-24,2025-02-08,75
+LEAD-1082,Prospecting,84514.16,David Lee,Central,Technology,2024-08-26,2025-04-04,10
+LEAD-1083,Qualification,166531.41,Carol White,North,Technology,2024-08-29,2025-04-17,25
+LEAD-1084,Proposal,180851.85,Mia Harris,East,Furniture,2024-07-09,2025-04-17,50
+LEAD-1085,Proposal,233696.19,Liam Jackson,West,Clothing,2024-09-15,2025-04-24,50
+LEAD-1086,Proposal,142239.73,Karen Thompson,West,Technology,2024-08-18,2025-04-18,50
+LEAD-1087,Prospecting,11448.03,Rachel Scott,West,Technology,2024-08-20,2025-01-12,10
+LEAD-1088,Prospecting,64594.93,Alice Johnson,Central,Technology,2024-09-19,2025-04-07,10
+LEAD-1089,Qualification,145947.57,Quinn Robinson,Central,Food & Beverage,2024-11-14,2025-03-11,25
+LEAD-1090,Negotiation,77078.37,Bob Martinez,East,Food & Beverage,2024-10-23,2025-04-21,75
+LEAD-1091,Closed Won,88213.63,Carol White,South,Technology,2024-10-06,2025-01-05,100
+LEAD-1092,Proposal,98420.48,Sam Green,West,Food & Beverage,2024-08-19,2025-02-22,50
+LEAD-1093,Qualification,200750.06,Mia Harris,East,Furniture,2024-07-21,2025-02-22,25
+LEAD-1094,Negotiation,28546.48,Karen Thompson,South,Technology,2024-12-24,2025-04-04,75
+LEAD-1095,Closed Won,85594.96,James Anderson,Central,Furniture,2024-10-24,2025-02-11,100
+LEAD-1096,Negotiation,49235.89,Liam Jackson,Central,Clothing,2024-08-31,2025-01-23,75
+LEAD-1097,Proposal,108555.16,Paul Walker,East,Furniture,2024-08-11,2025-02-04,50
+LEAD-1098,Proposal,177342.86,Paul Walker,West,Technology,2024-12-14,2025-02-18,50
+LEAD-1099,Qualification,44014.58,Olivia Lewis,South,Technology,2024-08-21,2025-02-13,25
+LEAD-1100,Qualification,77040.26,Liam Jackson,South,Food & Beverage,2024-11-19,2025-02-21,25
+LEAD-1101,Proposal,209408.81,Henry Brown,North,Food & Beverage,2024-11-02,2025-03-16,50
+LEAD-1102,Closed Lost,176296.55,Sam Green,Central,Food & Beverage,2024-09-07,2025-01-22,0
+LEAD-1103,Closed Won,212514.83,Frank Wilson,East,Clothing,2024-11-25,2025-01-03,100
+LEAD-1104,Qualification,137962.74,James Anderson,West,Clothing,2024-12-02,2025-03-10,25
+LEAD-1105,Prospecting,196963.58,Emma Davis,North,Clothing,2024-11-22,2025-01-21,10
+LEAD-1106,Qualification,23885.18,David Lee,West,Clothing,2024-09-19,2025-04-17,25
+LEAD-1107,Qualification,98660.02,James Anderson,North,Clothing,2024-11-26,2025-03-18,25
+LEAD-1108,Prospecting,212354.5,Rachel Scott,West,Technology,2024-07-27,2025-03-28,10
+LEAD-1109,Closed Won,26380.85,Olivia Lewis,West,Furniture,2024-10-02,2025-04-11,100
+LEAD-1110,Prospecting,79020.1,Noah Clark,North,Office Supplies,2024-08-04,2025-03-14,10
+LEAD-1111,Qualification,123542.16,Karen Thompson,South,Furniture,2024-07-04,2025-04-13,25
+LEAD-1112,Proposal,149461.47,Emma Davis,Central,Office Supplies,2024-08-25,2025-04-10,50
+LEAD-1113,Prospecting,12214.7,Rachel Scott,Central,Clothing,2024-07-12,2025-02-21,10
+LEAD-1114,Prospecting,184340.19,Noah Clark,North,Clothing,2024-11-17,2025-03-21,10
+LEAD-1115,Prospecting,65618.85,Karen Thompson,South,Office Supplies,2024-12-12,2025-03-20,10
+LEAD-1116,Prospecting,108945.5,Irene Taylor,Central,Office Supplies,2024-08-05,2025-04-23,10
+LEAD-1117,Proposal,81198.81,Olivia Lewis,South,Technology,2024-12-04,2025-01-03,50
+LEAD-1118,Negotiation,37114.44,Carol White,Central,Food & Beverage,2024-09-17,2025-03-26,75
+LEAD-1119,Prospecting,20470.95,Noah Clark,North,Technology,2024-10-30,2025-04-08,10
+LEAD-1120,Prospecting,107689.41,Mia Harris,South,Food & Beverage,2024-08-19,2025-04-23,10
+LEAD-1121,Prospecting,158900.05,Mia Harris,West,Office Supplies,2024-10-06,2025-04-24,10
+LEAD-1122,Prospecting,242848.68,Emma Davis,East,Furniture,2024-08-23,2025-01-07,10
+LEAD-1123,Prospecting,6358.89,Rachel Scott,East,Office Supplies,2024-08-02,2025-04-22,10
+LEAD-1124,Qualification,139806.1,Rachel Scott,North,Technology,2024-11-30,2025-04-22,25
+LEAD-1125,Qualification,240316.9,Mia Harris,West,Furniture,2024-11-16,2025-02-03,25
+LEAD-1126,Closed Lost,29060.7,Paul Walker,North,Food & Beverage,2024-07-21,2025-04-27,0
+LEAD-1127,Qualification,14743.5,David Lee,East,Furniture,2024-08-14,2025-01-01,25
+LEAD-1128,Closed Lost,168122.92,Olivia Lewis,East,Food & Beverage,2024-11-05,2025-02-04,0
+LEAD-1129,Proposal,159109.53,Grace Chen,South,Technology,2024-12-18,2025-02-06,50
+LEAD-1130,Closed Won,14309.0,Liam Jackson,West,Office Supplies,2024-08-03,2025-04-20,100
+LEAD-1131,Qualification,13637.41,Emma Davis,East,Clothing,2024-11-18,2025-03-30,25
+LEAD-1132,Qualification,130561.11,Carol White,Central,Clothing,2024-07-22,2025-01-31,25
+LEAD-1133,Prospecting,50487.96,David Lee,Central,Technology,2024-10-10,2025-01-26,10
+LEAD-1134,Closed Won,46161.25,Alice Johnson,North,Office Supplies,2024-08-16,2025-03-23,100
+LEAD-1135,Negotiation,11552.43,Olivia Lewis,East,Technology,2024-07-22,2025-02-27,75
+LEAD-1136,Prospecting,81739.45,Karen Thompson,South,Furniture,2024-10-16,2025-01-07,10
+LEAD-1137,Qualification,133392.49,Irene Taylor,East,Technology,2024-12-26,2025-02-24,25
+LEAD-1138,Proposal,208136.57,Sam Green,East,Food & Beverage,2024-08-06,2025-02-06,50
+LEAD-1139,Qualification,39015.34,Paul Walker,North,Office Supplies,2024-12-02,2025-03-14,25
+LEAD-1140,Negotiation,47633.2,Noah Clark,East,Clothing,2024-10-17,2025-01-21,75
+LEAD-1141,Negotiation,171893.15,Quinn Robinson,West,Technology,2024-10-13,2025-04-03,75
+LEAD-1142,Prospecting,29540.01,Quinn Robinson,South,Office Supplies,2024-11-23,2025-01-06,10
+LEAD-1143,Closed Lost,98799.37,Grace Chen,South,Clothing,2024-09-09,2025-01-21,0
+LEAD-1144,Prospecting,180991.57,Tina Adams,West,Technology,2024-09-24,2025-02-03,10
+LEAD-1145,Proposal,211148.67,Liam Jackson,North,Furniture,2024-08-11,2025-04-12,50
+LEAD-1146,Closed Lost,237689.69,Henry Brown,East,Furniture,2024-07-21,2025-03-21,0
+LEAD-1147,Prospecting,204390.49,Emma Davis,East,Furniture,2024-07-16,2025-02-11,10
+LEAD-1148,Proposal,163520.54,Tina Adams,West,Clothing,2024-09-29,2025-03-09,50
+LEAD-1149,Proposal,240673.75,Quinn Robinson,North,Food & Beverage,2024-11-02,2025-03-21,50
+LEAD-1150,Prospecting,10535.49,Olivia Lewis,North,Food & Beverage,2024-07-07,2025-03-16,10
+LEAD-1151,Qualification,99810.79,Grace Chen,North,Office Supplies,2024-08-12,2025-01-04,25
+LEAD-1152,Prospecting,63951.28,Paul Walker,South,Clothing,2024-12-21,2025-03-25,10
+LEAD-1153,Qualification,55749.15,James Anderson,North,Clothing,2024-11-23,2025-04-10,25
+LEAD-1154,Proposal,89943.43,Olivia Lewis,East,Technology,2024-11-10,2025-04-10,50
+LEAD-1155,Negotiation,193932.49,Grace Chen,East,Food & Beverage,2024-12-25,2025-02-16,75
+LEAD-1156,Proposal,95195.71,Grace Chen,Central,Furniture,2024-12-06,2025-04-13,50
+LEAD-1157,Prospecting,26464.11,Paul Walker,South,Food & Beverage,2024-10-25,2025-01-10,10
+LEAD-1158,Prospecting,88260.24,Quinn Robinson,East,Office Supplies,2024-10-01,2025-03-31,10
+LEAD-1159,Prospecting,234576.4,Liam Jackson,South,Food & Beverage,2024-12-01,2025-04-08,10
+LEAD-1160,Prospecting,48945.14,Irene Taylor,West,Food & Beverage,2024-12-13,2025-04-21,10
+LEAD-1161,Prospecting,109515.69,Grace Chen,East,Office Supplies,2024-08-11,2025-01-13,10
+LEAD-1162,Prospecting,144578.17,Rachel Scott,Central,Furniture,2024-08-11,2025-01-20,10
+LEAD-1163,Prospecting,44136.55,Emma Davis,West,Furniture,2024-11-27,2025-01-28,10
+LEAD-1164,Qualification,95918.66,Liam Jackson,East,Technology,2024-10-14,2025-01-04,25
+LEAD-1165,Proposal,121151.75,Quinn Robinson,East,Clothing,2024-07-07,2025-02-08,50
+LEAD-1166,Proposal,80342.58,Rachel Scott,South,Technology,2024-11-25,2025-04-01,50
+LEAD-1167,Qualification,53152.07,Carol White,South,Technology,2024-09-20,2025-02-23,25
+LEAD-1168,Qualification,234608.85,David Lee,North,Food & Beverage,2024-10-31,2025-03-05,25
+LEAD-1169,Qualification,102068.93,Irene Taylor,North,Food & Beverage,2024-08-05,2025-02-01,25
+LEAD-1170,Qualification,167928.02,Irene Taylor,South,Food & Beverage,2024-11-09,2025-04-26,25
+LEAD-1171,Negotiation,84909.16,Liam Jackson,North,Office Supplies,2024-09-20,2025-01-27,75
+LEAD-1172,Prospecting,9120.48,Alice Johnson,Central,Office Supplies,2024-07-12,2025-01-22,10
+LEAD-1173,Prospecting,28023.56,Frank Wilson,Central,Office Supplies,2024-07-30,2025-03-12,10
+LEAD-1174,Qualification,231826.75,Tina Adams,West,Food & Beverage,2024-08-17,2025-03-13,25
+LEAD-1175,Qualification,6512.79,Olivia Lewis,West,Office Supplies,2024-08-13,2025-01-27,25
+LEAD-1176,Negotiation,233573.51,Olivia Lewis,Central,Furniture,2024-09-07,2025-03-07,75
+LEAD-1177,Prospecting,199054.76,Alice Johnson,West,Office Supplies,2024-07-31,2025-04-13,10
+LEAD-1178,Prospecting,45647.65,Paul Walker,East,Office Supplies,2024-09-16,2025-04-25,10
+LEAD-1179,Prospecting,115612.15,Alice Johnson,North,Technology,2024-11-15,2025-03-08,10
+LEAD-1180,Prospecting,99947.56,Carol White,West,Clothing,2024-10-03,2025-02-03,10
+LEAD-1181,Qualification,117497.69,David Lee,West,Furniture,2024-10-19,2025-01-30,25
+LEAD-1182,Prospecting,8623.55,Emma Davis,North,Food & Beverage,2024-12-09,2025-03-08,10
+LEAD-1183,Closed Lost,117430.02,Paul Walker,Central,Office Supplies,2024-12-23,2025-04-21,0
+LEAD-1184,Prospecting,107522.24,James Anderson,South,Food & Beverage,2024-08-25,2025-03-13,10
+LEAD-1185,Prospecting,114412.99,Noah Clark,East,Furniture,2024-08-10,2025-03-04,10
+LEAD-1186,Closed Lost,103396.67,Henry Brown,East,Food & Beverage,2024-08-12,2025-02-22,0
+LEAD-1187,Qualification,221862.87,Carol White,West,Office Supplies,2024-07-28,2025-02-03,25
+LEAD-1188,Prospecting,239275.36,Alice Johnson,North,Food & Beverage,2024-07-21,2025-01-31,10
+LEAD-1189,Qualification,203184.5,Liam Jackson,South,Furniture,2024-09-04,2025-02-05,25
+LEAD-1190,Negotiation,243753.28,Emma Davis,Central,Furniture,2024-11-02,2025-01-26,75
+LEAD-1191,Prospecting,222742.39,Tina Adams,North,Clothing,2024-08-25,2025-04-02,10
+LEAD-1192,Prospecting,13531.76,Frank Wilson,North,Technology,2024-07-13,2025-04-30,10
+LEAD-1193,Proposal,246662.34,Sam Green,West,Office Supplies,2024-10-06,2025-03-05,50
+LEAD-1194,Prospecting,71204.31,Olivia Lewis,East,Clothing,2024-08-23,2025-01-09,10
+LEAD-1195,Proposal,54222.22,Irene Taylor,West,Furniture,2024-12-26,2025-01-03,50
+LEAD-1196,Proposal,27159.42,Noah Clark,East,Technology,2024-09-14,2025-04-13,50
+LEAD-1197,Prospecting,127682.25,Liam Jackson,South,Food & Beverage,2024-12-19,2025-01-25,10
+LEAD-1198,Prospecting,42865.6,Henry Brown,North,Clothing,2024-12-18,2025-04-15,10
+LEAD-1199,Prospecting,169060.96,Rachel Scott,Central,Food & Beverage,2024-07-29,2025-04-27,10
+LEAD-1200,Proposal,54992.99,Karen Thompson,East,Food & Beverage,2024-09-29,2025-03-20,50
+LEAD-1201,Qualification,183578.07,David Lee,North,Food & Beverage,2024-08-30,2025-01-04,25
+LEAD-1202,Prospecting,55548.88,Sam Green,North,Clothing,2024-11-11,2025-02-05,10
+LEAD-1203,Proposal,61415.88,Emma Davis,West,Clothing,2024-07-27,2025-03-27,50
+LEAD-1204,Negotiation,216425.6,Paul Walker,East,Clothing,2024-07-30,2025-04-13,75
+LEAD-1205,Qualification,85910.68,Emma Davis,South,Technology,2024-12-10,2025-01-28,25
+LEAD-1206,Proposal,13463.54,Quinn Robinson,South,Office Supplies,2024-10-27,2025-04-25,50
+LEAD-1207,Negotiation,119059.45,Paul Walker,Central,Furniture,2024-10-04,2025-01-03,75
+LEAD-1208,Prospecting,8038.72,Quinn Robinson,East,Office Supplies,2024-08-17,2025-03-17,10
+LEAD-1209,Prospecting,231164.41,Sam Green,East,Clothing,2024-10-07,2025-01-28,10
+LEAD-1210,Prospecting,239841.39,Carol White,West,Furniture,2024-09-25,2025-02-11,10
+LEAD-1211,Negotiation,186431.52,Noah Clark,Central,Clothing,2024-11-08,2025-01-14,75
+LEAD-1212,Prospecting,83491.16,Tina Adams,East,Office Supplies,2024-07-16,2025-01-15,10
+LEAD-1213,Proposal,128008.75,Frank Wilson,North,Office Supplies,2024-07-19,2025-04-25,50
+LEAD-1214,Qualification,42760.75,Bob Martinez,West,Technology,2024-10-01,2025-04-06,25
+LEAD-1215,Qualification,249315.3,Olivia Lewis,Central,Technology,2024-10-03,2025-03-30,25
+LEAD-1216,Qualification,155315.81,Rachel Scott,Central,Clothing,2024-11-06,2025-01-23,25
+LEAD-1217,Qualification,45909.38,Paul Walker,Central,Food & Beverage,2024-12-25,2025-02-26,25
+LEAD-1218,Negotiation,35717.38,David Lee,Central,Office Supplies,2024-09-04,2025-04-24,75
+LEAD-1219,Qualification,216344.96,James Anderson,South,Office Supplies,2024-09-06,2025-03-23,25
+LEAD-1220,Prospecting,153682.48,Olivia Lewis,East,Food & Beverage,2024-08-04,2025-04-04,10
+LEAD-1221,Negotiation,65351.02,Liam Jackson,East,Food & Beverage,2024-08-12,2025-03-28,75
+LEAD-1222,Closed Lost,143133.99,David Lee,East,Food & Beverage,2024-12-30,2025-01-11,0
+LEAD-1223,Prospecting,43277.76,David Lee,Central,Clothing,2024-08-19,2025-03-10,10
+LEAD-1224,Proposal,29979.93,Karen Thompson,North,Furniture,2024-08-16,2025-03-28,50
+LEAD-1225,Qualification,172664.39,Paul Walker,Central,Office Supplies,2024-07-25,2025-04-13,25
+LEAD-1226,Qualification,226252.32,Bob Martinez,North,Clothing,2024-08-10,2025-04-03,25
+LEAD-1227,Closed Won,142994.09,Grace Chen,Central,Technology,2024-08-05,2025-02-24,100
+LEAD-1228,Proposal,46688.63,James Anderson,East,Furniture,2024-12-01,2025-02-08,50
+LEAD-1229,Qualification,13044.67,Noah Clark,West,Technology,2024-09-09,2025-04-22,25
+LEAD-1230,Negotiation,101241.44,Liam Jackson,South,Food & Beverage,2024-11-25,2025-03-20,75
+LEAD-1231,Prospecting,48822.64,Rachel Scott,South,Food & Beverage,2024-12-14,2025-01-28,10
+LEAD-1232,Closed Won,214789.04,Henry Brown,North,Office Supplies,2024-08-05,2025-01-11,100
+LEAD-1233,Closed Won,174155.76,James Anderson,East,Office Supplies,2024-10-27,2025-03-06,100
+LEAD-1234,Prospecting,38283.13,Liam Jackson,South,Food & Beverage,2024-12-07,2025-04-04,10
+LEAD-1235,Prospecting,158930.57,David Lee,Central,Clothing,2024-09-30,2025-04-30,10
+LEAD-1236,Proposal,124193.73,Emma Davis,Central,Furniture,2024-10-29,2025-03-15,50
+LEAD-1237,Closed Won,220538.43,Grace Chen,Central,Furniture,2024-11-04,2025-04-13,100
+LEAD-1238,Qualification,13266.12,Emma Davis,East,Food & Beverage,2024-11-05,2025-02-21,25
+LEAD-1239,Prospecting,178437.14,Emma Davis,West,Clothing,2024-12-16,2025-02-01,10
+LEAD-1240,Prospecting,140873.64,Olivia Lewis,Central,Technology,2024-08-02,2025-01-09,10
+LEAD-1241,Qualification,169939.71,Sam Green,Central,Clothing,2024-09-30,2025-01-27,25
+LEAD-1242,Negotiation,144658.89,Paul Walker,East,Office Supplies,2024-10-05,2025-02-02,75
+LEAD-1243,Qualification,74966.65,Liam Jackson,North,Food & Beverage,2024-09-04,2025-04-24,25
+LEAD-1244,Prospecting,50215.58,Alice Johnson,East,Technology,2024-09-23,2025-03-04,10
+LEAD-1245,Closed Won,165645.37,Liam Jackson,West,Technology,2024-09-02,2025-01-17,100
+LEAD-1246,Qualification,20942.53,Bob Martinez,South,Furniture,2024-07-09,2025-03-15,25
+LEAD-1247,Qualification,77989.44,Liam Jackson,Central,Technology,2024-09-16,2025-02-12,25
+LEAD-1248,Prospecting,5490.1,Liam Jackson,West,Food & Beverage,2024-09-15,2025-03-17,10
+LEAD-1249,Prospecting,210167.19,Quinn Robinson,South,Furniture,2024-11-08,2025-02-03,10
+LEAD-1250,Qualification,204281.81,Bob Martinez,North,Clothing,2024-10-14,2025-02-04,25
+LEAD-1251,Prospecting,217542.0,Grace Chen,East,Office Supplies,2024-10-16,2025-04-19,10
+LEAD-1252,Qualification,60456.36,Irene Taylor,West,Office Supplies,2024-07-19,2025-02-27,25
+LEAD-1253,Closed Lost,57309.12,Alice Johnson,North,Office Supplies,2024-09-19,2025-02-21,0
+LEAD-1254,Qualification,166783.29,Olivia Lewis,North,Furniture,2024-10-09,2025-01-11,25
+LEAD-1255,Prospecting,143643.73,Mia Harris,North,Food & Beverage,2024-07-14,2025-04-23,10
+LEAD-1256,Proposal,7758.33,David Lee,East,Technology,2024-11-15,2025-04-26,50
+LEAD-1257,Closed Won,127504.1,Alice Johnson,West,Furniture,2024-09-24,2025-03-04,100
+LEAD-1258,Negotiation,196812.23,Liam Jackson,North,Clothing,2024-08-24,2025-03-12,75
+LEAD-1259,Prospecting,97590.88,Tina Adams,East,Office Supplies,2024-09-08,2025-01-22,10
+LEAD-1260,Proposal,248941.4,Emma Davis,East,Clothing,2024-08-02,2025-01-16,50
+LEAD-1261,Proposal,29878.89,James Anderson,East,Clothing,2024-07-09,2025-01-27,50
+LEAD-1262,Prospecting,18967.62,Sam Green,Central,Clothing,2024-12-15,2025-02-27,10
+LEAD-1263,Prospecting,98631.93,Noah Clark,Central,Food & Beverage,2024-09-30,2025-03-06,10
+LEAD-1264,Qualification,182648.5,Mia Harris,South,Clothing,2024-12-25,2025-01-24,25
+LEAD-1265,Qualification,6672.24,Bob Martinez,Central,Clothing,2024-11-06,2025-04-21,25
+LEAD-1266,Negotiation,36539.48,Paul Walker,North,Food & Beverage,2024-12-17,2025-04-10,75
+LEAD-1267,Negotiation,227194.8,Sam Green,South,Office Supplies,2024-09-14,2025-02-21,75
+LEAD-1268,Prospecting,203326.53,Grace Chen,West,Food & Beverage,2024-12-21,2025-02-08,10
+LEAD-1269,Negotiation,100926.78,Carol White,East,Furniture,2024-12-28,2025-01-05,75
+LEAD-1270,Prospecting,17040.53,James Anderson,North,Office Supplies,2024-08-04,2025-01-26,10
+LEAD-1271,Proposal,143161.18,Grace Chen,North,Office Supplies,2024-09-29,2025-04-14,50
+LEAD-1272,Prospecting,118427.23,Paul Walker,West,Furniture,2024-12-06,2025-02-16,10
+LEAD-1273,Proposal,247295.04,Tina Adams,East,Food & Beverage,2024-11-19,2025-01-21,50
+LEAD-1274,Prospecting,5518.72,Irene Taylor,West,Office Supplies,2024-12-16,2025-04-17,10
+LEAD-1275,Proposal,75879.12,Rachel Scott,South,Clothing,2024-12-27,2025-03-03,50
+LEAD-1276,Qualification,227876.51,Sam Green,West,Furniture,2024-12-29,2025-03-22,25
+LEAD-1277,Prospecting,86921.39,Irene Taylor,West,Food & Beverage,2024-12-25,2025-03-04,10
+LEAD-1278,Negotiation,162404.11,Alice Johnson,South,Office Supplies,2024-07-24,2025-03-16,75
+LEAD-1279,Prospecting,7709.57,Tina Adams,East,Technology,2024-11-18,2025-02-17,10
+LEAD-1280,Qualification,212680.02,Bob Martinez,East,Furniture,2024-12-28,2025-02-21,25
+LEAD-1281,Closed Won,160883.24,Carol White,Central,Technology,2024-09-17,2025-03-16,100
+LEAD-1282,Prospecting,76972.92,Tina Adams,North,Food & Beverage,2024-08-20,2025-04-25,10
+LEAD-1283,Proposal,158049.66,Quinn Robinson,Central,Furniture,2024-10-14,2025-01-30,50
+LEAD-1284,Proposal,9438.8,Tina Adams,North,Furniture,2024-08-01,2025-03-04,50
+LEAD-1285,Prospecting,38000.99,Irene Taylor,South,Clothing,2024-12-18,2025-02-10,10
+LEAD-1286,Prospecting,146814.44,James Anderson,South,Food & Beverage,2024-10-27,2025-04-21,10
+LEAD-1287,Prospecting,39460.69,Alice Johnson,West,Office Supplies,2024-08-22,2025-01-21,10
+LEAD-1288,Proposal,47351.46,David Lee,North,Food & Beverage,2024-08-28,2025-03-23,50
+LEAD-1289,Proposal,19770.5,Liam Jackson,South,Office Supplies,2024-11-30,2025-01-23,50
+LEAD-1290,Prospecting,145213.41,Olivia Lewis,East,Office Supplies,2024-10-09,2025-01-17,10
+LEAD-1291,Negotiation,24214.8,Emma Davis,East,Office Supplies,2024-10-24,2025-03-23,75
+LEAD-1292,Prospecting,13288.0,James Anderson,South,Furniture,2024-10-16,2025-03-01,10
+LEAD-1293,Negotiation,69214.65,James Anderson,North,Furniture,2024-10-08,2025-01-27,75
+LEAD-1294,Qualification,13755.32,Frank Wilson,South,Food & Beverage,2024-09-30,2025-03-05,25
+LEAD-1295,Proposal,92800.52,Paul Walker,West,Clothing,2024-10-07,2025-03-17,50
+LEAD-1296,Negotiation,88420.69,Tina Adams,South,Furniture,2024-07-11,2025-03-27,75
+LEAD-1297,Prospecting,103207.87,Tina Adams,East,Food & Beverage,2024-10-17,2025-02-06,10
+LEAD-1298,Qualification,208449.23,Tina Adams,East,Clothing,2024-11-13,2025-04-12,25
+LEAD-1299,Prospecting,226973.04,Emma Davis,South,Furniture,2024-09-10,2025-02-07,10
+LEAD-1300,Qualification,8088.12,Noah Clark,East,Technology,2024-10-02,2025-02-24,25
+LEAD-1301,Negotiation,158374.23,Carol White,East,Food & Beverage,2024-09-17,2025-01-13,75
+LEAD-1302,Closed Lost,129997.93,James Anderson,South,Furniture,2024-08-27,2025-04-17,0
+LEAD-1303,Proposal,155723.11,Noah Clark,North,Furniture,2024-08-13,2025-04-27,50
+LEAD-1304,Proposal,202410.27,Liam Jackson,North,Food & Beverage,2024-08-20,2025-01-19,50
+LEAD-1305,Qualification,224676.41,Henry Brown,South,Food & Beverage,2024-09-25,2025-04-03,25
+LEAD-1306,Prospecting,36757.9,Quinn Robinson,East,Food & Beverage,2024-07-28,2025-02-05,10
+LEAD-1307,Closed Won,236721.08,Alice Johnson,West,Clothing,2024-07-31,2025-02-05,100
+LEAD-1308,Prospecting,26824.06,Henry Brown,East,Food & Beverage,2024-10-28,2025-04-04,10
+LEAD-1309,Negotiation,162438.31,Grace Chen,South,Office Supplies,2024-12-13,2025-03-12,75
+LEAD-1310,Prospecting,232092.39,Frank Wilson,West,Food & Beverage,2024-10-08,2025-01-02,10
+LEAD-1311,Prospecting,100463.33,James Anderson,West,Food & Beverage,2024-07-08,2025-01-18,10
+LEAD-1312,Qualification,143498.39,Irene Taylor,West,Office Supplies,2024-07-24,2025-02-07,25
+LEAD-1313,Proposal,64635.77,Sam Green,South,Food & Beverage,2024-12-30,2025-03-08,50
+LEAD-1314,Prospecting,5208.33,Frank Wilson,South,Food & Beverage,2024-09-29,2025-03-25,10
+LEAD-1315,Closed Lost,99315.39,Quinn Robinson,East,Furniture,2024-11-28,2025-04-04,0
+LEAD-1316,Proposal,212014.74,Sam Green,East,Food & Beverage,2024-08-18,2025-01-25,50
+LEAD-1317,Qualification,75485.84,Olivia Lewis,South,Food & Beverage,2024-08-01,2025-03-06,25
+LEAD-1318,Negotiation,63516.57,Olivia Lewis,East,Technology,2024-08-03,2025-02-12,75
+LEAD-1319,Qualification,74524.34,Henry Brown,West,Office Supplies,2024-11-17,2025-03-22,25
+LEAD-1320,Closed Won,208888.06,Rachel Scott,North,Clothing,2024-12-23,2025-04-05,100
+LEAD-1321,Prospecting,136726.36,Emma Davis,East,Clothing,2024-07-11,2025-03-09,10
+LEAD-1322,Negotiation,44867.16,Emma Davis,North,Food & Beverage,2024-12-06,2025-03-29,75
+LEAD-1323,Closed Lost,110943.58,Rachel Scott,Central,Food & Beverage,2024-10-08,2025-04-12,0
+LEAD-1324,Closed Lost,7564.45,Alice Johnson,South,Technology,2024-11-07,2025-01-21,0
+LEAD-1325,Qualification,48296.28,Alice Johnson,North,Technology,2024-09-04,2025-03-28,25
+LEAD-1326,Qualification,190776.51,Emma Davis,East,Office Supplies,2024-10-26,2025-03-28,25
+LEAD-1327,Proposal,112153.38,Karen Thompson,Central,Office Supplies,2024-10-15,2025-03-06,50
+LEAD-1328,Qualification,121775.64,Sam Green,West,Technology,2024-12-12,2025-04-06,25
+LEAD-1329,Qualification,7530.12,James Anderson,West,Technology,2024-09-07,2025-01-30,25
+LEAD-1330,Closed Lost,203885.1,Olivia Lewis,East,Clothing,2024-11-10,2025-02-20,0
+LEAD-1331,Prospecting,81138.59,Tina Adams,South,Clothing,2024-12-24,2025-02-17,10
+LEAD-1332,Qualification,79240.27,Noah Clark,Central,Technology,2024-12-26,2025-04-04,25
+LEAD-1333,Prospecting,205788.09,Grace Chen,Central,Technology,2024-11-16,2025-04-27,10
+LEAD-1334,Prospecting,211990.13,Grace Chen,East,Technology,2024-07-07,2025-03-13,10
+LEAD-1335,Qualification,89372.77,Tina Adams,East,Office Supplies,2024-08-04,2025-04-06,25
+LEAD-1336,Prospecting,151973.05,Bob Martinez,West,Technology,2024-10-19,2025-02-09,10
+LEAD-1337,Prospecting,29996.9,Tina Adams,North,Furniture,2024-10-03,2025-02-24,10
+LEAD-1338,Qualification,244468.17,David Lee,South,Office Supplies,2024-09-19,2025-02-28,25
+LEAD-1339,Qualification,63337.46,Liam Jackson,North,Technology,2024-10-25,2025-01-15,25
+LEAD-1340,Qualification,38905.52,Bob Martinez,North,Office Supplies,2024-12-07,2025-04-07,25
+LEAD-1341,Prospecting,99691.26,Grace Chen,West,Office Supplies,2024-11-09,2025-01-04,10
+LEAD-1342,Proposal,219424.38,Sam Green,East,Office Supplies,2024-07-27,2025-01-30,50
+LEAD-1343,Prospecting,6742.43,Carol White,South,Food & Beverage,2024-10-08,2025-01-21,10
+LEAD-1344,Prospecting,88468.28,Henry Brown,South,Food & Beverage,2024-08-14,2025-02-09,10
+LEAD-1345,Prospecting,87711.37,Grace Chen,Central,Food & Beverage,2024-11-24,2025-04-30,10
+LEAD-1346,Closed Won,248704.38,Liam Jackson,East,Clothing,2024-11-07,2025-01-14,100
+LEAD-1347,Prospecting,16437.31,Bob Martinez,East,Clothing,2024-12-23,2025-03-04,10
+LEAD-1348,Qualification,66451.78,Liam Jackson,West,Food & Beverage,2024-10-15,2025-03-14,25
+LEAD-1349,Proposal,243375.39,Bob Martinez,South,Food & Beverage,2024-07-17,2025-02-13,50
+LEAD-1350,Qualification,52652.55,Tina Adams,East,Technology,2024-10-05,2025-01-18,25
+LEAD-1351,Prospecting,191324.2,Noah Clark,West,Food & Beverage,2024-11-15,2025-03-22,10
+LEAD-1352,Closed Won,114193.93,Carol White,South,Food & Beverage,2024-12-30,2025-04-26,100
+LEAD-1353,Proposal,177899.9,Irene Taylor,North,Office Supplies,2024-08-18,2025-03-14,50
+LEAD-1354,Negotiation,230361.13,Bob Martinez,North,Food & Beverage,2024-12-05,2025-01-10,75
+LEAD-1355,Qualification,121310.63,Bob Martinez,South,Clothing,2024-12-08,2025-02-09,25
+LEAD-1356,Prospecting,95385.19,Rachel Scott,East,Office Supplies,2024-12-08,2025-02-10,10
+LEAD-1357,Prospecting,135044.67,Sam Green,West,Office Supplies,2024-08-13,2025-04-26,10
+LEAD-1358,Qualification,60545.87,Karen Thompson,Central,Clothing,2024-11-21,2025-03-09,25
+LEAD-1359,Prospecting,112797.7,Quinn Robinson,West,Clothing,2024-09-18,2025-03-01,10
+LEAD-1360,Prospecting,244197.89,Noah Clark,West,Clothing,2024-12-01,2025-04-01,10
+LEAD-1361,Prospecting,171733.78,David Lee,West,Clothing,2024-11-01,2025-04-19,10
+LEAD-1362,Proposal,228742.82,Grace Chen,North,Food & Beverage,2024-09-24,2025-04-21,50
+LEAD-1363,Prospecting,21605.25,Bob Martinez,Central,Office Supplies,2024-07-12,2025-01-04,10
+LEAD-1364,Negotiation,69894.63,Mia Harris,Central,Food & Beverage,2024-10-05,2025-03-27,75
+LEAD-1365,Negotiation,97473.64,Liam Jackson,South,Food & Beverage,2024-12-23,2025-02-10,75
+LEAD-1366,Qualification,93296.33,Alice Johnson,South,Technology,2024-11-12,2025-04-15,25
+LEAD-1367,Prospecting,177845.15,Alice Johnson,West,Food & Beverage,2024-07-23,2025-01-19,10
+LEAD-1368,Prospecting,114688.53,Grace Chen,South,Clothing,2024-12-04,2025-02-14,10
+LEAD-1369,Prospecting,14525.21,Bob Martinez,Central,Food & Beverage,2024-09-03,2025-02-27,10
+LEAD-1370,Prospecting,13457.07,James Anderson,East,Furniture,2024-10-10,2025-01-08,10
+LEAD-1371,Negotiation,8998.03,James Anderson,South,Furniture,2024-12-28,2025-04-17,75
+LEAD-1372,Negotiation,177274.36,Tina Adams,East,Furniture,2024-10-28,2025-02-08,75
+LEAD-1373,Qualification,130389.2,Karen Thompson,Central,Technology,2024-09-29,2025-04-12,25
+LEAD-1374,Proposal,72638.26,Sam Green,North,Technology,2024-07-27,2025-04-08,50
+LEAD-1375,Prospecting,13360.72,Emma Davis,North,Office Supplies,2024-12-17,2025-03-04,10
+LEAD-1376,Qualification,120347.15,Bob Martinez,North,Food & Beverage,2024-09-22,2025-01-31,25
+LEAD-1377,Qualification,12994.42,Bob Martinez,East,Furniture,2024-07-29,2025-01-03,25
+LEAD-1378,Negotiation,150508.93,Irene Taylor,Central,Office Supplies,2024-09-11,2025-03-20,75
+LEAD-1379,Qualification,178853.2,Emma Davis,East,Office Supplies,2024-07-20,2025-04-15,25
+LEAD-1380,Closed Lost,70693.26,Alice Johnson,South,Furniture,2024-08-25,2025-04-02,0
+LEAD-1381,Negotiation,198049.13,Grace Chen,West,Furniture,2024-08-23,2025-02-15,75
+LEAD-1382,Prospecting,246531.01,Alice Johnson,West,Clothing,2024-09-23,2025-03-29,10
+LEAD-1383,Qualification,8169.63,Mia Harris,South,Clothing,2024-09-15,2025-04-22,25
+LEAD-1384,Proposal,222990.66,Liam Jackson,West,Food & Beverage,2024-11-07,2025-02-19,50
+LEAD-1385,Negotiation,118373.86,Paul Walker,West,Clothing,2024-09-19,2025-04-09,75
+LEAD-1386,Negotiation,46814.0,Sam Green,North,Furniture,2024-09-04,2025-03-30,75
+LEAD-1387,Proposal,124489.97,Frank Wilson,West,Clothing,2024-11-15,2025-01-18,50
+LEAD-1388,Closed Lost,216075.76,Emma Davis,East,Clothing,2024-07-16,2025-02-11,0
+LEAD-1389,Proposal,44218.03,Grace Chen,South,Furniture,2024-10-28,2025-02-17,50
+LEAD-1390,Prospecting,186615.37,Liam Jackson,East,Office Supplies,2024-10-04,2025-02-25,10
+LEAD-1391,Qualification,207239.93,Emma Davis,North,Office Supplies,2024-12-06,2025-03-30,25
+LEAD-1392,Qualification,232506.52,Frank Wilson,Central,Furniture,2024-07-27,2025-01-13,25
+LEAD-1393,Qualification,215492.62,Karen Thompson,Central,Office Supplies,2024-08-18,2025-02-06,25
+LEAD-1394,Negotiation,185830.17,Rachel Scott,East,Clothing,2024-11-02,2025-02-28,75
+LEAD-1395,Qualification,34656.47,Paul Walker,Central,Furniture,2024-10-16,2025-04-18,25
+LEAD-1396,Prospecting,45279.8,Noah Clark,North,Office Supplies,2024-12-22,2025-02-02,10
+LEAD-1397,Prospecting,135350.55,Irene Taylor,West,Technology,2024-08-08,2025-02-03,10
+LEAD-1398,Proposal,50083.04,Liam Jackson,West,Technology,2024-12-11,2025-04-12,50
+LEAD-1399,Prospecting,226760.99,Henry Brown,South,Office Supplies,2024-12-14,2025-04-02,10
+LEAD-1400,Proposal,226121.88,Emma Davis,Central,Food & Beverage,2024-10-23,2025-01-21,50
+LEAD-1401,Negotiation,115907.53,Carol White,East,Food & Beverage,2024-10-04,2025-04-01,75
+LEAD-1402,Qualification,118826.99,Rachel Scott,Central,Furniture,2024-08-08,2025-02-22,25
+LEAD-1403,Qualification,20307.41,Sam Green,North,Food & Beverage,2024-11-22,2025-03-08,25
+LEAD-1404,Negotiation,64029.16,Bob Martinez,West,Furniture,2024-07-09,2025-04-08,75
+LEAD-1405,Negotiation,23664.35,Quinn Robinson,East,Clothing,2024-12-25,2025-03-04,75
+LEAD-1406,Negotiation,43323.97,Liam Jackson,South,Technology,2024-09-02,2025-04-12,75
+LEAD-1407,Qualification,212802.67,Liam Jackson,Central,Office Supplies,2024-08-19,2025-02-14,25
+LEAD-1408,Qualification,167920.44,Alice Johnson,East,Furniture,2024-11-16,2025-01-06,25
+LEAD-1409,Prospecting,66456.23,Grace Chen,East,Clothing,2024-07-08,2025-04-27,10
+LEAD-1410,Proposal,181256.88,Alice Johnson,Central,Technology,2024-10-16,2025-04-21,50
+LEAD-1411,Proposal,186875.31,Irene Taylor,South,Office Supplies,2024-09-29,2025-02-10,50
+LEAD-1412,Proposal,137077.83,Carol White,South,Food & Beverage,2024-12-23,2025-03-27,50
+LEAD-1413,Proposal,116133.76,Rachel Scott,South,Office Supplies,2024-08-10,2025-03-04,50
+LEAD-1414,Negotiation,113614.6,Bob Martinez,North,Furniture,2024-08-12,2025-04-12,75
+LEAD-1415,Negotiation,165948.56,Emma Davis,South,Technology,2024-07-29,2025-03-13,75
+LEAD-1416,Negotiation,28211.05,Tina Adams,East,Clothing,2024-08-08,2025-03-13,75
+LEAD-1417,Qualification,54502.1,Bob Martinez,West,Technology,2024-08-07,2025-02-25,25
+LEAD-1418,Qualification,86902.89,Quinn Robinson,Central,Food & Beverage,2024-08-06,2025-02-21,25
+LEAD-1419,Closed Lost,155055.02,Rachel Scott,South,Clothing,2024-07-16,2025-01-28,0
+LEAD-1420,Proposal,118345.67,Sam Green,West,Clothing,2024-09-14,2025-01-22,50
+LEAD-1421,Qualification,201268.73,David Lee,South,Food & Beverage,2024-12-04,2025-02-11,25
+LEAD-1422,Proposal,216939.4,Grace Chen,East,Clothing,2024-07-26,2025-01-30,50
+LEAD-1423,Proposal,77465.66,Bob Martinez,Central,Office Supplies,2024-11-13,2025-03-23,50
+LEAD-1424,Qualification,96553.72,Paul Walker,South,Food & Beverage,2024-10-15,2025-01-13,25
+LEAD-1425,Qualification,197368.7,Quinn Robinson,South,Clothing,2024-07-20,2025-04-06,25
+LEAD-1426,Qualification,149148.46,Emma Davis,West,Office Supplies,2024-09-12,2025-02-07,25
+LEAD-1427,Negotiation,84899.77,Karen Thompson,East,Furniture,2024-12-19,2025-01-02,75
+LEAD-1428,Qualification,96101.67,Sam Green,West,Technology,2024-08-19,2025-04-28,25
+LEAD-1429,Negotiation,90362.28,Liam Jackson,West,Food & Beverage,2024-10-22,2025-04-10,75
+LEAD-1430,Prospecting,55055.02,David Lee,South,Food & Beverage,2024-08-20,2025-03-08,10
+LEAD-1431,Prospecting,119496.31,Quinn Robinson,Central,Clothing,2024-08-15,2025-01-12,10
+LEAD-1432,Proposal,76574.47,Rachel Scott,North,Clothing,2024-12-18,2025-02-23,50
+LEAD-1433,Qualification,160345.9,Noah Clark,East,Technology,2024-10-10,2025-02-12,25
+LEAD-1434,Prospecting,235450.43,Emma Davis,East,Office Supplies,2024-10-04,2025-03-07,10
+LEAD-1435,Proposal,137381.55,Rachel Scott,South,Office Supplies,2024-08-27,2025-03-07,50
+LEAD-1436,Prospecting,108966.14,Emma Davis,East,Office Supplies,2024-12-07,2025-03-25,10
+LEAD-1437,Proposal,240924.83,Rachel Scott,North,Clothing,2024-09-10,2025-03-05,50
+LEAD-1438,Qualification,199744.29,Alice Johnson,West,Office Supplies,2024-10-03,2025-04-02,25
+LEAD-1439,Proposal,205126.88,Karen Thompson,West,Furniture,2024-09-17,2025-01-27,50
+LEAD-1440,Negotiation,215911.09,David Lee,West,Technology,2024-08-05,2025-01-10,75
+LEAD-1441,Proposal,17774.12,Paul Walker,West,Clothing,2024-11-16,2025-02-21,50
+LEAD-1442,Proposal,97226.34,Irene Taylor,West,Furniture,2024-08-06,2025-02-13,50
+LEAD-1443,Prospecting,36646.75,Paul Walker,West,Clothing,2024-08-05,2025-03-02,10
+LEAD-1444,Proposal,208192.94,Irene Taylor,South,Food & Beverage,2024-10-02,2025-01-02,50
+LEAD-1445,Qualification,68227.06,Mia Harris,North,Technology,2024-10-16,2025-03-15,25
+LEAD-1446,Proposal,77333.46,Karen Thompson,Central,Clothing,2024-11-26,2025-04-07,50
+LEAD-1447,Prospecting,216910.53,Olivia Lewis,South,Technology,2024-10-01,2025-04-23,10
+LEAD-1448,Prospecting,73590.36,Irene Taylor,South,Office Supplies,2024-08-25,2025-04-25,10
+LEAD-1449,Prospecting,19653.48,Paul Walker,East,Clothing,2024-08-06,2025-01-25,10
+LEAD-1450,Prospecting,125153.91,Mia Harris,East,Furniture,2024-08-12,2025-01-04,10
+LEAD-1451,Qualification,105109.21,Karen Thompson,East,Clothing,2024-10-27,2025-04-18,25
+LEAD-1452,Prospecting,28684.66,Olivia Lewis,Central,Office Supplies,2024-11-22,2025-04-27,10
+LEAD-1453,Prospecting,188856.91,Sam Green,West,Clothing,2024-07-22,2025-01-25,10
+LEAD-1454,Prospecting,245868.06,Noah Clark,East,Office Supplies,2024-09-22,2025-03-08,10
+LEAD-1455,Prospecting,225462.92,Quinn Robinson,Central,Office Supplies,2024-10-11,2025-04-16,10
+LEAD-1456,Qualification,204095.85,Grace Chen,East,Office Supplies,2024-10-29,2025-04-26,25
+LEAD-1457,Negotiation,15919.71,Paul Walker,West,Furniture,2024-12-28,2025-03-30,75
+LEAD-1458,Negotiation,98022.13,Paul Walker,Central,Technology,2024-10-14,2025-02-19,75
+LEAD-1459,Proposal,205443.94,Sam Green,Central,Technology,2024-10-28,2025-02-02,50
+LEAD-1460,Closed Lost,160541.94,Alice Johnson,West,Food & Beverage,2024-12-10,2025-01-24,0
+LEAD-1461,Qualification,247243.27,David Lee,Central,Clothing,2024-07-22,2025-04-04,25
+LEAD-1462,Negotiation,9327.21,Emma Davis,East,Office Supplies,2024-08-20,2025-03-13,75
+LEAD-1463,Prospecting,43305.26,Frank Wilson,East,Clothing,2024-08-14,2025-01-03,10
+LEAD-1464,Qualification,181429.09,Liam Jackson,East,Technology,2024-11-05,2025-02-09,25
+LEAD-1465,Prospecting,62648.11,Grace Chen,North,Furniture,2024-07-04,2025-04-16,10
+LEAD-1466,Negotiation,130104.79,Sam Green,Central,Food & Beverage,2024-07-20,2025-04-09,75
+LEAD-1467,Negotiation,119116.36,Quinn Robinson,East,Technology,2024-09-29,2025-03-15,75
+LEAD-1468,Proposal,83534.85,Sam Green,East,Furniture,2024-10-04,2025-02-13,50
+LEAD-1469,Prospecting,89584.25,Frank Wilson,West,Furniture,2024-11-10,2025-02-22,10
+LEAD-1470,Closed Lost,234190.77,Carol White,Central,Clothing,2024-08-26,2025-02-21,0
+LEAD-1471,Qualification,154063.34,Liam Jackson,West,Technology,2024-08-23,2025-03-12,25
+LEAD-1472,Prospecting,121852.69,Irene Taylor,West,Technology,2024-11-07,2025-04-21,10
+LEAD-1473,Qualification,139728.5,Frank Wilson,Central,Furniture,2024-11-13,2025-02-10,25
+LEAD-1474,Closed Lost,85112.79,Tina Adams,West,Food & Beverage,2024-09-04,2025-02-03,0
+LEAD-1475,Qualification,93176.38,Bob Martinez,Central,Office Supplies,2024-07-25,2025-04-14,25
+LEAD-1476,Prospecting,101708.46,Alice Johnson,North,Technology,2024-07-31,2025-03-02,10
+LEAD-1477,Qualification,178293.27,Liam Jackson,South,Furniture,2024-09-27,2025-03-15,25
+LEAD-1478,Qualification,8799.36,Tina Adams,Central,Furniture,2024-11-29,2025-02-06,25
+LEAD-1479,Proposal,48317.85,Paul Walker,West,Furniture,2024-12-01,2025-02-12,50
+LEAD-1480,Qualification,203778.46,Emma Davis,Central,Office Supplies,2024-12-07,2025-01-25,25
+LEAD-1481,Proposal,42474.5,Liam Jackson,East,Furniture,2024-10-15,2025-01-17,50
+LEAD-1482,Proposal,11729.16,Bob Martinez,North,Food & Beverage,2024-11-30,2025-03-11,50
+LEAD-1483,Qualification,174324.57,Irene Taylor,East,Technology,2024-10-31,2025-03-26,25
+LEAD-1484,Prospecting,67964.26,Henry Brown,South,Food & Beverage,2024-08-19,2025-01-25,10
+LEAD-1485,Prospecting,237584.62,Henry Brown,East,Furniture,2024-08-03,2025-03-15,10
+LEAD-1486,Qualification,186540.23,Tina Adams,West,Technology,2024-12-28,2025-04-19,25
+LEAD-1487,Closed Won,107445.89,Alice Johnson,North,Food & Beverage,2024-12-27,2025-03-14,100
+LEAD-1488,Qualification,172271.0,Liam Jackson,East,Office Supplies,2024-09-19,2025-03-01,25
+LEAD-1489,Prospecting,99627.43,Paul Walker,Central,Furniture,2024-09-21,2025-03-09,10
+LEAD-1490,Proposal,9429.91,Karen Thompson,South,Technology,2024-10-26,2025-01-20,50
+LEAD-1491,Negotiation,94256.93,Frank Wilson,Central,Technology,2024-09-04,2025-04-25,75
+LEAD-1492,Prospecting,116341.25,Quinn Robinson,North,Office Supplies,2024-09-13,2025-03-31,10
+LEAD-1493,Proposal,9119.61,Mia Harris,South,Technology,2024-08-01,2025-01-09,50
+LEAD-1494,Qualification,93565.23,Tina Adams,West,Office Supplies,2024-09-18,2025-04-12,25
+LEAD-1495,Prospecting,90497.18,Alice Johnson,West,Food & Beverage,2024-10-27,2025-02-28,10
+LEAD-1496,Negotiation,152111.62,David Lee,West,Office Supplies,2024-12-01,2025-04-10,75
+LEAD-1497,Prospecting,25820.58,Rachel Scott,East,Furniture,2024-11-01,2025-04-21,10
+LEAD-1498,Closed Lost,208796.0,David Lee,West,Food & Beverage,2024-08-08,2025-03-13,0
+LEAD-1499,Proposal,15566.86,David Lee,South,Office Supplies,2024-10-10,2025-02-16,50
+LEAD-1500,Negotiation,177805.25,Olivia Lewis,North,Food & Beverage,2024-09-30,2025-01-17,75
+LEAD-1501,Prospecting,132324.21,Paul Walker,South,Technology,2024-08-03,2025-01-05,10
+LEAD-1502,Negotiation,59788.59,Henry Brown,West,Food & Beverage,2024-08-11,2025-04-25,75
+LEAD-1503,Prospecting,128425.08,Tina Adams,Central,Clothing,2024-09-09,2025-04-29,10
+LEAD-1504,Prospecting,85456.2,James Anderson,North,Furniture,2024-08-01,2025-04-16,10
+LEAD-1505,Qualification,12035.89,Paul Walker,West,Clothing,2024-09-16,2025-04-26,25
+LEAD-1506,Proposal,154148.45,Frank Wilson,East,Food & Beverage,2024-07-11,2025-01-18,50
+LEAD-1507,Prospecting,87214.51,Carol White,North,Food & Beverage,2024-12-30,2025-02-02,10
+LEAD-1508,Prospecting,238503.64,Grace Chen,East,Furniture,2024-10-30,2025-04-16,10
+LEAD-1509,Proposal,22365.14,Emma Davis,West,Furniture,2024-11-22,2025-01-22,50
+LEAD-1510,Negotiation,30018.53,Noah Clark,South,Technology,2024-11-12,2025-03-16,75
+LEAD-1511,Qualification,245851.9,Rachel Scott,East,Furniture,2024-12-25,2025-01-04,25
+LEAD-1512,Prospecting,152158.27,Sam Green,North,Technology,2024-09-25,2025-03-05,10
+LEAD-1513,Negotiation,174035.7,Irene Taylor,West,Food & Beverage,2024-09-20,2025-03-28,75
+LEAD-1514,Closed Won,237522.33,Emma Davis,East,Furniture,2024-12-22,2025-01-25,100
+LEAD-1515,Prospecting,7191.54,Irene Taylor,Central,Food & Beverage,2024-11-19,2025-04-16,10
+LEAD-1516,Qualification,23264.87,Tina Adams,Central,Food & Beverage,2024-07-19,2025-03-11,25
+LEAD-1517,Prospecting,67729.73,Quinn Robinson,North,Technology,2024-10-27,2025-03-29,10
+LEAD-1518,Prospecting,90147.43,Quinn Robinson,South,Furniture,2024-10-25,2025-03-26,10
+LEAD-1519,Qualification,85959.42,Olivia Lewis,West,Furniture,2024-10-21,2025-03-03,25
+LEAD-1520,Prospecting,53609.77,Noah Clark,West,Food & Beverage,2024-10-09,2025-03-09,10
+LEAD-1521,Qualification,190590.15,James Anderson,Central,Food & Beverage,2024-12-08,2025-02-21,25
+LEAD-1522,Prospecting,148430.97,Quinn Robinson,Central,Technology,2024-12-06,2025-01-23,10
+LEAD-1523,Qualification,228575.28,Tina Adams,South,Clothing,2024-11-18,2025-03-05,25
+LEAD-1524,Negotiation,33767.18,Paul Walker,North,Clothing,2024-09-06,2025-02-21,75
+LEAD-1525,Qualification,177288.21,Karen Thompson,North,Clothing,2024-09-30,2025-01-21,25
+LEAD-1526,Negotiation,145761.78,Liam Jackson,South,Office Supplies,2024-08-03,2025-03-14,75
+LEAD-1527,Prospecting,82909.8,Grace Chen,East,Office Supplies,2024-09-20,2025-01-11,10
+LEAD-1528,Prospecting,27773.41,Olivia Lewis,East,Office Supplies,2024-12-12,2025-03-14,10
+LEAD-1529,Prospecting,119276.43,Liam Jackson,West,Furniture,2024-11-07,2025-04-15,10
+LEAD-1530,Prospecting,21925.07,Tina Adams,East,Office Supplies,2024-11-14,2025-01-23,10
+LEAD-1531,Closed Won,183288.44,Henry Brown,East,Office Supplies,2024-10-24,2025-03-25,100
+LEAD-1532,Qualification,39515.95,Henry Brown,Central,Technology,2024-12-15,2025-02-12,25
+LEAD-1533,Prospecting,29410.21,Olivia Lewis,North,Food & Beverage,2024-12-06,2025-03-29,10
+LEAD-1534,Prospecting,48152.66,James Anderson,East,Furniture,2024-09-01,2025-02-05,10
+LEAD-1535,Prospecting,154012.21,Sam Green,West,Food & Beverage,2024-10-07,2025-04-23,10
+LEAD-1536,Qualification,171313.53,Tina Adams,East,Clothing,2024-12-25,2025-04-06,25
+LEAD-1537,Negotiation,145960.93,Sam Green,South,Technology,2024-12-24,2025-03-19,75
+LEAD-1538,Qualification,125595.98,Rachel Scott,West,Technology,2024-08-24,2025-03-04,25
+LEAD-1539,Closed Won,48887.91,James Anderson,North,Clothing,2024-11-19,2025-01-21,100
+LEAD-1540,Qualification,81852.53,Irene Taylor,South,Technology,2024-09-17,2025-01-06,25
+LEAD-1541,Proposal,138192.53,Olivia Lewis,South,Food & Beverage,2024-09-10,2025-01-20,50
+LEAD-1542,Proposal,168365.31,David Lee,East,Office Supplies,2024-08-06,2025-02-26,50
+LEAD-1543,Qualification,17377.39,Karen Thompson,North,Clothing,2024-07-19,2025-04-08,25
+LEAD-1544,Qualification,196103.65,Quinn Robinson,South,Technology,2024-11-07,2025-01-04,25
+LEAD-1545,Qualification,200519.88,Bob Martinez,West,Clothing,2024-07-26,2025-02-01,25
+LEAD-1546,Prospecting,181149.6,Grace Chen,West,Technology,2024-07-29,2025-02-12,10
+LEAD-1547,Qualification,145694.88,Alice Johnson,West,Food & Beverage,2024-12-31,2025-03-26,25
+LEAD-1548,Proposal,203205.21,Carol White,East,Office Supplies,2024-08-01,2025-01-03,50
+LEAD-1549,Negotiation,238606.48,Karen Thompson,North,Office Supplies,2024-12-17,2025-01-10,75
+LEAD-1550,Qualification,110868.49,Grace Chen,Central,Clothing,2024-10-27,2025-03-10,25
+LEAD-1551,Proposal,38140.41,Karen Thompson,North,Clothing,2024-07-26,2025-03-20,50
+LEAD-1552,Qualification,31199.15,Liam Jackson,East,Furniture,2024-11-14,2025-01-09,25
+LEAD-1553,Proposal,101428.57,James Anderson,West,Technology,2024-11-26,2025-01-23,50
+LEAD-1554,Qualification,160936.52,Sam Green,East,Clothing,2024-11-10,2025-01-24,25
+LEAD-1555,Proposal,98895.08,Alice Johnson,West,Technology,2024-07-12,2025-02-02,50
+LEAD-1556,Proposal,219101.03,Paul Walker,Central,Food & Beverage,2024-08-26,2025-02-08,50
+LEAD-1557,Qualification,42127.07,Alice Johnson,West,Technology,2024-08-07,2025-04-25,25
+LEAD-1558,Prospecting,70538.55,Irene Taylor,South,Office Supplies,2024-12-22,2025-04-28,10
+LEAD-1559,Closed Won,16708.76,Alice Johnson,South,Food & Beverage,2024-07-10,2025-02-26,100
+LEAD-1560,Closed Lost,73179.56,Grace Chen,East,Technology,2024-07-19,2025-04-23,0
+LEAD-1561,Proposal,13229.47,Karen Thompson,West,Clothing,2024-11-06,2025-02-07,50
+LEAD-1562,Negotiation,63839.5,Mia Harris,South,Office Supplies,2024-07-30,2025-04-19,75
+LEAD-1563,Proposal,92088.43,Liam Jackson,West,Food & Beverage,2024-12-05,2025-03-18,50
+LEAD-1564,Proposal,108628.01,Olivia Lewis,South,Food & Beverage,2024-07-28,2025-02-09,50
+LEAD-1565,Qualification,153822.09,Noah Clark,North,Furniture,2024-11-03,2025-04-19,25
+LEAD-1566,Proposal,166463.3,Henry Brown,East,Office Supplies,2024-08-18,2025-04-03,50
+LEAD-1567,Qualification,169401.15,Liam Jackson,East,Food & Beverage,2024-10-05,2025-02-18,25
+LEAD-1568,Proposal,76679.33,Carol White,North,Office Supplies,2024-07-13,2025-02-06,50
+LEAD-1569,Closed Won,212553.45,James Anderson,West,Clothing,2024-11-15,2025-03-15,100
+LEAD-1570,Prospecting,162212.68,Quinn Robinson,West,Food & Beverage,2024-08-09,2025-01-07,10
+LEAD-1571,Negotiation,215913.19,Quinn Robinson,South,Clothing,2024-07-28,2025-04-26,75
+LEAD-1572,Qualification,26677.64,Carol White,North,Office Supplies,2024-07-29,2025-03-27,25
+LEAD-1573,Qualification,129914.79,Carol White,East,Food & Beverage,2024-12-18,2025-02-13,25
+LEAD-1574,Proposal,157777.77,Olivia Lewis,West,Office Supplies,2024-10-12,2025-01-09,50
+LEAD-1575,Qualification,131975.83,Liam Jackson,North,Clothing,2024-07-20,2025-02-01,25
+LEAD-1576,Prospecting,30720.86,Alice Johnson,South,Technology,2024-07-16,2025-01-27,10
+LEAD-1577,Negotiation,79896.45,Alice Johnson,North,Clothing,2024-08-12,2025-01-26,75
+LEAD-1578,Prospecting,228445.72,Alice Johnson,South,Technology,2024-10-06,2025-04-20,10
+LEAD-1579,Qualification,161440.7,Mia Harris,North,Food & Beverage,2024-11-01,2025-04-10,25
+LEAD-1580,Qualification,12587.59,Quinn Robinson,West,Clothing,2024-08-12,2025-02-11,25
+LEAD-1581,Negotiation,155066.23,Frank Wilson,West,Technology,2024-08-18,2025-03-30,75
+LEAD-1582,Prospecting,42432.86,Rachel Scott,South,Food & Beverage,2024-12-05,2025-01-24,10
+LEAD-1583,Negotiation,237300.06,Carol White,East,Clothing,2024-08-16,2025-01-01,75
+LEAD-1584,Prospecting,69221.35,David Lee,South,Furniture,2024-07-11,2025-02-24,10
+LEAD-1585,Prospecting,160587.95,Alice Johnson,North,Technology,2024-07-26,2025-02-05,10
+LEAD-1586,Negotiation,69600.81,Rachel Scott,Central,Food & Beverage,2024-10-06,2025-01-15,75
+LEAD-1587,Qualification,131534.2,Quinn Robinson,Central,Food & Beverage,2024-08-19,2025-01-17,25
+LEAD-1588,Prospecting,226731.36,Alice Johnson,East,Clothing,2024-11-24,2025-03-01,10
+LEAD-1589,Negotiation,187601.35,Mia Harris,South,Furniture,2024-12-02,2025-04-22,75
+LEAD-1590,Proposal,195631.67,Sam Green,North,Furniture,2024-12-08,2025-02-25,50
+LEAD-1591,Qualification,109310.57,Rachel Scott,West,Technology,2024-11-19,2025-04-17,25
+LEAD-1592,Prospecting,156432.25,Liam Jackson,South,Technology,2024-09-12,2025-03-22,10
+LEAD-1593,Qualification,74350.62,Sam Green,West,Food & Beverage,2024-11-19,2025-01-16,25
+LEAD-1594,Prospecting,122434.52,Grace Chen,East,Clothing,2024-11-30,2025-03-28,10
+LEAD-1595,Prospecting,64551.03,Tina Adams,Central,Food & Beverage,2024-12-17,2025-01-10,10
+LEAD-1596,Negotiation,237986.03,Olivia Lewis,West,Office Supplies,2024-10-03,2025-01-18,75
+LEAD-1597,Proposal,21207.37,Emma Davis,North,Office Supplies,2024-09-15,2025-01-25,50
+LEAD-1598,Prospecting,156342.29,Grace Chen,North,Furniture,2024-09-15,2025-04-05,10
+LEAD-1599,Prospecting,161514.31,Karen Thompson,Central,Food & Beverage,2024-12-15,2025-03-30,10
+LEAD-1600,Prospecting,235073.13,James Anderson,North,Clothing,2024-09-27,2025-03-18,10
+LEAD-1601,Closed Won,220166.52,Carol White,East,Technology,2024-07-21,2025-03-21,100
+LEAD-1602,Prospecting,85587.47,Bob Martinez,South,Food & Beverage,2024-07-23,2025-03-24,10
+LEAD-1603,Prospecting,121722.56,Irene Taylor,Central,Office Supplies,2024-07-28,2025-02-01,10
+LEAD-1604,Proposal,202223.52,Rachel Scott,West,Technology,2024-09-23,2025-02-23,50
+LEAD-1605,Proposal,111586.88,Emma Davis,Central,Clothing,2024-12-23,2025-02-11,50
+LEAD-1606,Negotiation,85591.85,Alice Johnson,West,Technology,2024-12-26,2025-01-10,75
+LEAD-1607,Qualification,181609.06,Frank Wilson,West,Clothing,2024-08-24,2025-03-12,25
+LEAD-1608,Proposal,102593.57,Paul Walker,Central,Technology,2024-07-05,2025-03-22,50
+LEAD-1609,Qualification,122696.55,Sam Green,North,Clothing,2024-07-24,2025-04-12,25
+LEAD-1610,Prospecting,11291.45,Bob Martinez,East,Clothing,2024-07-08,2025-03-17,10
+LEAD-1611,Prospecting,11484.72,Sam Green,South,Office Supplies,2024-08-11,2025-01-09,10
+LEAD-1612,Qualification,95522.46,Quinn Robinson,South,Food & Beverage,2024-11-16,2025-01-24,25
+LEAD-1613,Prospecting,115727.04,David Lee,North,Furniture,2024-09-28,2025-01-12,10
+LEAD-1614,Prospecting,166986.1,Frank Wilson,East,Furniture,2024-09-08,2025-02-03,10
+LEAD-1615,Qualification,219227.74,Quinn Robinson,Central,Furniture,2024-10-21,2025-01-21,25
+LEAD-1616,Negotiation,21863.07,Carol White,Central,Food & Beverage,2024-08-05,2025-01-16,75
+LEAD-1617,Qualification,17617.59,David Lee,Central,Clothing,2024-10-24,2025-02-23,25
+LEAD-1618,Prospecting,208520.79,Rachel Scott,Central,Furniture,2024-07-14,2025-01-31,10
+LEAD-1619,Qualification,119763.53,Frank Wilson,Central,Technology,2024-08-02,2025-04-16,25
+LEAD-1620,Prospecting,226481.97,Quinn Robinson,Central,Furniture,2024-11-15,2025-02-10,10
+LEAD-1621,Qualification,44601.97,Henry Brown,North,Clothing,2024-10-13,2025-02-24,25
+LEAD-1622,Closed Won,29802.1,Noah Clark,North,Office Supplies,2024-09-19,2025-02-19,100
+LEAD-1623,Prospecting,10434.98,Sam Green,Central,Clothing,2024-08-26,2025-01-26,10
+LEAD-1624,Prospecting,131508.2,Paul Walker,East,Office Supplies,2024-10-28,2025-02-26,10
+LEAD-1625,Proposal,132053.24,Henry Brown,East,Clothing,2024-08-26,2025-01-03,50
+LEAD-1626,Qualification,221777.47,Quinn Robinson,North,Clothing,2024-09-29,2025-03-26,25
+LEAD-1627,Prospecting,111696.02,Paul Walker,West,Technology,2024-08-14,2025-04-22,10
+LEAD-1628,Qualification,74702.84,Grace Chen,Central,Clothing,2024-08-18,2025-01-11,25
+LEAD-1629,Prospecting,75779.61,Quinn Robinson,East,Office Supplies,2024-07-30,2025-03-27,10
+LEAD-1630,Prospecting,144028.86,Karen Thompson,North,Furniture,2024-09-02,2025-03-20,10
+LEAD-1631,Qualification,136965.35,Paul Walker,East,Food & Beverage,2024-10-29,2025-04-02,25
+LEAD-1632,Qualification,114874.0,Emma Davis,South,Food & Beverage,2024-10-29,2025-01-10,25
+LEAD-1633,Prospecting,230522.17,Olivia Lewis,East,Office Supplies,2024-07-04,2025-04-20,10
+LEAD-1634,Qualification,166484.18,Alice Johnson,South,Clothing,2024-12-01,2025-01-07,25
+LEAD-1635,Proposal,16022.04,Noah Clark,South,Clothing,2024-11-10,2025-03-13,50
+LEAD-1636,Qualification,85340.9,James Anderson,Central,Office Supplies,2024-08-18,2025-02-14,25
+LEAD-1637,Proposal,31871.46,Frank Wilson,Central,Technology,2024-11-18,2025-01-13,50
+LEAD-1638,Qualification,244157.48,Henry Brown,East,Technology,2024-11-10,2025-01-21,25
+LEAD-1639,Qualification,54887.16,Irene Taylor,East,Office Supplies,2024-08-20,2025-01-18,25
+LEAD-1640,Prospecting,241890.02,James Anderson,North,Clothing,2024-09-09,2025-04-29,10
+LEAD-1641,Proposal,217543.57,Tina Adams,West,Clothing,2024-07-12,2025-01-11,50
+LEAD-1642,Prospecting,247096.63,Paul Walker,East,Technology,2024-12-27,2025-01-09,10
+LEAD-1643,Negotiation,68137.32,Emma Davis,West,Furniture,2024-08-09,2025-04-21,75
+LEAD-1644,Qualification,100280.59,Noah Clark,East,Food & Beverage,2024-11-25,2025-01-12,25
+LEAD-1645,Negotiation,211760.42,Bob Martinez,South,Furniture,2024-12-18,2025-02-05,75
+LEAD-1646,Negotiation,60577.17,Quinn Robinson,South,Food & Beverage,2024-12-09,2025-04-28,75
+LEAD-1647,Negotiation,61505.95,Frank Wilson,South,Food & Beverage,2024-10-13,2025-02-08,75
+LEAD-1648,Qualification,187370.22,Liam Jackson,Central,Furniture,2024-08-30,2025-03-06,25
+LEAD-1649,Proposal,149209.49,Sam Green,North,Clothing,2024-12-15,2025-01-05,50
+LEAD-1650,Proposal,241658.35,Alice Johnson,South,Furniture,2024-08-19,2025-02-17,50
+LEAD-1651,Negotiation,249415.79,Olivia Lewis,South,Food & Beverage,2024-07-30,2025-03-25,75
+LEAD-1652,Qualification,114964.55,Olivia Lewis,East,Clothing,2024-07-20,2025-02-27,25
+LEAD-1653,Negotiation,194449.0,Mia Harris,North,Office Supplies,2024-07-18,2025-01-11,75
+LEAD-1654,Closed Won,215111.38,Tina Adams,North,Clothing,2024-12-08,2025-01-04,100
+LEAD-1655,Proposal,101422.83,Alice Johnson,West,Office Supplies,2024-11-21,2025-04-07,50
+LEAD-1656,Prospecting,245123.91,David Lee,West,Furniture,2024-10-21,2025-02-05,10
+LEAD-1657,Prospecting,28371.13,Tina Adams,East,Furniture,2024-08-23,2025-03-27,10
+LEAD-1658,Closed Won,133451.17,Quinn Robinson,East,Furniture,2024-08-30,2025-03-13,100
+LEAD-1659,Prospecting,225406.87,Henry Brown,North,Technology,2024-12-29,2025-01-05,10
+LEAD-1660,Negotiation,86190.68,Bob Martinez,North,Technology,2024-09-01,2025-01-19,75
+LEAD-1661,Prospecting,154552.22,Irene Taylor,South,Furniture,2024-10-05,2025-02-14,10
+LEAD-1662,Closed Won,144298.27,Noah Clark,South,Clothing,2024-11-02,2025-03-26,100
+LEAD-1663,Qualification,180547.26,Liam Jackson,North,Food & Beverage,2024-10-02,2025-01-13,25
+LEAD-1664,Prospecting,125439.51,Bob Martinez,West,Technology,2024-07-19,2025-03-22,10
+LEAD-1665,Qualification,236890.47,Karen Thompson,North,Clothing,2024-09-18,2025-04-29,25
+LEAD-1666,Negotiation,43093.36,Mia Harris,South,Food & Beverage,2024-09-12,2025-01-26,75
+LEAD-1667,Negotiation,183544.45,Tina Adams,West,Clothing,2024-12-13,2025-04-12,75
+LEAD-1668,Proposal,116369.78,Rachel Scott,East,Technology,2024-07-07,2025-02-02,50
+LEAD-1669,Closed Lost,144607.84,Irene Taylor,Central,Clothing,2024-11-01,2025-01-23,0
+LEAD-1670,Proposal,160873.01,Olivia Lewis,South,Food & Beverage,2024-12-20,2025-01-13,50
+LEAD-1671,Negotiation,155891.39,Karen Thompson,North,Technology,2024-09-02,2025-03-17,75
+LEAD-1672,Proposal,38801.49,Olivia Lewis,North,Clothing,2024-10-08,2025-03-03,50
+LEAD-1673,Qualification,93075.18,Karen Thompson,North,Technology,2024-07-30,2025-01-10,25
+LEAD-1674,Prospecting,84097.98,David Lee,North,Furniture,2024-09-14,2025-04-01,10
+LEAD-1675,Prospecting,148010.7,James Anderson,West,Clothing,2024-09-12,2025-04-08,10
+LEAD-1676,Proposal,130057.46,Alice Johnson,West,Clothing,2024-11-20,2025-04-08,50
+LEAD-1677,Proposal,222744.46,Karen Thompson,Central,Office Supplies,2024-10-17,2025-01-27,50
+LEAD-1678,Negotiation,92245.98,Rachel Scott,West,Office Supplies,2024-10-02,2025-01-02,75
+LEAD-1679,Proposal,74648.48,Rachel Scott,North,Office Supplies,2024-12-24,2025-03-18,50
+LEAD-1680,Prospecting,212139.41,Paul Walker,East,Food & Beverage,2024-12-19,2025-03-09,10
+LEAD-1681,Qualification,63665.08,Paul Walker,North,Office Supplies,2024-09-28,2025-01-06,25
+LEAD-1682,Closed Won,140624.71,Irene Taylor,East,Food & Beverage,2024-07-27,2025-04-17,100
+LEAD-1683,Proposal,17595.51,Liam Jackson,South,Furniture,2024-11-05,2025-03-01,50
+LEAD-1684,Prospecting,13930.18,Tina Adams,West,Food & Beverage,2024-07-26,2025-01-25,10
+LEAD-1685,Prospecting,12337.33,Sam Green,North,Food & Beverage,2024-07-13,2025-03-08,10
+LEAD-1686,Negotiation,47964.22,Rachel Scott,Central,Clothing,2024-07-16,2025-02-10,75
+LEAD-1687,Prospecting,174639.82,Sam Green,Central,Food & Beverage,2024-11-13,2025-04-18,10
+LEAD-1688,Closed Lost,229307.15,Liam Jackson,South,Technology,2024-07-06,2025-04-25,0
+LEAD-1689,Negotiation,145861.8,Frank Wilson,East,Furniture,2024-07-05,2025-02-01,75
+LEAD-1690,Prospecting,139665.23,Alice Johnson,North,Office Supplies,2024-08-20,2025-04-18,10
+LEAD-1691,Prospecting,14844.48,Bob Martinez,North,Technology,2024-12-31,2025-04-27,10
+LEAD-1692,Qualification,77426.47,Quinn Robinson,West,Office Supplies,2024-11-19,2025-03-19,25
+LEAD-1693,Closed Won,40409.32,Paul Walker,East,Food & Beverage,2024-08-03,2025-02-16,100
+LEAD-1694,Prospecting,73970.59,Paul Walker,South,Technology,2024-12-10,2025-03-19,10
+LEAD-1695,Prospecting,76794.61,Alice Johnson,East,Furniture,2024-10-22,2025-01-23,10
+LEAD-1696,Qualification,55893.79,Bob Martinez,West,Clothing,2024-08-17,2025-03-18,25
+LEAD-1697,Negotiation,200929.77,James Anderson,North,Food & Beverage,2024-10-22,2025-01-04,75
+LEAD-1698,Proposal,57513.11,James Anderson,Central,Technology,2024-10-21,2025-01-29,50
+LEAD-1699,Qualification,59986.78,Karen Thompson,Central,Office Supplies,2024-08-18,2025-02-24,25
+LEAD-1700,Proposal,188580.63,Noah Clark,South,Office Supplies,2024-10-11,2025-02-27,50
+LEAD-1701,Qualification,214890.6,Quinn Robinson,East,Technology,2024-08-28,2025-04-29,25
+LEAD-1702,Prospecting,47157.27,Liam Jackson,Central,Clothing,2024-09-14,2025-01-06,10
+LEAD-1703,Prospecting,236910.91,Karen Thompson,Central,Food & Beverage,2024-09-03,2025-03-11,10
+LEAD-1704,Qualification,28442.09,Olivia Lewis,East,Furniture,2024-07-19,2025-01-09,25
+LEAD-1705,Qualification,49078.73,Grace Chen,North,Clothing,2024-11-09,2025-01-06,25
+LEAD-1706,Proposal,33644.03,Irene Taylor,South,Food & Beverage,2024-12-29,2025-01-19,50
+LEAD-1707,Negotiation,190536.32,Carol White,North,Clothing,2024-07-15,2025-02-25,75
+LEAD-1708,Prospecting,119592.47,Quinn Robinson,West,Clothing,2024-11-01,2025-01-27,10
+LEAD-1709,Proposal,67375.98,Rachel Scott,Central,Clothing,2024-11-13,2025-03-14,50
+LEAD-1710,Prospecting,176590.26,Alice Johnson,East,Food & Beverage,2024-10-13,2025-02-27,10
+LEAD-1711,Qualification,245288.23,Henry Brown,East,Clothing,2024-08-13,2025-01-26,25
+LEAD-1712,Prospecting,199181.15,Paul Walker,West,Office Supplies,2024-07-18,2025-02-01,10
+LEAD-1713,Negotiation,95421.79,Carol White,Central,Clothing,2024-11-30,2025-03-21,75
+LEAD-1714,Prospecting,244275.54,Olivia Lewis,North,Office Supplies,2024-12-27,2025-01-25,10
+LEAD-1715,Qualification,120438.01,Alice Johnson,Central,Clothing,2024-10-30,2025-01-13,25
+LEAD-1716,Qualification,70400.42,Frank Wilson,East,Food & Beverage,2024-12-15,2025-02-28,25
+LEAD-1717,Closed Lost,42080.99,Liam Jackson,Central,Furniture,2024-08-21,2025-01-24,0
+LEAD-1718,Prospecting,127981.43,Quinn Robinson,North,Furniture,2024-08-12,2025-02-18,10
+LEAD-1719,Proposal,136007.7,Carol White,North,Clothing,2024-08-16,2025-02-05,50
+LEAD-1720,Proposal,101515.07,Emma Davis,North,Office Supplies,2024-07-28,2025-03-31,50
+LEAD-1721,Negotiation,77594.99,Henry Brown,North,Clothing,2024-10-07,2025-03-04,75
+LEAD-1722,Negotiation,93703.87,Frank Wilson,West,Clothing,2024-12-25,2025-03-09,75
+LEAD-1723,Closed Won,248418.83,Irene Taylor,West,Clothing,2024-11-27,2025-03-10,100
+LEAD-1724,Proposal,126827.78,Rachel Scott,East,Technology,2024-07-12,2025-01-17,50
+LEAD-1725,Proposal,58158.72,Sam Green,West,Furniture,2024-09-02,2025-02-05,50
+LEAD-1726,Proposal,94040.83,Rachel Scott,Central,Clothing,2024-09-06,2025-02-08,50
+LEAD-1727,Proposal,128381.85,Mia Harris,South,Clothing,2024-08-20,2025-03-04,50
+LEAD-1728,Proposal,238391.89,Liam Jackson,Central,Food & Beverage,2024-08-30,2025-03-30,50
+LEAD-1729,Prospecting,124319.73,Quinn Robinson,Central,Food & Beverage,2024-08-03,2025-04-09,10
+LEAD-1730,Qualification,174904.18,Quinn Robinson,South,Technology,2024-08-23,2025-04-30,25
+LEAD-1731,Negotiation,189611.36,Sam Green,West,Food & Beverage,2024-11-27,2025-02-24,75
+LEAD-1732,Proposal,178558.8,Liam Jackson,North,Food & Beverage,2024-12-18,2025-03-23,50
+LEAD-1733,Prospecting,188959.2,Sam Green,North,Office Supplies,2024-12-30,2025-02-23,10
+LEAD-1734,Closed Lost,71491.52,Noah Clark,South,Technology,2024-11-12,2025-02-17,0
+LEAD-1735,Qualification,156550.7,Irene Taylor,South,Food & Beverage,2024-08-19,2025-02-28,25
+LEAD-1736,Prospecting,129359.64,Emma Davis,South,Office Supplies,2024-11-09,2025-01-25,10
+LEAD-1737,Proposal,222532.8,Noah Clark,Central,Food & Beverage,2024-12-10,2025-03-13,50
+LEAD-1738,Prospecting,200880.01,Olivia Lewis,West,Clothing,2024-07-04,2025-01-27,10
+LEAD-1739,Proposal,18050.55,Bob Martinez,North,Office Supplies,2024-08-07,2025-04-28,50
+LEAD-1740,Prospecting,79589.03,Grace Chen,Central,Furniture,2024-12-29,2025-01-14,10
+LEAD-1741,Proposal,64637.8,Quinn Robinson,North,Food & Beverage,2024-08-26,2025-04-30,50
+LEAD-1742,Qualification,8114.7,Noah Clark,North,Furniture,2024-09-17,2025-02-17,25
+LEAD-1743,Prospecting,244465.02,Tina Adams,South,Technology,2024-09-18,2025-03-08,10
+LEAD-1744,Proposal,170013.45,David Lee,West,Office Supplies,2024-07-05,2025-03-13,50
+LEAD-1745,Qualification,141321.54,Alice Johnson,North,Clothing,2024-12-02,2025-04-12,25
+LEAD-1746,Qualification,123877.92,Olivia Lewis,East,Clothing,2024-09-08,2025-01-24,25
+LEAD-1747,Qualification,43101.58,David Lee,West,Clothing,2024-08-27,2025-03-28,25
+LEAD-1748,Qualification,98902.74,Rachel Scott,South,Furniture,2024-08-27,2025-03-25,25
+LEAD-1749,Negotiation,193546.29,Grace Chen,Central,Office Supplies,2024-10-18,2025-04-25,75
+LEAD-1750,Qualification,22090.04,Emma Davis,East,Food & Beverage,2024-11-11,2025-04-30,25
+LEAD-1751,Proposal,144531.36,Tina Adams,Central,Technology,2024-10-11,2025-01-14,50
+LEAD-1752,Qualification,231235.14,Frank Wilson,Central,Clothing,2024-10-05,2025-04-25,25
+LEAD-1753,Qualification,139566.99,Tina Adams,South,Office Supplies,2024-12-26,2025-04-21,25
+LEAD-1754,Prospecting,188985.93,Quinn Robinson,North,Furniture,2024-08-07,2025-01-27,10
+LEAD-1755,Negotiation,165029.79,Alice Johnson,East,Office Supplies,2024-10-06,2025-03-08,75
+LEAD-1756,Proposal,155892.21,Bob Martinez,South,Clothing,2024-11-18,2025-01-30,50
+LEAD-1757,Qualification,21318.3,Grace Chen,North,Furniture,2024-09-25,2025-03-24,25
+LEAD-1758,Prospecting,161150.46,James Anderson,Central,Food & Beverage,2024-08-20,2025-04-23,10
+LEAD-1759,Negotiation,177054.75,Paul Walker,East,Food & Beverage,2024-10-08,2025-03-17,75
+LEAD-1760,Proposal,19763.61,Tina Adams,East,Food & Beverage,2024-08-23,2025-04-01,50
+LEAD-1761,Negotiation,87674.47,Rachel Scott,East,Technology,2024-08-19,2025-03-12,75
+LEAD-1762,Qualification,169769.01,Frank Wilson,South,Office Supplies,2024-10-01,2025-04-16,25
+LEAD-1763,Negotiation,190236.81,Tina Adams,West,Furniture,2024-11-09,2025-01-24,75
+LEAD-1764,Qualification,23812.0,Irene Taylor,South,Clothing,2024-11-05,2025-02-14,25
+LEAD-1765,Proposal,215357.59,Quinn Robinson,West,Clothing,2024-12-06,2025-02-16,50
+LEAD-1766,Prospecting,99325.72,Paul Walker,East,Clothing,2024-10-31,2025-02-10,10
+LEAD-1767,Qualification,120289.42,Alice Johnson,North,Food & Beverage,2024-11-16,2025-01-10,25
+LEAD-1768,Qualification,195794.87,Emma Davis,South,Clothing,2024-12-21,2025-04-15,25
+LEAD-1769,Proposal,239354.64,Bob Martinez,Central,Food & Beverage,2024-11-17,2025-04-10,50
+LEAD-1770,Proposal,144236.22,Olivia Lewis,South,Clothing,2024-08-09,2025-02-03,50
+LEAD-1771,Proposal,68755.68,Noah Clark,Central,Clothing,2024-08-08,2025-01-24,50
+LEAD-1772,Negotiation,118951.08,Paul Walker,West,Office Supplies,2024-07-12,2025-03-30,75
+LEAD-1773,Prospecting,45544.07,Irene Taylor,West,Technology,2024-09-12,2025-01-07,10
+LEAD-1774,Closed Won,233142.9,Liam Jackson,South,Furniture,2024-12-31,2025-04-25,100
+LEAD-1775,Closed Lost,152861.68,Noah Clark,North,Food & Beverage,2024-08-10,2025-04-06,0
+LEAD-1776,Prospecting,216522.15,Olivia Lewis,Central,Furniture,2024-11-24,2025-04-05,10
+LEAD-1777,Qualification,136319.2,Bob Martinez,South,Clothing,2024-09-05,2025-03-01,25
+LEAD-1778,Prospecting,19887.17,Bob Martinez,North,Office Supplies,2024-10-05,2025-02-15,10
+LEAD-1779,Prospecting,217861.95,Karen Thompson,West,Furniture,2024-12-03,2025-01-30,10
+LEAD-1780,Closed Lost,190613.3,Alice Johnson,South,Clothing,2024-07-07,2025-03-11,0
+LEAD-1781,Negotiation,131276.68,David Lee,North,Furniture,2024-12-12,2025-03-03,75
+LEAD-1782,Prospecting,106509.77,Noah Clark,Central,Furniture,2024-09-06,2025-01-22,10
+LEAD-1783,Closed Lost,64837.28,Bob Martinez,North,Furniture,2024-12-12,2025-01-14,0
+LEAD-1784,Qualification,227765.83,Olivia Lewis,South,Furniture,2024-10-31,2025-04-18,25
+LEAD-1785,Prospecting,242293.11,Alice Johnson,West,Office Supplies,2024-09-06,2025-01-11,10
+LEAD-1786,Qualification,173354.02,Liam Jackson,West,Food & Beverage,2024-09-10,2025-01-16,25
+LEAD-1787,Closed Lost,196109.05,David Lee,West,Furniture,2024-11-06,2025-01-26,0
+LEAD-1788,Prospecting,241653.03,James Anderson,West,Furniture,2024-11-03,2025-03-06,10
+LEAD-1789,Proposal,160008.22,Alice Johnson,South,Furniture,2024-12-16,2025-04-28,50
+LEAD-1790,Qualification,81561.93,James Anderson,North,Food & Beverage,2024-10-26,2025-02-03,25
+LEAD-1791,Prospecting,189514.68,Olivia Lewis,North,Food & Beverage,2024-07-25,2025-04-09,10
+LEAD-1792,Proposal,192000.92,Carol White,Central,Furniture,2024-10-10,2025-04-06,50
+LEAD-1793,Prospecting,119357.39,Emma Davis,South,Furniture,2024-07-11,2025-02-25,10
+LEAD-1794,Proposal,47907.29,Frank Wilson,South,Food & Beverage,2024-10-25,2025-04-11,50
+LEAD-1795,Negotiation,35031.38,Frank Wilson,West,Technology,2024-11-15,2025-04-20,75
+LEAD-1796,Prospecting,12252.09,Sam Green,North,Clothing,2024-08-17,2025-01-24,10
+LEAD-1797,Prospecting,167006.77,Grace Chen,West,Clothing,2024-07-14,2025-01-19,10
+LEAD-1798,Prospecting,88638.86,Irene Taylor,West,Office Supplies,2024-08-18,2025-03-16,10
+LEAD-1799,Qualification,118170.91,Paul Walker,East,Clothing,2024-08-23,2025-04-23,25
+LEAD-1800,Proposal,157250.43,Noah Clark,West,Food & Beverage,2024-07-26,2025-03-25,50
+LEAD-1801,Prospecting,240795.52,Tina Adams,West,Office Supplies,2024-12-29,2025-01-28,10
+LEAD-1802,Prospecting,211673.7,Sam Green,West,Clothing,2024-12-02,2025-04-05,10
+LEAD-1803,Proposal,227635.46,Mia Harris,North,Furniture,2024-07-18,2025-01-21,50
+LEAD-1804,Proposal,113497.7,David Lee,North,Furniture,2024-12-01,2025-04-07,50
+LEAD-1805,Qualification,156979.19,Karen Thompson,East,Clothing,2024-10-27,2025-04-06,25
+LEAD-1806,Proposal,178039.23,Olivia Lewis,South,Food & Beverage,2024-11-28,2025-03-26,50
+LEAD-1807,Prospecting,188778.19,Mia Harris,Central,Office Supplies,2024-08-04,2025-04-20,10
+LEAD-1808,Negotiation,198051.89,Henry Brown,North,Food & Beverage,2024-11-24,2025-03-24,75
+LEAD-1809,Qualification,47166.93,Olivia Lewis,Central,Food & Beverage,2024-10-30,2025-03-24,25
+LEAD-1810,Prospecting,48485.31,Henry Brown,East,Food & Beverage,2024-08-27,2025-02-19,10
+LEAD-1811,Qualification,228865.71,Sam Green,Central,Technology,2024-10-17,2025-01-03,25
+LEAD-1812,Prospecting,33740.22,Grace Chen,North,Food & Beverage,2024-07-27,2025-02-17,10
+LEAD-1813,Prospecting,88391.03,Mia Harris,East,Clothing,2024-08-22,2025-04-03,10
+LEAD-1814,Qualification,220006.63,Irene Taylor,Central,Technology,2024-11-29,2025-02-13,25
+LEAD-1815,Negotiation,139263.88,Noah Clark,Central,Furniture,2024-11-05,2025-02-25,75
+LEAD-1816,Qualification,74098.42,David Lee,East,Furniture,2024-08-01,2025-04-12,25
+LEAD-1817,Proposal,151795.09,Alice Johnson,Central,Food & Beverage,2024-07-13,2025-04-04,50
+LEAD-1818,Prospecting,59953.23,Sam Green,South,Office Supplies,2024-10-22,2025-04-29,10
+LEAD-1819,Qualification,161574.22,Karen Thompson,Central,Food & Beverage,2024-08-13,2025-02-05,25
+LEAD-1820,Closed Won,65772.29,Noah Clark,Central,Furniture,2024-10-09,2025-04-14,100
+LEAD-1821,Qualification,180676.12,Bob Martinez,North,Office Supplies,2024-11-11,2025-03-08,25
+LEAD-1822,Negotiation,73704.58,Olivia Lewis,South,Technology,2024-09-27,2025-04-09,75
+LEAD-1823,Qualification,26168.81,Liam Jackson,West,Furniture,2024-11-05,2025-03-19,25
+LEAD-1824,Proposal,19598.61,Bob Martinez,Central,Furniture,2024-09-12,2025-02-21,50
+LEAD-1825,Prospecting,169749.22,Rachel Scott,Central,Clothing,2024-07-05,2025-01-26,10
+LEAD-1826,Prospecting,71158.05,Liam Jackson,South,Clothing,2024-11-26,2025-03-18,10
+LEAD-1827,Qualification,43670.44,Paul Walker,Central,Office Supplies,2024-09-12,2025-02-24,25
+LEAD-1828,Negotiation,200158.9,Paul Walker,Central,Furniture,2024-08-21,2025-02-01,75
+LEAD-1829,Qualification,111649.93,Frank Wilson,South,Office Supplies,2024-07-13,2025-04-13,25
+LEAD-1830,Closed Won,107512.15,Irene Taylor,Central,Furniture,2024-08-31,2025-04-06,100
+LEAD-1831,Proposal,121019.62,Mia Harris,West,Furniture,2024-12-10,2025-01-23,50
+LEAD-1832,Qualification,223637.53,Grace Chen,South,Furniture,2024-07-17,2025-03-08,25
+LEAD-1833,Prospecting,90693.75,Mia Harris,South,Office Supplies,2024-10-20,2025-04-01,10
+LEAD-1834,Qualification,63375.41,Irene Taylor,North,Office Supplies,2024-11-23,2025-02-27,25
+LEAD-1835,Proposal,9413.69,Frank Wilson,West,Office Supplies,2024-08-01,2025-04-28,50
+LEAD-1836,Qualification,113713.29,Alice Johnson,North,Clothing,2024-09-01,2025-03-21,25
+LEAD-1837,Prospecting,12972.49,Tina Adams,Central,Technology,2024-08-20,2025-03-05,10
+LEAD-1838,Proposal,166683.2,Rachel Scott,South,Furniture,2024-08-20,2025-04-14,50
+LEAD-1839,Qualification,191403.39,Sam Green,North,Technology,2024-09-24,2025-04-08,25
+LEAD-1840,Prospecting,18224.75,Henry Brown,East,Clothing,2024-10-09,2025-02-08,10
+LEAD-1841,Qualification,217473.98,David Lee,Central,Food & Beverage,2024-10-10,2025-01-01,25
+LEAD-1842,Proposal,189776.94,David Lee,North,Office Supplies,2024-09-13,2025-01-25,50
+LEAD-1843,Prospecting,124092.6,Carol White,Central,Food & Beverage,2024-08-24,2025-02-13,10
+LEAD-1844,Qualification,89292.53,Tina Adams,East,Office Supplies,2024-11-19,2025-01-30,25
+LEAD-1845,Prospecting,108061.6,Liam Jackson,North,Clothing,2024-12-14,2025-03-16,10
+LEAD-1846,Prospecting,173957.5,David Lee,North,Clothing,2024-10-18,2025-04-03,10
+LEAD-1847,Prospecting,135183.26,Olivia Lewis,North,Furniture,2024-08-15,2025-01-22,10
+LEAD-1848,Prospecting,87257.37,David Lee,South,Office Supplies,2024-09-23,2025-02-11,10
+LEAD-1849,Prospecting,227852.45,Irene Taylor,Central,Furniture,2024-12-21,2025-03-26,10
+LEAD-1850,Proposal,108706.36,Karen Thompson,East,Technology,2024-11-18,2025-04-10,50
+LEAD-1851,Qualification,50297.49,Bob Martinez,Central,Office Supplies,2024-07-21,2025-03-15,25
+LEAD-1852,Closed Lost,238214.11,Grace Chen,Central,Food & Beverage,2024-09-20,2025-03-31,0
+LEAD-1853,Qualification,246239.09,Olivia Lewis,West,Office Supplies,2024-10-06,2025-04-04,25
+LEAD-1854,Prospecting,214660.04,Carol White,West,Clothing,2024-07-23,2025-03-02,10
+LEAD-1855,Negotiation,242661.54,Irene Taylor,East,Technology,2024-08-01,2025-03-22,75
+LEAD-1856,Proposal,107324.9,David Lee,Central,Office Supplies,2024-09-12,2025-04-11,50
+LEAD-1857,Closed Lost,59130.69,Henry Brown,West,Furniture,2024-07-21,2025-02-09,0
+LEAD-1858,Qualification,180012.74,Henry Brown,South,Furniture,2024-11-19,2025-02-18,25
+LEAD-1859,Prospecting,30762.88,Tina Adams,North,Technology,2024-12-12,2025-01-09,10
+LEAD-1860,Prospecting,247699.35,Mia Harris,East,Clothing,2024-09-09,2025-02-04,10
+LEAD-1861,Qualification,48517.13,Noah Clark,West,Food & Beverage,2024-08-25,2025-01-22,25
+LEAD-1862,Prospecting,156316.99,Irene Taylor,West,Technology,2024-09-24,2025-02-12,10
+LEAD-1863,Qualification,49163.88,Frank Wilson,West,Food & Beverage,2024-12-31,2025-03-28,25
+LEAD-1864,Prospecting,188665.67,Tina Adams,East,Clothing,2024-11-05,2025-01-07,10
+LEAD-1865,Prospecting,231469.61,Olivia Lewis,East,Clothing,2024-12-09,2025-04-21,10
+LEAD-1866,Negotiation,95560.06,Carol White,South,Clothing,2024-07-15,2025-02-18,75
+LEAD-1867,Prospecting,128535.74,Paul Walker,North,Clothing,2024-10-07,2025-03-08,10
+LEAD-1868,Proposal,179159.53,Quinn Robinson,South,Food & Beverage,2024-08-04,2025-02-01,50
+LEAD-1869,Closed Lost,88047.91,Emma Davis,East,Technology,2024-09-17,2025-01-18,0
+LEAD-1870,Prospecting,231728.93,Henry Brown,West,Technology,2024-10-24,2025-01-28,10
+LEAD-1871,Proposal,69094.21,Irene Taylor,North,Clothing,2024-07-28,2025-01-31,50
+LEAD-1872,Prospecting,73230.05,Olivia Lewis,North,Food & Beverage,2024-10-19,2025-03-17,10
+LEAD-1873,Negotiation,116549.74,James Anderson,Central,Food & Beverage,2024-07-26,2025-02-06,75
+LEAD-1874,Proposal,49168.89,Grace Chen,North,Furniture,2024-07-30,2025-03-02,50
+LEAD-1875,Prospecting,69724.28,David Lee,West,Clothing,2024-07-08,2025-02-20,10
+LEAD-1876,Qualification,109857.26,Henry Brown,South,Food & Beverage,2024-09-15,2025-02-15,25
+LEAD-1877,Closed Lost,241817.66,Mia Harris,East,Food & Beverage,2024-12-13,2025-01-25,0
+LEAD-1878,Prospecting,41994.44,Olivia Lewis,Central,Office Supplies,2024-09-11,2025-04-16,10
+LEAD-1879,Prospecting,231990.0,Paul Walker,East,Food & Beverage,2024-11-01,2025-01-02,10
+LEAD-1880,Qualification,52656.8,Irene Taylor,Central,Office Supplies,2024-10-31,2025-01-10,25
+LEAD-1881,Qualification,183314.33,Henry Brown,South,Clothing,2024-12-25,2025-01-18,25
+LEAD-1882,Negotiation,6574.46,Alice Johnson,South,Office Supplies,2024-07-08,2025-04-14,75
+LEAD-1883,Proposal,92959.16,Mia Harris,East,Technology,2024-11-18,2025-02-12,50
+LEAD-1884,Prospecting,43722.23,Noah Clark,North,Technology,2024-09-27,2025-01-18,10
+LEAD-1885,Prospecting,50786.21,Bob Martinez,North,Office Supplies,2024-11-24,2025-02-07,10
+LEAD-1886,Qualification,44537.12,Irene Taylor,West,Food & Beverage,2024-11-27,2025-03-17,25
+LEAD-1887,Prospecting,139381.83,Emma Davis,East,Food & Beverage,2024-10-26,2025-01-31,10
+LEAD-1888,Qualification,213058.21,Paul Walker,West,Clothing,2024-11-08,2025-01-04,25
+LEAD-1889,Proposal,150445.58,Quinn Robinson,West,Technology,2024-08-16,2025-02-05,50
+LEAD-1890,Prospecting,237067.01,Emma Davis,East,Furniture,2024-08-01,2025-02-14,10
+LEAD-1891,Qualification,101701.3,Karen Thompson,Central,Clothing,2024-11-21,2025-01-13,25
+LEAD-1892,Proposal,213657.23,Rachel Scott,Central,Office Supplies,2024-10-12,2025-02-28,50
+LEAD-1893,Negotiation,147358.71,Sam Green,East,Office Supplies,2024-12-13,2025-02-24,75
+LEAD-1894,Closed Won,143860.83,Olivia Lewis,East,Technology,2024-11-29,2025-04-14,100
+LEAD-1895,Prospecting,113578.94,Noah Clark,East,Clothing,2024-10-16,2025-02-21,10
+LEAD-1896,Qualification,186824.4,Noah Clark,East,Furniture,2024-08-23,2025-02-02,25
+LEAD-1897,Negotiation,45812.8,Noah Clark,North,Food & Beverage,2024-12-28,2025-02-28,75
+LEAD-1898,Qualification,109067.3,Noah Clark,South,Furniture,2024-10-08,2025-01-17,25
+LEAD-1899,Prospecting,179328.28,Carol White,West,Office Supplies,2024-09-14,2025-04-07,10
+LEAD-1900,Proposal,84093.51,Tina Adams,East,Technology,2024-07-07,2025-04-20,50
+LEAD-1901,Prospecting,181387.83,Sam Green,East,Technology,2024-07-08,2025-02-03,10
+LEAD-1902,Proposal,115382.52,Tina Adams,West,Technology,2024-11-12,2025-03-20,50
+LEAD-1903,Proposal,130610.06,Irene Taylor,West,Clothing,2024-09-01,2025-04-28,50
+LEAD-1904,Qualification,9778.93,Liam Jackson,East,Office Supplies,2024-10-02,2025-01-22,25
+LEAD-1905,Qualification,132630.72,Karen Thompson,South,Clothing,2024-10-15,2025-03-29,25
+LEAD-1906,Proposal,53496.8,Grace Chen,Central,Technology,2024-10-29,2025-03-22,50
+LEAD-1907,Proposal,168709.21,Bob Martinez,South,Office Supplies,2024-11-01,2025-03-08,50
+LEAD-1908,Prospecting,127800.8,Karen Thompson,South,Office Supplies,2024-12-07,2025-01-07,10
+LEAD-1909,Negotiation,121699.96,David Lee,Central,Office Supplies,2024-09-19,2025-02-27,75
+LEAD-1910,Qualification,157459.14,Liam Jackson,West,Technology,2024-10-11,2025-02-17,25
+LEAD-1911,Prospecting,218689.21,Rachel Scott,South,Clothing,2024-07-28,2025-03-08,10
+LEAD-1912,Qualification,24171.17,Paul Walker,Central,Office Supplies,2024-10-17,2025-04-27,25
+LEAD-1913,Qualification,18068.36,Rachel Scott,East,Office Supplies,2024-07-06,2025-01-25,25
+LEAD-1914,Prospecting,182532.97,Carol White,West,Furniture,2024-08-21,2025-02-20,10
+LEAD-1915,Prospecting,184398.08,Grace Chen,East,Office Supplies,2024-10-14,2025-04-13,10
+LEAD-1916,Prospecting,240818.3,Sam Green,South,Furniture,2024-10-12,2025-03-23,10
+LEAD-1917,Prospecting,181471.79,Grace Chen,Central,Office Supplies,2024-09-02,2025-04-17,10
+LEAD-1918,Negotiation,80876.01,Mia Harris,South,Office Supplies,2024-09-16,2025-04-01,75
+LEAD-1919,Proposal,36967.69,Irene Taylor,South,Furniture,2024-08-31,2025-02-15,50
+LEAD-1920,Qualification,14356.3,Bob Martinez,North,Food & Beverage,2024-07-11,2025-01-13,25
+LEAD-1921,Prospecting,216492.73,Sam Green,Central,Office Supplies,2024-10-23,2025-03-15,10
+LEAD-1922,Prospecting,198396.16,Carol White,East,Office Supplies,2024-08-28,2025-01-28,10
+LEAD-1923,Prospecting,44192.91,Emma Davis,West,Food & Beverage,2024-12-18,2025-02-12,10
+LEAD-1924,Negotiation,154895.44,Bob Martinez,Central,Office Supplies,2024-07-24,2025-03-16,75
+LEAD-1925,Negotiation,182359.07,Noah Clark,West,Office Supplies,2024-08-02,2025-03-22,75
+LEAD-1926,Negotiation,121811.45,Carol White,East,Food & Beverage,2024-11-07,2025-01-04,75
+LEAD-1927,Prospecting,134868.93,Henry Brown,East,Office Supplies,2024-07-23,2025-03-05,10
+LEAD-1928,Proposal,205730.46,David Lee,North,Technology,2024-11-30,2025-04-19,50
+LEAD-1929,Closed Won,95882.94,Grace Chen,West,Clothing,2024-10-10,2025-01-01,100
+LEAD-1930,Closed Lost,114636.74,Mia Harris,North,Food & Beverage,2024-12-14,2025-03-11,0
+LEAD-1931,Prospecting,125124.25,Sam Green,South,Technology,2024-07-10,2025-03-26,10
+LEAD-1932,Qualification,236998.7,Sam Green,West,Furniture,2024-10-01,2025-03-05,25
+LEAD-1933,Prospecting,244635.87,Grace Chen,East,Food & Beverage,2024-09-28,2025-03-07,10
+LEAD-1934,Prospecting,163816.81,Tina Adams,South,Technology,2024-10-17,2025-01-05,10
+LEAD-1935,Prospecting,164742.8,Liam Jackson,South,Office Supplies,2024-12-17,2025-04-15,10
+LEAD-1936,Closed Won,183958.41,Karen Thompson,East,Furniture,2024-10-12,2025-04-22,100
+LEAD-1937,Prospecting,136500.64,Paul Walker,West,Technology,2024-12-30,2025-04-01,10
+LEAD-1938,Proposal,52871.97,Alice Johnson,Central,Food & Beverage,2024-08-08,2025-04-01,50
+LEAD-1939,Proposal,98804.5,Alice Johnson,West,Food & Beverage,2024-10-12,2025-03-05,50
+LEAD-1940,Qualification,69692.12,Karen Thompson,West,Food & Beverage,2024-11-12,2025-02-02,25
+LEAD-1941,Prospecting,202415.04,Rachel Scott,West,Food & Beverage,2024-09-19,2025-01-07,10
+LEAD-1942,Proposal,102995.07,James Anderson,East,Technology,2024-11-07,2025-02-24,50
+LEAD-1943,Proposal,94731.72,Noah Clark,North,Technology,2024-09-30,2025-01-17,50
+LEAD-1944,Qualification,132047.66,Bob Martinez,South,Furniture,2024-12-28,2025-02-15,25
+LEAD-1945,Proposal,187156.98,Karen Thompson,Central,Office Supplies,2024-09-10,2025-03-03,50
+LEAD-1946,Qualification,55591.75,Sam Green,Central,Food & Beverage,2024-12-07,2025-03-16,25
+LEAD-1947,Prospecting,8222.36,Olivia Lewis,East,Office Supplies,2024-12-03,2025-04-17,10
+LEAD-1948,Prospecting,213924.18,Paul Walker,West,Furniture,2024-09-06,2025-04-08,10
+LEAD-1949,Negotiation,43905.82,Alice Johnson,West,Furniture,2024-10-09,2025-02-20,75
+LEAD-1950,Prospecting,170075.46,Frank Wilson,Central,Clothing,2024-11-17,2025-01-01,10
+LEAD-1951,Prospecting,66268.64,Noah Clark,North,Clothing,2024-09-06,2025-03-10,10
+LEAD-1952,Prospecting,110433.06,Liam Jackson,West,Technology,2024-12-02,2025-03-16,10
+LEAD-1953,Prospecting,172307.63,Frank Wilson,West,Furniture,2024-07-18,2025-03-14,10
+LEAD-1954,Qualification,125400.58,Sam Green,North,Furniture,2024-07-07,2025-02-20,25
+LEAD-1955,Prospecting,82879.03,Henry Brown,West,Clothing,2024-08-20,2025-02-07,10
+LEAD-1956,Qualification,160928.7,Tina Adams,South,Technology,2024-09-22,2025-03-10,25
+LEAD-1957,Qualification,174414.0,Paul Walker,Central,Clothing,2024-11-14,2025-03-25,25
+LEAD-1958,Negotiation,222377.77,James Anderson,Central,Furniture,2024-09-22,2025-01-10,75
+LEAD-1959,Negotiation,247788.44,Emma Davis,North,Furniture,2024-09-15,2025-02-25,75
+LEAD-1960,Qualification,167980.4,Henry Brown,West,Food & Beverage,2024-07-27,2025-04-11,25
+LEAD-1961,Negotiation,121579.52,Grace Chen,West,Furniture,2024-09-22,2025-02-17,75
+LEAD-1962,Closed Lost,16947.86,Karen Thompson,Central,Office Supplies,2024-07-13,2025-03-18,0
+LEAD-1963,Proposal,79512.01,Rachel Scott,North,Clothing,2024-10-02,2025-03-30,50
+LEAD-1964,Negotiation,245340.48,David Lee,South,Food & Beverage,2024-09-09,2025-04-30,75
+LEAD-1965,Closed Won,10709.73,Bob Martinez,West,Technology,2024-09-05,2025-04-16,100
+LEAD-1966,Closed Lost,161336.22,Karen Thompson,West,Clothing,2024-11-19,2025-03-28,0
+LEAD-1967,Prospecting,141498.84,Alice Johnson,North,Furniture,2024-11-25,2025-01-17,10
+LEAD-1968,Prospecting,118870.54,Carol White,Central,Furniture,2024-09-06,2025-02-25,10
+LEAD-1969,Prospecting,177640.04,Carol White,East,Clothing,2024-07-13,2025-03-30,10
+LEAD-1970,Prospecting,246659.34,Irene Taylor,West,Furniture,2024-12-21,2025-03-21,10
+LEAD-1971,Qualification,107867.84,Emma Davis,East,Clothing,2024-09-24,2025-04-27,25
+LEAD-1972,Qualification,78451.79,Frank Wilson,East,Furniture,2024-07-31,2025-01-22,25
+LEAD-1973,Negotiation,31321.76,Tina Adams,East,Technology,2024-09-03,2025-04-27,75
+LEAD-1974,Qualification,26180.94,Bob Martinez,East,Clothing,2024-08-26,2025-02-15,25
+LEAD-1975,Qualification,143838.45,Rachel Scott,North,Office Supplies,2024-10-23,2025-03-09,25
+LEAD-1976,Proposal,237354.15,Olivia Lewis,East,Food & Beverage,2024-10-10,2025-04-15,50
+LEAD-1977,Proposal,107141.7,David Lee,East,Food & Beverage,2024-09-24,2025-02-13,50
+LEAD-1978,Closed Lost,241033.14,Noah Clark,East,Clothing,2024-07-15,2025-04-01,0
+LEAD-1979,Prospecting,217234.74,Rachel Scott,South,Food & Beverage,2024-11-04,2025-03-25,10
+LEAD-1980,Qualification,55305.39,Grace Chen,East,Food & Beverage,2024-08-25,2025-02-03,25
+LEAD-1981,Qualification,145638.22,Carol White,Central,Furniture,2024-10-13,2025-04-14,25
+LEAD-1982,Qualification,133448.09,Grace Chen,East,Food & Beverage,2024-08-03,2025-04-20,25
+LEAD-1983,Negotiation,171699.91,Grace Chen,East,Clothing,2024-11-21,2025-02-21,75
+LEAD-1984,Proposal,12977.63,Paul Walker,South,Technology,2024-10-16,2025-03-28,50
+LEAD-1985,Qualification,230693.52,Carol White,West,Furniture,2024-10-24,2025-03-02,25
+LEAD-1986,Prospecting,205956.35,Paul Walker,North,Technology,2024-10-16,2025-02-16,10
+LEAD-1987,Prospecting,88259.56,Paul Walker,South,Clothing,2024-12-22,2025-03-18,10
+LEAD-1988,Negotiation,196331.62,Irene Taylor,South,Office Supplies,2024-12-24,2025-01-26,75
+LEAD-1989,Proposal,121531.88,Paul Walker,East,Furniture,2024-10-10,2025-02-07,50
+LEAD-1990,Negotiation,61749.06,Karen Thompson,East,Office Supplies,2024-10-05,2025-02-27,75
+LEAD-1991,Qualification,112947.85,Carol White,South,Technology,2024-12-28,2025-03-18,25
+LEAD-1992,Proposal,133519.23,Olivia Lewis,East,Office Supplies,2024-12-31,2025-04-07,50
+LEAD-1993,Prospecting,61294.84,Karen Thompson,North,Clothing,2024-08-05,2025-04-17,10
+LEAD-1994,Negotiation,190583.56,Tina Adams,Central,Clothing,2024-10-31,2025-02-25,75
+LEAD-1995,Qualification,210842.11,Liam Jackson,East,Technology,2024-10-23,2025-01-02,25
+LEAD-1996,Closed Lost,67459.8,Noah Clark,East,Food & Beverage,2024-08-04,2025-03-23,0
+LEAD-1997,Closed Won,173276.09,Olivia Lewis,East,Clothing,2024-10-27,2025-03-29,100
+LEAD-1998,Qualification,111886.64,Emma Davis,South,Technology,2024-10-11,2025-03-02,25
+LEAD-1999,Proposal,153480.23,Alice Johnson,North,Technology,2024-09-09,2025-01-27,50
+LEAD-2000,Negotiation,53304.95,Frank Wilson,West,Technology,2024-12-29,2025-02-21,75

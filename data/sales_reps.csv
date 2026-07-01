@@ -1,0 +1,21 @@
+rep_name,region,hire_date,annual_quota,base_salary,commission_rate,tier
+Alice Johnson,South,2020-05-16,500000,66865,0.075,Junior
+Bob Martinez,North,2018-03-30,750000,72307,0.083,Junior
+Carol White,Central,2020-07-22,750000,87275,0.089,Senior
+David Lee,North,2017-04-20,1000000,90251,0.051,Senior
+Emma Davis,Central,2018-03-08,900000,61061,0.054,Mid
+Frank Wilson,South,2020-06-29,750000,89384,0.041,Mid
+Grace Chen,South,2019-07-18,900000,77974,0.049,Mid
+Henry Brown,Central,2017-03-19,900000,55933,0.04,Senior
+Irene Taylor,North,2017-10-03,600000,84512,0.045,Senior
+James Anderson,West,2019-04-09,900000,68676,0.098,Junior
+Karen Thompson,South,2018-03-18,750000,70117,0.042,Senior
+Liam Jackson,East,2018-12-05,1000000,65914,0.09,Mid
+Mia Harris,North,2019-08-04,750000,79245,0.087,Senior
+Noah Clark,East,2020-10-21,900000,79823,0.099,Principal
+Olivia Lewis,West,2020-08-06,1000000,82916,0.082,Principal
+Paul Walker,North,2019-03-16,1000000,66733,0.07,Principal
+Quinn Robinson,North,2019-10-24,750000,89458,0.083,Junior
+Rachel Scott,North,2019-02-06,600000,68858,0.096,Mid
+Sam Green,Central,2019-03-23,900000,74765,0.064,Mid
+Tina Adams,North,2017-06-02,1000000,73112,0.061,Principal

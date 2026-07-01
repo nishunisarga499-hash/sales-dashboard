@@ -1,0 +1,26 @@
+product_id,category,sub_category,base_price,cost_price,reorder_level,supplier,lead_time_days
+PRD-1000,Technology,Laptops,1200,715.4,42,Supplier-7,10
+PRD-1001,Technology,Phones,800,483.51,47,Supplier-2,9
+PRD-1002,Technology,Tablets,500,362.94,42,Supplier-10,5
+PRD-1003,Technology,Monitors,400,308.45,36,Supplier-6,11
+PRD-1004,Technology,Accessories,80,62.34,33,Supplier-6,15
+PRD-1005,Furniture,Chairs,350,220.69,27,Supplier-1,9
+PRD-1006,Furniture,Desks,600,410.15,16,Supplier-7,14
+PRD-1007,Furniture,Bookcases,250,177.39,10,Supplier-1,21
+PRD-1008,Furniture,Sofas,900,624.81,25,Supplier-4,13
+PRD-1009,Furniture,Filing Cabinets,180,104.68,34,Supplier-6,11
+PRD-1010,Office Supplies,Paper,30,20.8,21,Supplier-1,11
+PRD-1011,Office Supplies,Binders,15,11.83,25,Supplier-2,7
+PRD-1012,Office Supplies,Pens,8,4.8,39,Supplier-5,13
+PRD-1013,Office Supplies,Envelopes,12,7.03,15,Supplier-8,5
+PRD-1014,Office Supplies,Labels,20,14.55,15,Supplier-9,12
+PRD-1015,Clothing,Shirts,45,28.52,24,Supplier-7,6
+PRD-1016,Clothing,Pants,65,36.28,20,Supplier-4,12
+PRD-1017,Clothing,Shoes,110,61.8,28,Supplier-1,10
+PRD-1018,Clothing,Jackets,150,112.82,42,Supplier-7,6
+PRD-1019,Clothing,Accessories,80,48.74,41,Supplier-6,17
+PRD-1020,Food & Beverage,Snacks,12,8.18,39,Supplier-4,16
+PRD-1021,Food & Beverage,Beverages,8,5.96,33,Supplier-5,16
+PRD-1022,Food & Beverage,Dairy,15,10.06,15,Supplier-3,5
+PRD-1023,Food & Beverage,Frozen,20,12.11,45,Supplier-10,19
+PRD-1024,Food & Beverage,Organic,25,14.99,20,Supplier-10,11

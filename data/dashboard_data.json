@@ -1,0 +1,641 @@
+{
+  "kpis": {
+    "total_revenue": 7499150.0,
+    "total_profit": 1287551.0,
+    "profit_margin": 17.2,
+    "total_orders": 12000,
+    "avg_order_value": 625.0,
+    "yoy_growth": 10.8,
+    "total_customers": 3801,
+    "revenue_2022": 2552712.0,
+    "revenue_2023": 2346434.0,
+    "revenue_2024": 2600004.0
+  },
+  "monthly_revenue": [
+    {
+      "date": "2022-01",
+      "revenue": 144027.57
+    },
+    {
+      "date": "2022-02",
+      "revenue": 127742.8
+    },
+    {
+      "date": "2022-03",
+      "revenue": 162649.04
+    },
+    {
+      "date": "2022-04",
+      "revenue": 155914.08
+    },
+    {
+      "date": "2022-05",
+      "revenue": 158007.19
+    },
+    {
+      "date": "2022-06",
+      "revenue": 236490.9
+    },
+    {
+      "date": "2022-07",
+      "revenue": 214390.69
+    },
+    {
+      "date": "2022-08",
+      "revenue": 256236.38
+    },
+    {
+      "date": "2022-09",
+      "revenue": 218760.15
+    },
+    {
+      "date": "2022-10",
+      "revenue": 262407.36
+    },
+    {
+      "date": "2022-11",
+      "revenue": 317792.77
+    },
+    {
+      "date": "2022-12",
+      "revenue": 298293.01
+    },
+    {
+      "date": "2023-01",
+      "revenue": 139847.13
+    },
+    {
+      "date": "2023-02",
+      "revenue": 164262.83
+    },
+    {
+      "date": "2023-03",
+      "revenue": 170047.5
+    },
+    {
+      "date": "2023-04",
+      "revenue": 179111.49
+    },
+    {
+      "date": "2023-05",
+      "revenue": 184020.19
+    },
+    {
+      "date": "2023-06",
+      "revenue": 162547.73
+    },
+    {
+      "date": "2023-07",
+      "revenue": 178349.3
+    },
+    {
+      "date": "2023-08",
+      "revenue": 239891.47
+    },
+    {
+      "date": "2023-09",
+      "revenue": 183408.53
+    },
+    {
+      "date": "2023-10",
+      "revenue": 229779.54
+    },
+    {
+      "date": "2023-11",
+      "revenue": 241002.28
+    },
+    {
+      "date": "2023-12",
+      "revenue": 274166.45
+    },
+    {
+      "date": "2024-01",
+      "revenue": 129487.22
+    },
+    {
+      "date": "2024-02",
+      "revenue": 174841.77
+    },
+    {
+      "date": "2024-03",
+      "revenue": 191590.31
+    },
+    {
+      "date": "2024-04",
+      "revenue": 182129.12
+    },
+    {
+      "date": "2024-05",
+      "revenue": 215824.76
+    },
+    {
+      "date": "2024-06",
+      "revenue": 254742.73
+    },
+    {
+      "date": "2024-07",
+      "revenue": 211085.16
+    },
+    {
+      "date": "2024-08",
+      "revenue": 193072.06
+    },
+    {
+      "date": "2024-09",
+      "revenue": 220640.02
+    },
+    {
+      "date": "2024-10",
+      "revenue": 250594.13
+    },
+    {
+      "date": "2024-11",
+      "revenue": 272418.23
+    },
+    {
+      "date": "2024-12",
+      "revenue": 303578.53
+    }
+  ],
+  "forecast": [
+    {
+      "date": "2025-01",
+      "forecast": 236656.0,
+      "lower": 142369.0,
+      "upper": 330944.0
+    },
+    {
+      "date": "2025-02",
+      "forecast": 238189.0,
+      "lower": 143901.0,
+      "upper": 332476.0
+    },
+    {
+      "date": "2025-03",
+      "forecast": 239721.0,
+      "lower": 145433.0,
+      "upper": 334008.0
+    },
+    {
+      "date": "2025-04",
+      "forecast": 241253.0,
+      "lower": 146965.0,
+      "upper": 335541.0
+    },
+    {
+      "date": "2025-05",
+      "forecast": 242785.0,
+      "lower": 148498.0,
+      "upper": 337073.0
+    },
+    {
+      "date": "2025-06",
+      "forecast": 244318.0,
+      "lower": 150030.0,
+      "upper": 338605.0
+    }
+  ],
+  "regional": [
+    {
+      "region": "Central",
+      "revenue": 1531486.35,
+      "profit": 267723.23,
+      "orders": 2450,
+      "units": 5833,
+      "margin": 17.5
+    },
+    {
+      "region": "East",
+      "revenue": 1558429.92,
+      "profit": 263079.41,
+      "orders": 2364,
+      "units": 5614,
+      "margin": 16.9
+    },
+    {
+      "region": "North",
+      "revenue": 1502340.54,
+      "profit": 256709.91,
+      "orders": 2376,
+      "units": 5672,
+      "margin": 17.1
+    },
+    {
+      "region": "South",
+      "revenue": 1386014.8,
+      "profit": 238352.59,
+      "orders": 2388,
+      "units": 5619,
+      "margin": 17.2
+    },
+    {
+      "region": "West",
+      "revenue": 1520878.81,
+      "profit": 261686.11,
+      "orders": 2422,
+      "units": 5742,
+      "margin": 17.2
+    }
+  ],
+  "categories": [
+    {
+      "category": "Technology",
+      "revenue": 4598097.23,
+      "profit": 830492.95,
+      "orders": 3637,
+      "margin": 18.1,
+      "revenue_pct": 61.3
+    },
+    {
+      "category": "Furniture",
+      "revenue": 2421052.77,
+      "profit": 336101.07,
+      "orders": 2490,
+      "margin": 13.9,
+      "revenue_pct": 32.3
+    },
+    {
+      "category": "Clothing",
+      "revenue": 334550.91,
+      "profit": 92849.59,
+      "orders": 1786,
+      "margin": 27.8,
+      "revenue_pct": 4.5
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": 105619.84,
+      "profit": 23311.58,
+      "orders": 2911,
+      "margin": 22.1,
+      "revenue_pct": 1.4
+    },
+    {
+      "category": "Food & Beverage",
+      "revenue": 39829.67,
+      "profit": 4796.06,
+      "orders": 1176,
+      "margin": 12.0,
+      "revenue_pct": 0.5
+    }
+  ],
+  "sub_categories": [
+    {
+      "category": "Technology",
+      "sub_category": "Laptops",
+      "revenue": 1869804.27,
+      "profit": 337295.42,
+      "margin": 18.0
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Phones",
+      "revenue": 1263401.31,
+      "profit": 227738.96,
+      "margin": 18.0
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Sofas",
+      "revenue": 965477.18,
+      "profit": 132111.4,
+      "margin": 13.7
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Tablets",
+      "revenue": 761151.1,
+      "profit": 136528.81,
+      "margin": 17.9
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Desks",
+      "revenue": 646962.58,
+      "profit": 90288.55,
+      "margin": 14.0
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Monitors",
+      "revenue": 581236.38,
+      "profit": 106957.81,
+      "margin": 18.4
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "revenue": 355708.59,
+      "profit": 49824.44,
+      "margin": 14.0
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Bookcases",
+      "revenue": 262363.56,
+      "profit": 36814.84,
+      "margin": 14.0
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Filing Cabinets",
+      "revenue": 190540.86,
+      "profit": 27061.84,
+      "margin": 14.2
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Accessories",
+      "revenue": 122504.17,
+      "profit": 21971.95,
+      "margin": 17.9
+    },
+    {
+      "category": "Clothing",
+      "sub_category": "Jackets",
+      "revenue": 109036.77,
+      "profit": 30151.01,
+      "margin": 27.7
+    },
+    {
+      "category": "Clothing",
+      "sub_category": "Shoes",
+      "revenue": 81006.78,
+      "profit": 22391.91,
+      "margin": 27.6
+    },
+    {
+      "category": "Clothing",
+      "sub_category": "Accessories",
+      "revenue": 58886.53,
+      "profit": 16040.66,
+      "margin": 27.2
+    },
+    {
+      "category": "Clothing",
+      "sub_category": "Pants",
+      "revenue": 51345.57,
+      "profit": 14596.06,
+      "margin": 28.4
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Paper",
+      "revenue": 36498.33,
+      "profit": 8108.05,
+      "margin": 22.2
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Direct",
+      "revenue": 1038171.97,
+      "orders": 1657,
+      "share": 13.8
+    },
+    {
+      "channel": "Online",
+      "revenue": 3017897.53,
+      "orders": 4885,
+      "share": 40.2
+    },
+    {
+      "channel": "Partner",
+      "revenue": 1201285.89,
+      "orders": 1830,
+      "share": 16.0
+    },
+    {
+      "channel": "Phone",
+      "revenue": 386386.79,
+      "orders": 625,
+      "share": 5.2
+    },
+    {
+      "channel": "Retail",
+      "revenue": 1855408.24,
+      "orders": 3003,
+      "share": 24.7
+    }
+  ],
+  "top_reps": [
+    {
+      "sales_rep": "Henry Brown",
+      "revenue": 422864.96,
+      "profit": 73182.33,
+      "orders": 641,
+      "margin": 17.3,
+      "quota_attainment": 70.5,
+      "tier": "Senior"
+    },
+    {
+      "sales_rep": "James Anderson",
+      "revenue": 400916.06,
+      "profit": 70437.81,
+      "orders": 607,
+      "margin": 17.6,
+      "quota_attainment": 66.8,
+      "tier": "Junior"
+    },
+    {
+      "sales_rep": "Carol White",
+      "revenue": 398451.91,
+      "profit": 69821.86,
+      "orders": 624,
+      "margin": 17.5,
+      "quota_attainment": 79.7,
+      "tier": "Senior"
+    },
+    {
+      "sales_rep": "Emma Davis",
+      "revenue": 396009.82,
+      "profit": 68530.94,
+      "orders": 634,
+      "margin": 17.3,
+      "quota_attainment": 66.0,
+      "tier": "Mid"
+    },
+    {
+      "sales_rep": "Paul Walker",
+      "revenue": 391152.0,
+      "profit": 66057.24,
+      "orders": 602,
+      "margin": 16.9,
+      "quota_attainment": 58.7,
+      "tier": "Principal"
+    },
+    {
+      "sales_rep": "David Lee",
+      "revenue": 389125.2,
+      "profit": 67435.33,
+      "orders": 634,
+      "margin": 17.3,
+      "quota_attainment": 58.4,
+      "tier": "Senior"
+    },
+    {
+      "sales_rep": "Noah Clark",
+      "revenue": 388530.45,
+      "profit": 66320.22,
+      "orders": 583,
+      "margin": 17.1,
+      "quota_attainment": 64.8,
+      "tier": "Principal"
+    },
+    {
+      "sales_rep": "Grace Chen",
+      "revenue": 384869.01,
+      "profit": 66649.25,
+      "orders": 595,
+      "margin": 17.3,
+      "quota_attainment": 64.1,
+      "tier": "Mid"
+    },
+    {
+      "sales_rep": "Tina Adams",
+      "revenue": 384526.98,
+      "profit": 65025.48,
+      "orders": 582,
+      "margin": 16.9,
+      "quota_attainment": 57.7,
+      "tier": "Principal"
+    },
+    {
+      "sales_rep": "Liam Jackson",
+      "revenue": 384159.45,
+      "profit": 65825.13,
+      "orders": 586,
+      "margin": 17.1,
+      "quota_attainment": 57.6,
+      "tier": "Mid"
+    }
+  ],
+  "funnel": [
+    {
+      "stage": "Prospecting",
+      "count": 610,
+      "value": 77143335.45
+    },
+    {
+      "stage": "Qualification",
+      "count": 512,
+      "value": 63524643.4
+    },
+    {
+      "stage": "Proposal",
+      "count": 387,
+      "value": 47262981.46
+    },
+    {
+      "stage": "Negotiation",
+      "count": 298,
+      "value": 37305618.86
+    },
+    {
+      "stage": "Closed Won",
+      "count": 117,
+      "value": 16030658.1
+    },
+    {
+      "stage": "Closed Lost",
+      "count": 76,
+      "value": 10059178.22
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Consumer",
+      "revenue": 3760768.53,
+      "orders": 6080,
+      "avg_order": 618.5474555921,
+      "profit": 646997.28,
+      "margin": 17.2
+    },
+    {
+      "segment": "Corporate",
+      "revenue": 2684367.95,
+      "orders": 4192,
+      "avg_order": 640.3549499046,
+      "profit": 459790.03,
+      "margin": 17.1
+    },
+    {
+      "segment": "Home Office",
+      "revenue": 1054013.94,
+      "orders": 1728,
+      "avg_order": 609.9617708333,
+      "profit": 180763.94,
+      "margin": 17.2
+    }
+  ],
+  "quarterly": [
+    {
+      "quarter": "Q1",
+      "2022": 434419.41,
+      "2023": 474157.46,
+      "2024": 495919.3
+    },
+    {
+      "quarter": "Q2",
+      "2022": 550412.17,
+      "2023": 525679.41,
+      "2024": 652696.61
+    },
+    {
+      "quarter": "Q3",
+      "2022": 689387.22,
+      "2023": 601649.3,
+      "2024": 624797.24
+    },
+    {
+      "quarter": "Q4",
+      "2022": 878493.14,
+      "2023": 744948.27,
+      "2024": 826590.89
+    }
+  ],
+  "weekly_pattern": [
+    {
+      "day": "Mon",
+      "total": 1190555.23,
+      "count": 1834,
+      "avg": 649.1577044711
+    },
+    {
+      "day": "Tue",
+      "total": 1025024.24,
+      "count": 1706,
+      "avg": 600.8348417351
+    },
+    {
+      "day": "Wed",
+      "total": 1068919.72,
+      "count": 1686,
+      "avg": 633.9974614472
+    },
+    {
+      "day": "Thu",
+      "total": 1015351.09,
+      "count": 1698,
+      "avg": 597.9688398115
+    },
+    {
+      "day": "Fri",
+      "total": 1147972.32,
+      "count": 1720,
+      "avg": 667.4257674419
+    },
+    {
+      "day": "Sat",
+      "total": 1035150.27,
+      "count": 1721,
+      "avg": 601.4818535735
+    },
+    {
+      "day": "Sun",
+      "total": 1016177.55,
+      "count": 1635,
+      "avg": 621.5153211009
+    }
+  ]
+}
